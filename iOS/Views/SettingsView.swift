@@ -1,8 +1,12 @@
+import ActivityKit
 import SwiftUI
 import UniformTypeIdentifiers
 
 struct SettingsView: View {
     @Environment(MetricsStore.self) private var store
+    @Environment(ReminderCoordinator.self) private var reminders
+    @Environment(GymStore.self) private var gym
+    @Environment(GymActivityController.self) private var live
     @Environment(\.dismiss) private var dismiss
     @State private var draft = UserProfile()
     @State private var customMaxHR = false
@@ -57,6 +61,35 @@ struct SettingsView: View {
                     Text("Smart scale")
                 } footer: {
                     Text("Apple Health only receives weight, BMI and body fat from the scale. To add muscle mass, body water, bone mass and the rest, export the CSV from the scale's page in the Tuya Smart app and import it here, or share it straight to Pulsr. Imported data stays on this iPhone.")
+                }
+                Section {
+                    Toggle("Journal at 22:00", isOn: Bindable(reminders).journalEvening)
+                    Toggle("Yesterday's journal at 11:00", isOn: Bindable(reminders).journalMorning)
+                    Toggle("Weigh-in after 3 and 7 days", isOn: Bindable(reminders).weighIn)
+                    if reminders.notificationsBlocked && reminders.settings.anyEnabled {
+                        Text("Notifications are turned off for Pulsr. Turn them on in Settings → Notifications → Pulsr to receive reminders.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        Button("Open Settings") { reminders.openSystemSettings() }
+                    }
+                } header: {
+                    Text("Reminders")
+                } footer: {
+                    Text("Reminders are scheduled on this iPhone and only appear while there is something left to do. The weigh-in reminders need a weight in Apple Health or an imported CSV.")
+                }
+                Section {
+                    Toggle("Rest timer alerts", isOn: Binding(get: { gym.restAlertsEnabled }, set: { gym.setRestAlerts($0) }))
+                    Toggle("Live Activity during workouts", isOn: Binding(get: { live.liveActivityEnabled }, set: { live.setLiveActivityEnabled($0) }))
+                    if live.liveActivityEnabled && !ActivityAuthorizationInfo().areActivitiesEnabled {
+                        Text("Live Activities are turned off for Pulsr. Turn them on in Settings → Pulsr → Live Activities.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                    }
+                } header: {
+                    Text("Training")
+                } footer: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("When off, the rest timer still counts down but nothing alerts you at the end: no notification, haptic or sound, on iPhone or Apple Watch. This applies right away on both.")
+                        Text("The Live Activity shows the current set and the rest countdown on the Lock Screen and in the Dynamic Island while a workout started today is in progress.")
+                    }
                 }
                 Section("About") {
                     Link(destination: URL(string: "https://github.com/calebemachado/pulsrIOS")!) {

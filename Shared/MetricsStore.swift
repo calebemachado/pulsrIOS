@@ -14,6 +14,8 @@ final class MetricsStore {
     private(set) var scaleRecords: [ScaleRecord] = []
     private var healthBody: [BodyMeasurement] = []
     private(set) var isLoading = false
+    /// When the last load finished; lets other stores react to fresh data (gym sessions link to workouts).
+    private(set) var loadedAt: Date?
     private(set) var errorMessage: String?
     var selectedIndex = 0
 
@@ -23,7 +25,7 @@ final class MetricsStore {
             profile.save()
             rescore()
             #if os(iOS)
-            ProfileSync.shared.send(profile)
+            WatchSync.shared.send(profile)
             #endif
         }
     }
@@ -61,11 +63,11 @@ final class MetricsStore {
         // The phone owns the profile (sleep goal, max heart rate…) and pushes it to the watch,
         // so both devices score with the same settings.
         #if os(watchOS)
-        ProfileSync.shared.onReceive = { [weak self] profile in self?.profile = profile }
+        WatchSync.shared.onProfile = { [weak self] profile in self?.profile = profile }
         #endif
-        ProfileSync.shared.activate()
+        WatchSync.shared.activate()
         #if os(iOS)
-        ProfileSync.shared.send(profile)
+        WatchSync.shared.send(profile)
         #endif
     }
 
@@ -122,6 +124,7 @@ final class MetricsStore {
             mergeBody()
             rescore()
             selectedIndex = previous.flatMap { date in days.firstIndex { $0.date == date } } ?? max(days.count - 1, 0)
+            loadedAt = .now
         } catch {
             errorMessage = error.localizedDescription
         }

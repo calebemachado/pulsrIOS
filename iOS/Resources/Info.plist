@@ -31,6 +31,17 @@
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
 	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>pulsr</string>
+			</array>
+		</dict>
+	</array>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>LSSupportsOpeningDocumentsInPlace</key>
@@ -39,6 +50,10 @@
 	<string>Pulsr reads heart rate, HRV, sleep, respiratory rate, workouts and steps recorded by your Apple Watch to calculate your Recovery, Strain and Sleep scores, plus weight and body composition from a smart scale. Everything stays on your device.</string>
 	<key>NSHealthUpdateUsageDescription</key>
 	<string>Pulsr does not write any data to Apple Health.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>PulsrAppGroup</key>
+	<string>group.$(BUNDLE_ID_PREFIX).pulsr</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>

@@ -1,14 +1,23 @@
 import SwiftUI
+import WatchKit
 
 @main
 struct PulsrWatchApp: App {
     @State private var store = MetricsStore(historyDays: 30, detailedDays: 2)
+    @State private var gym = GymStore()
+    @State private var rest: RestTimer = {
+        let timer = RestTimer()
+        RestAlarm.shared.attach(to: timer)
+        return timer
+    }()
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
         WindowGroup {
             WatchRootView()
                 .environment(store)
+                .environment(gym)
+                .environment(rest)
                 .task { await store.connect() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active { Task { await store.load() } }
@@ -19,6 +28,8 @@ struct PulsrWatchApp: App {
 
 struct WatchRootView: View {
     @Environment(MetricsStore.self) private var store
+    @Environment(RestTimer.self) private var rest
+    @Environment(GymStore.self) private var gym
 
     var body: some View {
         let d = store.today
@@ -31,8 +42,16 @@ struct WatchRootView: View {
                 .containerBackground(Theme.strain[1].opacity(0.35).gradient, for: .tabView)
             SleepPage(day: d)
                 .containerBackground(Theme.sleep[1].opacity(0.35).gradient, for: .tabView)
+            TrainingPage()
+                .containerBackground(Theme.training.opacity(0.3).gradient, for: .tabView)
         }
         .tabViewStyle(.verticalPage)
+        // The rest ran out while Pulsr is on screen; otherwise the scheduled notification alerts.
+        .onChange(of: rest.finishedCount) {
+            if gym.restAlertsEnabled, WKApplication.shared().applicationState == .active { WKInterfaceDevice.current().play(.stop) }
+        }
+        // The setting also arrives from the phone; keep the notification in step with it.
+        .onChange(of: gym.restAlertsEnabled, initial: true) { _, enabled in RestAlarm.shared.setAlerts(enabled: enabled) }
     }
 }
 

@@ -8,48 +8,83 @@
 
 /* Begin PBXBuildFile section */
 		01C052FFFD704EB44AC8728B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D1911B3838185E5D08DA5386 /* Assets.xcassets */; };
+		0608E1838CB08EC1ECF29302 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EFE6A6B6C110F40A34465B1 /* Palette.swift */; };
+		0BD3838D93F5F11430D5FB7D /* GymActivityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3460B20EECE65E185CFABE /* GymActivityTests.swift */; };
+		121787321BEBFFCD0FA29AA2 /* WidgetGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94E1BBA8EA5462521C0CF4D8 /* WidgetGalleryView.swift */; };
+		1C8058F092439983D906C51E /* GymStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9AC1EECD9E89B3D4DDDE56 /* GymStore.swift */; };
 		1D9692AE9530EB9BCA19543D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4700BD87A91928C4BF2B2CEB /* Theme.swift */; };
 		1E1E60A603DEFFAE6F501338 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 961D76E3941776B8625A7A28 /* Assets.xcassets */; };
+		1EF8AB2D6812FEB8847C4F41 /* WidgetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD670602F3D8AA5F2C8DA8B /* WidgetTests.swift */; };
 		21451346808F8BDFBA2DE29C /* PulsrWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC325946F69CF79A78C5042C /* PulsrWatchApp.swift */; };
+		2407672E299642B54AD47B16 /* PulsrSmartWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83FEE5752A387ED2ACACBFE /* PulsrSmartWidget.swift */; };
 		24F19C74B7DE8DB14833A2A7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F58D092DB15B2013AC96B6 /* SettingsView.swift */; };
 		260B5CF52416DA1CF667B9E6 /* BodyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5BCB2E05B9429ED2E2883D /* BodyView.swift */; };
-		267167CA623CFCE204FACE74 /* ProfileSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */; };
+		27BBE9E17DBF21A1929AE6A2 /* Gym.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55251B870B7A43809FAA5173 /* Gym.swift */; };
+		285451396994884C5E081A89 /* ReminderPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29D0C545623B9877A37766AC /* ReminderPlanner.swift */; };
 		28ECA18477CF9876560049E3 /* ScoreEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DA67D1F88F6B227085D67C /* ScoreEngineTests.swift */; };
 		2A2CAB360910EF226860BD0C /* ScaleCSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */; };
 		2A551D45A56F2DAE2388DEDD /* ScaleCSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */; };
-		2FA2CFC6E8961D9EC115DB7F /* ProfileSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */; };
 		3925149408481006B379EC10 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0338D6E02163BA411643B5 /* JournalView.swift */; };
 		40384C854CCDF81EA1D1A136 /* PulsrWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = EB2C724B0E889BFCD59E56E1 /* PulsrWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		43870E0DC5BD520BAC037E3D /* WatchSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F77382CA5AEDB81EF6B39E9 /* WatchSync.swift */; };
+		45A6EA211CFADBF5DE8863C2 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70F4C176C276D8E676740AA7 /* WidgetSnapshot.swift */; };
 		46029FA734BB010E9FC5C210 /* HaloOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C612607AED358BA04C90CE /* HaloOrb.swift */; };
+		47F0F9DD5A92CAE13B7568AC /* GymActivityContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6CB5C8A3F7B42095C2C4A23 /* GymActivityContent.swift */; };
 		4F76F6CD23B1F2680A019FCE /* MetricsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A98A386BB46328CE80A5C343 /* MetricsStore.swift */; };
 		50C71883022E91BCF4C48A2A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29BF4C72A80BF1E4BB2157E6 /* Components.swift */; };
 		50F2AE3DCFF2552FB908572C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */; };
+		51ABACA318F8BFBC700059C9 /* GymActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F7C0B1460B63A35D69E2C0F /* GymActivityAttributes.swift */; };
 		51EACB2E6E2C8FE5CCA428AF /* PulsrApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15915CCC97FAA2E039701ADE /* PulsrApp.swift */; };
 		541B568689164783DF7E47DC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4700BD87A91928C4BF2B2CEB /* Theme.swift */; };
 		567ED6A19F59B6DBFF4866D7 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FECFE6D85D8B7AB7576B31BB /* Models.swift */; };
 		5B9F03DD73CE419FE7B903F1 /* HealthKitSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA7E55E304445EB5230359D /* HealthKitSource.swift */; };
 		5BF6FAEFA546B17D488DBCA8 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D870AB283A4E79346BB6DC4 /* Localization.swift */; };
+		5C1CE374CBCD14637EF346B5 /* GymLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35E5C0D688C693A2F89518A /* GymLiveActivity.swift */; };
+		5CFA2F0624AC904A3DEA4401 /* GymSessionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3900ED3A24D736787AD3C374 /* GymSessionViews.swift */; };
 		5E4D9DA94988476ABAAE6059 /* DetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F5B15D28878D11C3F41839 /* DetailViews.swift */; };
 		64804ACB1DB0EB2D6F9840E5 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */; };
+		687D62913F48540C17F91D52 /* GymActivityIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012665F3B9B583869D1793C7 /* GymActivityIntents.swift */; };
+		68BA3FCD18D673FDC0FEA7D1 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70F4C176C276D8E676740AA7 /* WidgetSnapshot.swift */; };
+		69AFBA794107BDA47C3210E4 /* WatchTraining.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA395AC542B99B2D9F7253FB /* WatchTraining.swift */; };
+		6B61E42218C9AE5FADCB0D11 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EFE6A6B6C110F40A34465B1 /* Palette.swift */; };
 		6DDD7696D104CEA76F952260 /* DemoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208DB54989F2A53542682694 /* DemoSource.swift */; };
+		75D58DBFE70820CAF5BC7F92 /* PulsrWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5B8AE99A3833BCC911064A5D /* PulsrWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		776F625DA9B8729B073DFC3F /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */; };
+		780499FB2CF956C2992E6A1F /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EFE6A6B6C110F40A34465B1 /* Palette.swift */; };
 		7B0E58F00C85DAEAF224B8F5 /* DemoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208DB54989F2A53542682694 /* DemoSource.swift */; };
 		7B7E0029A642429F10D6276B /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */; };
+		7DA3F7A677CC9CD74E5E0E2C /* GymActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697AACBF8F908E4297D54CE0 /* GymActivityController.swift */; };
 		8457463C9CEEFCA1BE15B904 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D870AB283A4E79346BB6DC4 /* Localization.swift */; };
 		8497B7A61EAF95F99481BA5D /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49089BEB42391EDA3F288D42 /* TodayView.swift */; };
+		862A8655F2E44601590CEB67 /* RoutineEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CEE2E2F73A847ED4226396 /* RoutineEditorView.swift */; };
 		8EE319E0AAFDAE49A54ABDA9 /* HaloOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C612607AED358BA04C90CE /* HaloOrb.swift */; };
 		944B892B55F2D20D5BEC6F15 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9993480CBB0283542FD7E9 /* OnboardingView.swift */; };
+		95E2DB576DD427BD9CBB0FBD /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D870AB283A4E79346BB6DC4 /* Localization.swift */; };
+		9E71DA984E90CD0BD1518827 /* SmartWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D984C707A240C752AC70513 /* SmartWidgetViews.swift */; };
+		9F2382F90B51A9CD9EFDA6C8 /* Gym.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55251B870B7A43809FAA5173 /* Gym.swift */; };
+		A3396970D5CF8211CED1299C /* GymStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9AC1EECD9E89B3D4DDDE56 /* GymStore.swift */; };
 		A39690B3AEE0487675A2B4B0 /* Insights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF541C71B18425D3D82E04A /* Insights.swift */; };
 		A760CD28AA4F611755497646 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 31065F965D288B262043E762 /* InfoPlist.xcstrings */; };
 		A79A8B95D44BA43F86A3F7EB /* MetricsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A98A386BB46328CE80A5C343 /* MetricsStore.swift */; };
 		A807E8DE7994361BC7D9AE3F /* HealthKitSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA7E55E304445EB5230359D /* HealthKitSource.swift */; };
 		A826FC2B7A8D6A847001D37F /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8ACC48FCDD47F5FA1A38D8 /* TrendsView.swift */; };
+		AD5B601CA7F8189674AE0370 /* SmartWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D984C707A240C752AC70513 /* SmartWidgetViews.swift */; };
+		AF7EBA7CBAE648879488950F /* GymTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E510563326DA4BDA08119EC6 /* GymTests.swift */; };
+		B244F90A588BEF1752F44F2E /* ReminderCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B633223D8A0AB6A08EE5D0 /* ReminderCoordinator.swift */; };
+		C59286051384870760662255 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 815DA9A58FE0DB96A2FDFF43 /* TrainingView.swift */; };
 		C620F86A276497FB0B267C48 /* Orb.metal in Sources */ = {isa = PBXBuildFile; fileRef = 6F6936143473B00E29F9FDC9 /* Orb.metal */; };
 		C6BE53F20C494CD62AB3B346 /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */; };
+		C78C4122D801223A3C2F9047 /* WidgetSnapshotBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3867948CEB5F9CF061FA22E6 /* WidgetSnapshotBuilder.swift */; };
+		CFDAF8E4AA8DD52A529FA0E7 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */; };
+		DA81FCD1320C66D22B89462E /* WatchSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F77382CA5AEDB81EF6B39E9 /* WatchSync.swift */; };
 		DF9F4E5CAD7E461050601174 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FECFE6D85D8B7AB7576B31BB /* Models.swift */; };
+		E002AB78DF648DB17F65A8D6 /* GymActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F7C0B1460B63A35D69E2C0F /* GymActivityAttributes.swift */; };
 		EC562213CE53BC10115A34FF /* CoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50BCEBC1477E3FFF25136146 /* CoachView.swift */; };
 		F151EF89CA6EB8B848038847 /* Insights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF541C71B18425D3D82E04A /* Insights.swift */; };
+		F4844A812F071DF856A866A6 /* ReminderPlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6588BCE7E695E3FAB7CCAA3A /* ReminderPlannerTests.swift */; };
 		F725C5533C1952A88AF39690 /* StressAndBodyAgeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A6F060283B83B120B4B97B9 /* StressAndBodyAgeViews.swift */; };
+		FB2A737D0B905461FC7A14A1 /* GymActivityIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012665F3B9B583869D1793C7 /* GymActivityIntents.swift */; };
+		FBA1F0B38C92A575D9F9CBE6 /* PulsrWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DA300D1123ED77A99C05A5 /* PulsrWidgetsBundle.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,9 +102,27 @@
 			remoteGlobalIDString = F992E4BA75AFB13188934A42;
 			remoteInfo = Pulsr;
 		};
+		976230FFA9E029218B392283 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0080ACC874085D4AEFD598FE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD3DAC07FDBFA9BBD9CF2CF3;
+			remoteInfo = PulsrWidgets;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		77F43B519C748335A126EB59 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				75D58DBFE70820CAF5BC7F92 /* PulsrWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		98DF0ADB30A188A8C8CBA126 /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -84,6 +137,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		012665F3B9B583869D1793C7 /* GymActivityIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymActivityIntents.swift; sourceTree = "<group>"; };
 		03F58D092DB15B2013AC96B6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		12F5B15D28878D11C3F41839 /* DetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViews.swift; sourceTree = "<group>"; };
 		15915CCC97FAA2E039701ADE /* PulsrApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulsrApp.swift; sourceTree = "<group>"; };
@@ -94,37 +148,72 @@
 		21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
 		299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		29BF4C72A80BF1E4BB2157E6 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		29D0C545623B9877A37766AC /* ReminderPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderPlanner.swift; sourceTree = "<group>"; };
+		2C3460B20EECE65E185CFABE /* GymActivityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymActivityTests.swift; sourceTree = "<group>"; };
 		2D870AB283A4E79346BB6DC4 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		2F77382CA5AEDB81EF6B39E9 /* WatchSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSync.swift; sourceTree = "<group>"; };
+		2F9AC1EECD9E89B3D4DDDE56 /* GymStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymStore.swift; sourceTree = "<group>"; };
 		31065F965D288B262043E762 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		3226BAEF936169F483A47534 /* PulsrTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PulsrTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3867948CEB5F9CF061FA22E6 /* WidgetSnapshotBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotBuilder.swift; sourceTree = "<group>"; };
+		3900ED3A24D736787AD3C374 /* GymSessionViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymSessionViews.swift; sourceTree = "<group>"; };
+		3EFE6A6B6C110F40A34465B1 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		3F7C0B1460B63A35D69E2C0F /* GymActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymActivityAttributes.swift; sourceTree = "<group>"; };
+		42DA300D1123ED77A99C05A5 /* PulsrWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulsrWidgetsBundle.swift; sourceTree = "<group>"; };
 		4700BD87A91928C4BF2B2CEB /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		49089BEB42391EDA3F288D42 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
 		4F0338D6E02163BA411643B5 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
 		50BCEBC1477E3FFF25136146 /* CoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachView.swift; sourceTree = "<group>"; };
+		55251B870B7A43809FAA5173 /* Gym.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gym.swift; sourceTree = "<group>"; };
+		5B8AE99A3833BCC911064A5D /* PulsrWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PulsrWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F6306D2279AFDF89445D374 /* PulsrWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PulsrWidgets.entitlements; sourceTree = "<group>"; };
 		5FA7E55E304445EB5230359D /* HealthKitSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSource.swift; sourceTree = "<group>"; };
 		61F90C0A3BF83A9CBDB72A37 /* PulsrWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PulsrWatch.entitlements; sourceTree = "<group>"; };
 		6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		6588BCE7E695E3FAB7CCAA3A /* ReminderPlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderPlannerTests.swift; sourceTree = "<group>"; };
+		697AACBF8F908E4297D54CE0 /* GymActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymActivityController.swift; sourceTree = "<group>"; };
 		6F6936143473B00E29F9FDC9 /* Orb.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Orb.metal; sourceTree = "<group>"; };
+		70F4C176C276D8E676740AA7 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		77B633223D8A0AB6A08EE5D0 /* ReminderCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCoordinator.swift; sourceTree = "<group>"; };
 		7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleCSV.swift; sourceTree = "<group>"; };
+		7D984C707A240C752AC70513 /* SmartWidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartWidgetViews.swift; sourceTree = "<group>"; };
 		7EF541C71B18425D3D82E04A /* Insights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Insights.swift; sourceTree = "<group>"; };
-		7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSync.swift; sourceTree = "<group>"; };
+		815DA9A58FE0DB96A2FDFF43 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		86CEE2E2F73A847ED4226396 /* RoutineEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutineEditorView.swift; sourceTree = "<group>"; };
+		94E1BBA8EA5462521C0CF4D8 /* WidgetGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetGalleryView.swift; sourceTree = "<group>"; };
 		961D76E3941776B8625A7A28 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9834E36040E11235E49BFEE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		9C9993480CBB0283542FD7E9 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		A98A386BB46328CE80A5C343 /* MetricsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricsStore.swift; sourceTree = "<group>"; };
+		AA395AC542B99B2D9F7253FB /* WatchTraining.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTraining.swift; sourceTree = "<group>"; };
 		ABE053FBAD0C3D6A3907F365 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		AE8ACC48FCDD47F5FA1A38D8 /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
 		B8AE0EC236BA92E10837DF7A /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		C35E5C0D688C693A2F89518A /* GymLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymLiveActivity.swift; sourceTree = "<group>"; };
+		C83FEE5752A387ED2ACACBFE /* PulsrSmartWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulsrSmartWidget.swift; sourceTree = "<group>"; };
+		CFD670602F3D8AA5F2C8DA8B /* WidgetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTests.swift; sourceTree = "<group>"; };
 		D1911B3838185E5D08DA5386 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DC325946F69CF79A78C5042C /* PulsrWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulsrWatchApp.swift; sourceTree = "<group>"; };
 		E21922BC0DBB01DF4C850B2F /* Pulsr.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pulsr.entitlements; sourceTree = "<group>"; };
+		E510563326DA4BDA08119EC6 /* GymTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymTests.swift; sourceTree = "<group>"; };
 		E5C612607AED358BA04C90CE /* HaloOrb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HaloOrb.swift; sourceTree = "<group>"; };
 		E8C0647AAF8DB4BE3613D2D4 /* Pulsr.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Pulsr.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EB2C724B0E889BFCD59E56E1 /* PulsrWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PulsrWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EB4F8254CB662FE4A851AA0B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F6CB5C8A3F7B42095C2C4A23 /* GymActivityContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymActivityContent.swift; sourceTree = "<group>"; };
 		FECFE6D85D8B7AB7576B31BB /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		058228686ACCF8B2E13A4558 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				F6CB5C8A3F7B42095C2C4A23 /* GymActivityContent.swift */,
+				697AACBF8F908E4297D54CE0 /* GymActivityController.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
 		080ABE1888A08C4B28F0E36D /* Resources */ = {
 			isa = PBXGroup;
 			children = (
@@ -140,10 +229,13 @@
 			isa = PBXGroup;
 			children = (
 				A7A4C254F9AD3355AEC9628D /* Config */,
+				3F55EFC577B5423239622260 /* HomeWidget */,
 				B27D81A557F01433ABF27D2C /* iOS */,
+				874DFE48CE6BBFB035832201 /* LiveActivity */,
 				5487F1A2F05A6A4B48F6FBF8 /* Shared */,
 				995B2597878DD0CF8152A84F /* Tests */,
 				4C47D72A5DFD31CD07E85A99 /* Watch */,
+				56469AF6D516451F1059EA5A /* Widgets */,
 				39BC8D0DADC2B6E7F95742B4 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -154,8 +246,18 @@
 				E8C0647AAF8DB4BE3613D2D4 /* Pulsr.app */,
 				3226BAEF936169F483A47534 /* PulsrTests.xctest */,
 				EB2C724B0E889BFCD59E56E1 /* PulsrWatch.app */,
+				5B8AE99A3833BCC911064A5D /* PulsrWidgets.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3CCEEC3A7E1E141DA37CFFAA /* Reminders */ = {
+			isa = PBXGroup;
+			children = (
+				77B633223D8A0AB6A08EE5D0 /* ReminderCoordinator.swift */,
+				29D0C545623B9877A37766AC /* ReminderPlanner.swift */,
+			);
+			path = Reminders;
 			sourceTree = "<group>";
 		};
 		3F0152E1DD4B6B657054F4BC /* Shaders */ = {
@@ -166,6 +268,24 @@
 			path = Shaders;
 			sourceTree = "<group>";
 		};
+		3F55EFC577B5423239622260 /* HomeWidget */ = {
+			isa = PBXGroup;
+			children = (
+				7D984C707A240C752AC70513 /* SmartWidgetViews.swift */,
+				70F4C176C276D8E676740AA7 /* WidgetSnapshot.swift */,
+			);
+			path = HomeWidget;
+			sourceTree = "<group>";
+		};
+		45BC7861D218906817F67AAA /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				94E1BBA8EA5462521C0CF4D8 /* WidgetGalleryView.swift */,
+				3867948CEB5F9CF061FA22E6 /* WidgetSnapshotBuilder.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
 		4C47D72A5DFD31CD07E85A99 /* Watch */ = {
 			isa = PBXGroup;
 			children = (
@@ -174,6 +294,7 @@
 				6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */,
 				61F90C0A3BF83A9CBDB72A37 /* PulsrWatch.entitlements */,
 				DC325946F69CF79A78C5042C /* PulsrWatchApp.swift */,
+				AA395AC542B99B2D9F7253FB /* WatchTraining.swift */,
 			);
 			path = Watch;
 			sourceTree = "<group>";
@@ -182,6 +303,8 @@
 			isa = PBXGroup;
 			children = (
 				208DB54989F2A53542682694 /* DemoSource.swift */,
+				55251B870B7A43809FAA5173 /* Gym.swift */,
+				2F9AC1EECD9E89B3D4DDDE56 /* GymStore.swift */,
 				E5C612607AED358BA04C90CE /* HaloOrb.swift */,
 				5FA7E55E304445EB5230359D /* HealthKitSource.swift */,
 				7EF541C71B18425D3D82E04A /* Insights.swift */,
@@ -189,12 +312,25 @@
 				2D870AB283A4E79346BB6DC4 /* Localization.swift */,
 				A98A386BB46328CE80A5C343 /* MetricsStore.swift */,
 				FECFE6D85D8B7AB7576B31BB /* Models.swift */,
-				7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */,
+				3EFE6A6B6C110F40A34465B1 /* Palette.swift */,
 				7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */,
 				21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */,
 				4700BD87A91928C4BF2B2CEB /* Theme.swift */,
+				2F77382CA5AEDB81EF6B39E9 /* WatchSync.swift */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		56469AF6D516451F1059EA5A /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				C35E5C0D688C693A2F89518A /* GymLiveActivity.swift */,
+				9834E36040E11235E49BFEE2 /* Info.plist */,
+				C83FEE5752A387ED2ACACBFE /* PulsrSmartWidget.swift */,
+				5F6306D2279AFDF89445D374 /* PulsrWidgets.entitlements */,
+				42DA300D1123ED77A99C05A5 /* PulsrWidgetsBundle.swift */,
+			);
+			path = Widgets;
 			sourceTree = "<group>";
 		};
 		647B347A45EC03DB5670014B /* Views */ = {
@@ -204,20 +340,36 @@
 				50BCEBC1477E3FFF25136146 /* CoachView.swift */,
 				29BF4C72A80BF1E4BB2157E6 /* Components.swift */,
 				12F5B15D28878D11C3F41839 /* DetailViews.swift */,
+				3900ED3A24D736787AD3C374 /* GymSessionViews.swift */,
 				4F0338D6E02163BA411643B5 /* JournalView.swift */,
 				9C9993480CBB0283542FD7E9 /* OnboardingView.swift */,
+				86CEE2E2F73A847ED4226396 /* RoutineEditorView.swift */,
 				03F58D092DB15B2013AC96B6 /* SettingsView.swift */,
 				1A6F060283B83B120B4B97B9 /* StressAndBodyAgeViews.swift */,
 				49089BEB42391EDA3F288D42 /* TodayView.swift */,
+				815DA9A58FE0DB96A2FDFF43 /* TrainingView.swift */,
 				AE8ACC48FCDD47F5FA1A38D8 /* TrendsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
+		874DFE48CE6BBFB035832201 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				3F7C0B1460B63A35D69E2C0F /* GymActivityAttributes.swift */,
+				012665F3B9B583869D1793C7 /* GymActivityIntents.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
 		995B2597878DD0CF8152A84F /* Tests */ = {
 			isa = PBXGroup;
 			children = (
+				2C3460B20EECE65E185CFABE /* GymActivityTests.swift */,
+				E510563326DA4BDA08119EC6 /* GymTests.swift */,
+				6588BCE7E695E3FAB7CCAA3A /* ReminderPlannerTests.swift */,
 				17DA67D1F88F6B227085D67C /* ScoreEngineTests.swift */,
+				CFD670602F3D8AA5F2C8DA8B /* WidgetTests.swift */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
@@ -234,9 +386,12 @@
 			isa = PBXGroup;
 			children = (
 				15915CCC97FAA2E039701ADE /* PulsrApp.swift */,
+				058228686ACCF8B2E13A4558 /* LiveActivity */,
+				3CCEEC3A7E1E141DA37CFFAA /* Reminders */,
 				080ABE1888A08C4B28F0E36D /* Resources */,
 				3F0152E1DD4B6B657054F4BC /* Shaders */,
 				647B347A45EC03DB5670014B /* Views */,
+				45BC7861D218906817F67AAA /* Widget */,
 			);
 			path = iOS;
 			sourceTree = "<group>";
@@ -262,18 +417,38 @@
 			productReference = EB2C724B0E889BFCD59E56E1 /* PulsrWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
+		CD3DAC07FDBFA9BBD9CF2CF3 /* PulsrWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B5B3CF590EA99DFE7EA8FD6 /* Build configuration list for PBXNativeTarget "PulsrWidgets" */;
+			buildPhases = (
+				32AA09E8CFCC0ADB4BAA00D8 /* Sources */,
+				F9AC882482F65397BDC3E68F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PulsrWidgets;
+			packageProductDependencies = (
+			);
+			productName = PulsrWidgets;
+			productReference = 5B8AE99A3833BCC911064A5D /* PulsrWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		F992E4BA75AFB13188934A42 /* Pulsr */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = EC5D73E6279BDD28F4A570B0 /* Build configuration list for PBXNativeTarget "Pulsr" */;
 			buildPhases = (
 				7419702B43E9F8656D2C3D9D /* Sources */,
 				94AA9D03F54D7931EBF47045 /* Resources */,
+				77F43B519C748335A126EB59 /* Embed Foundation Extensions */,
 				98DF0ADB30A188A8C8CBA126 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				5FC3716A2206F7D0382143C0 /* PBXTargetDependency */,
+				4A2FD64733AF2882373082A5 /* PBXTargetDependency */,
 			);
 			name = Pulsr;
 			packageProductDependencies = (
@@ -313,6 +488,10 @@
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
+					CD3DAC07FDBFA9BBD9CF2CF3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
 					F992E4BA75AFB13188934A42 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
@@ -339,6 +518,7 @@
 			projectRoot = "";
 			targets = (
 				F992E4BA75AFB13188934A42 /* Pulsr */,
+				CD3DAC07FDBFA9BBD9CF2CF3 /* PulsrWidgets */,
 				9D3AF1821A373BF30B88261E /* PulsrWatch */,
 				FD0E2880104A6CF1147D2C9F /* PulsrTests */,
 			);
@@ -366,6 +546,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F9AC882482F65397BDC3E68F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFDAF8E4AA8DD52A529FA0E7 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -374,17 +562,37 @@
 			buildActionMask = 2147483647;
 			files = (
 				6DDD7696D104CEA76F952260 /* DemoSource.swift in Sources */,
+				9F2382F90B51A9CD9EFDA6C8 /* Gym.swift in Sources */,
+				1C8058F092439983D906C51E /* GymStore.swift in Sources */,
 				8EE319E0AAFDAE49A54ABDA9 /* HaloOrb.swift in Sources */,
 				5B9F03DD73CE419FE7B903F1 /* HealthKitSource.swift in Sources */,
 				A39690B3AEE0487675A2B4B0 /* Insights.swift in Sources */,
 				5BF6FAEFA546B17D488DBCA8 /* Localization.swift in Sources */,
 				A79A8B95D44BA43F86A3F7EB /* MetricsStore.swift in Sources */,
 				DF9F4E5CAD7E461050601174 /* Models.swift in Sources */,
-				267167CA623CFCE204FACE74 /* ProfileSync.swift in Sources */,
+				780499FB2CF956C2992E6A1F /* Palette.swift in Sources */,
 				21451346808F8BDFBA2DE29C /* PulsrWatchApp.swift in Sources */,
 				2A551D45A56F2DAE2388DEDD /* ScaleCSV.swift in Sources */,
 				C6BE53F20C494CD62AB3B346 /* ScoreEngine.swift in Sources */,
 				1D9692AE9530EB9BCA19543D /* Theme.swift in Sources */,
+				DA81FCD1320C66D22B89462E /* WatchSync.swift in Sources */,
+				69AFBA794107BDA47C3210E4 /* WatchTraining.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		32AA09E8CFCC0ADB4BAA00D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51ABACA318F8BFBC700059C9 /* GymActivityAttributes.swift in Sources */,
+				FB2A737D0B905461FC7A14A1 /* GymActivityIntents.swift in Sources */,
+				5C1CE374CBCD14637EF346B5 /* GymLiveActivity.swift in Sources */,
+				95E2DB576DD427BD9CBB0FBD /* Localization.swift in Sources */,
+				0608E1838CB08EC1ECF29302 /* Palette.swift in Sources */,
+				2407672E299642B54AD47B16 /* PulsrSmartWidget.swift in Sources */,
+				FBA1F0B38C92A575D9F9CBE6 /* PulsrWidgetsBundle.swift in Sources */,
+				AD5B601CA7F8189674AE0370 /* SmartWidgetViews.swift in Sources */,
+				45A6EA211CFADBF5DE8863C2 /* WidgetSnapshot.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -397,6 +605,13 @@
 				50C71883022E91BCF4C48A2A /* Components.swift in Sources */,
 				7B0E58F00C85DAEAF224B8F5 /* DemoSource.swift in Sources */,
 				5E4D9DA94988476ABAAE6059 /* DetailViews.swift in Sources */,
+				27BBE9E17DBF21A1929AE6A2 /* Gym.swift in Sources */,
+				E002AB78DF648DB17F65A8D6 /* GymActivityAttributes.swift in Sources */,
+				47F0F9DD5A92CAE13B7568AC /* GymActivityContent.swift in Sources */,
+				7DA3F7A677CC9CD74E5E0E2C /* GymActivityController.swift in Sources */,
+				687D62913F48540C17F91D52 /* GymActivityIntents.swift in Sources */,
+				5CFA2F0624AC904A3DEA4401 /* GymSessionViews.swift in Sources */,
+				A3396970D5CF8211CED1299C /* GymStore.swift in Sources */,
 				46029FA734BB010E9FC5C210 /* HaloOrb.swift in Sources */,
 				A807E8DE7994361BC7D9AE3F /* HealthKitSource.swift in Sources */,
 				F151EF89CA6EB8B848038847 /* Insights.swift in Sources */,
@@ -406,15 +621,24 @@
 				567ED6A19F59B6DBFF4866D7 /* Models.swift in Sources */,
 				944B892B55F2D20D5BEC6F15 /* OnboardingView.swift in Sources */,
 				C620F86A276497FB0B267C48 /* Orb.metal in Sources */,
-				2FA2CFC6E8961D9EC115DB7F /* ProfileSync.swift in Sources */,
+				6B61E42218C9AE5FADCB0D11 /* Palette.swift in Sources */,
 				51EACB2E6E2C8FE5CCA428AF /* PulsrApp.swift in Sources */,
+				B244F90A588BEF1752F44F2E /* ReminderCoordinator.swift in Sources */,
+				285451396994884C5E081A89 /* ReminderPlanner.swift in Sources */,
+				862A8655F2E44601590CEB67 /* RoutineEditorView.swift in Sources */,
 				2A2CAB360910EF226860BD0C /* ScaleCSV.swift in Sources */,
 				7B7E0029A642429F10D6276B /* ScoreEngine.swift in Sources */,
 				24F19C74B7DE8DB14833A2A7 /* SettingsView.swift in Sources */,
+				9E71DA984E90CD0BD1518827 /* SmartWidgetViews.swift in Sources */,
 				F725C5533C1952A88AF39690 /* StressAndBodyAgeViews.swift in Sources */,
 				541B568689164783DF7E47DC /* Theme.swift in Sources */,
 				8497B7A61EAF95F99481BA5D /* TodayView.swift in Sources */,
+				C59286051384870760662255 /* TrainingView.swift in Sources */,
 				A826FC2B7A8D6A847001D37F /* TrendsView.swift in Sources */,
+				43870E0DC5BD520BAC037E3D /* WatchSync.swift in Sources */,
+				121787321BEBFFCD0FA29AA2 /* WidgetGalleryView.swift in Sources */,
+				68BA3FCD18D673FDC0FEA7D1 /* WidgetSnapshot.swift in Sources */,
+				C78C4122D801223A3C2F9047 /* WidgetSnapshotBuilder.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -422,7 +646,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0BD3838D93F5F11430D5FB7D /* GymActivityTests.swift in Sources */,
+				AF7EBA7CBAE648879488950F /* GymTests.swift in Sources */,
+				F4844A812F071DF856A866A6 /* ReminderPlannerTests.swift in Sources */,
 				28ECA18477CF9876560049E3 /* ScoreEngineTests.swift in Sources */,
+				1EF8AB2D6812FEB8847C4F41 /* WidgetTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -433,6 +661,11 @@
 			isa = PBXTargetDependency;
 			target = F992E4BA75AFB13188934A42 /* Pulsr */;
 			targetProxy = 19C0D1F11FE3D7E307CA8F2B /* PBXContainerItemProxy */;
+		};
+		4A2FD64733AF2882373082A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CD3DAC07FDBFA9BBD9CF2CF3 /* PulsrWidgets */;
+			targetProxy = 976230FFA9E029218B392283 /* PBXContainerItemProxy */;
 		};
 		5FC3716A2206F7D0382143C0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -487,6 +720,23 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).pulsr";
 				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		942F62825D6CB4AB08317787 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/PulsrWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).pulsr.widgets";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
@@ -573,6 +823,23 @@
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pulsr.app/Pulsr";
+			};
+			name = Debug;
+		};
+		CD8523066B96D101CBE278B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/PulsrWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).pulsr.widgets";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -672,6 +939,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2B5B3CF590EA99DFE7EA8FD6 /* Build configuration list for PBXNativeTarget "PulsrWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD8523066B96D101CBE278B2 /* Debug */,
+				942F62825D6CB4AB08317787 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		40CD3A52EC43AAC5AD93D1BF /* Build configuration list for PBXProject "Pulsr" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

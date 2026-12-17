@@ -12,6 +12,28 @@
         }
       }
     },
+    "%@ %@ in 30 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@ em 30 dias"
+          }
+        }
+      }
+    },
+    "%@ (copy)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (cópia)"
+          }
+        }
+      }
+    },
     "%@ days logged": {
       "extractionState": "manual",
       "localizations": {
@@ -19,6 +41,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ dias registrados"
+          }
+        }
+      }
+    },
+    "%@ exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ exercícios"
+          }
+        }
+      }
+    },
+    "%@ exercises · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ exercícios · %@"
+          }
+        }
+      }
+    },
+    "%@ h": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ h"
           }
         }
       }
@@ -67,6 +122,50 @@
         }
       }
     },
+    "%@ min": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min"
+          }
+        }
+      }
+    },
+    "%@ of %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ de %@"
+          }
+        }
+      }
+    },
+    "%@ of %@ sets": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ de %@ séries"
+          }
+        }
+      }
+    },
+    "%@ of %@ sets · started %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ de %@ séries · começou às %@"
+          }
+        }
+      }
+    },
     "%@ pts": {
       "extractionState": "manual",
       "localizations": {
@@ -74,6 +173,61 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ pts"
+          }
+        }
+      }
+    },
+    "%@ reps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ reps"
+          }
+        }
+      }
+    },
+    "%@ sets": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ séries"
+          }
+        }
+      }
+    },
+    "%@ sets · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ séries · %@"
+          }
+        }
+      }
+    },
+    "%@ sets · %@ reps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ séries · %@ repetições"
+          }
+        }
+      }
+    },
+    "%@ sets · %@ × %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ séries · %@ × %@"
           }
         }
       }
@@ -111,6 +265,50 @@
         }
       }
     },
+    "%@ · %@–%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@–%@"
+          }
+        }
+      }
+    },
+    "%@ · S%@ ✓": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · S%@ ✓"
+          }
+        }
+      }
+    },
+    "%@ · set %@ of %@ · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · série %@ de %@ · %@"
+          }
+        }
+      }
+    },
+    "%@%%": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%%"
+          }
+        }
+      }
+    },
     "%@%% body fat": {
       "extractionState": "manual",
       "localizations": {
@@ -122,6 +320,17 @@
         }
       }
     },
+    "%@, %@, completed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@, concluído"
+          }
+        }
+      }
+    },
     "%@/%@ metrics": {
       "extractionState": "manual",
       "localizations": {
@@ -129,6 +338,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@/%@ métricas"
+          }
+        }
+      }
+    },
+    "%@–%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@–%@"
+          }
+        }
+      }
+    },
+    "+15 s": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+15 s"
           }
         }
       }
@@ -188,6 +419,17 @@
         }
       }
     },
+    "Ab Wheel Rollout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roda abdominal"
+          }
+        }
+      }
+    },
     "About": {
       "extractionState": "manual",
       "localizations": {
@@ -217,6 +459,105 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atividades"
+          }
+        }
+      }
+    },
+    "Add": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar"
+          }
+        }
+      }
+    },
+    "Add 15 seconds": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar 15 segundos"
+          }
+        }
+      }
+    },
+    "Add custom exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar exercício personalizado"
+          }
+        }
+      }
+    },
+    "Add exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar exercício"
+          }
+        }
+      }
+    },
+    "Add exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar exercícios"
+          }
+        }
+      }
+    },
+    "Add it once and it stays available for your other routines.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione uma vez e ele fica disponível para as suas outras rotinas."
+          }
+        }
+      }
+    },
+    "Add set": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar série"
+          }
+        }
+      }
+    },
+    "Add “%@” as a new exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar “%@” como novo exercício"
+          }
+        }
+      }
+    },
+    "Adds 15 seconds to the rest.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adiciona 15 segundos ao descanso."
           }
         }
       }
@@ -254,6 +595,28 @@
         }
       }
     },
+    "All": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos"
+          }
+        }
+      }
+    },
+    "All sets done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as séries feitas"
+          }
+        }
+      }
+    },
     "Answer the journal for a few weeks — each behavior needs at least %@ “yes” and %@ “no” days to show its impact.": {
       "extractionState": "manual",
       "localizations": {
@@ -287,6 +650,17 @@
         }
       }
     },
+    "Apple Watch workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino do Apple Watch"
+          }
+        }
+      }
+    },
     "Ask anything about your data": {
       "extractionState": "manual",
       "localizations": {
@@ -316,6 +690,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dormindo"
+          }
+        }
+      }
+    },
+    "Average heart rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência cardíaca média"
           }
         }
       }
@@ -386,6 +771,61 @@
         }
       }
     },
+    "Back": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Costas"
+          }
+        }
+      }
+    },
+    "Back Extension": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extensão lombar"
+          }
+        }
+      }
+    },
+    "Back Squat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agachamento livre"
+          }
+        }
+      }
+    },
+    "Barbell Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca direta"
+          }
+        }
+      }
+    },
+    "Barbell Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remada curvada"
+          }
+        }
+      }
+    },
     "Basal metabolism": {
       "extractionState": "manual",
       "localizations": {
@@ -404,6 +844,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "Basquete"
+          }
+        }
+      }
+    },
+    "Bedtime": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dormir às"
+          }
+        }
+      }
+    },
+    "Bench Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino reto"
+          }
+        }
+      }
+    },
+    "Bench press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino reto"
+          }
+        }
+      }
+    },
+    "Biceps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bíceps"
           }
         }
       }
@@ -507,6 +991,17 @@
         }
       }
     },
+    "Bodyweight": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peso corporal"
+          }
+        }
+      }
+    },
     "Bone mass": {
       "extractionState": "manual",
       "localizations": {
@@ -529,6 +1024,17 @@
         }
       }
     },
+    "Bulgarian Split Squat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agachamento búlgaro"
+          }
+        }
+      }
+    },
     "CALIBRATING": {
       "extractionState": "manual",
       "localizations": {
@@ -536,6 +1042,61 @@
           "stringUnit": {
             "state": "translated",
             "value": "CALIBRANDO"
+          }
+        }
+      }
+    },
+    "Cable Crossover": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crossover"
+          }
+        }
+      }
+    },
+    "Cable Crunch": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abdominal na polia"
+          }
+        }
+      }
+    },
+    "Cable Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca no cabo"
+          }
+        }
+      }
+    },
+    "Cable Kickback": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coice no cabo"
+          }
+        }
+      }
+    },
+    "Cable crossover": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crossover"
           }
         }
       }
@@ -551,6 +1112,28 @@
         }
       }
     },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Cardio": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cardio"
+          }
+        }
+      }
+    },
     "Cardiovascular load on a 0–21 scale with a target for the day.": {
       "extractionState": "manual",
       "localizations": {
@@ -558,6 +1141,61 @@
           "stringUnit": {
             "state": "translated",
             "value": "Carga cardiovascular em uma escala de 0 a 21, com uma meta para o dia."
+          }
+        }
+      }
+    },
+    "Change": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trocar"
+          }
+        }
+      }
+    },
+    "Chest": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peito"
+          }
+        }
+      }
+    },
+    "Chest Dip": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paralelas (peito)"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolher"
+          }
+        }
+      }
+    },
+    "Close-Grip Bench Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino fechado"
           }
         }
       }
@@ -584,6 +1222,17 @@
         }
       }
     },
+    "Complete set": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluir série"
+          }
+        }
+      }
+    },
     "Composition": {
       "extractionState": "manual",
       "localizations": {
@@ -591,6 +1240,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Composição"
+          }
+        }
+      }
+    },
+    "Concentration Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca concentrada"
           }
         }
       }
@@ -617,6 +1277,17 @@
         }
       }
     },
+    "Continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
     "Core": {
       "extractionState": "manual",
       "localizations": {
@@ -628,6 +1299,28 @@
         }
       }
     },
+    "Create a routine for each gym day, such as Chest or Legs, with the exercises in the order you do them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie uma rotina para cada dia de academia, como Peito ou Pernas, com os exercícios na ordem em que você os faz."
+          }
+        }
+      }
+    },
+    "Create routines in the Training tab of Pulsr on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie rotinas na aba Treinos do Pulsr no seu iPhone."
+          }
+        }
+      }
+    },
     "Cross Training": {
       "extractionState": "manual",
       "localizations": {
@@ -635,6 +1328,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Treino cruzado"
+          }
+        }
+      }
+    },
+    "Crunch": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abdominal supra"
+          }
+        }
+      }
+    },
+    "Custom exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exercício personalizado"
           }
         }
       }
@@ -657,6 +1372,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ciclismo"
+          }
+        }
+      }
+    },
+    "DEMO": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEMO"
           }
         }
       }
@@ -716,6 +1442,17 @@
         }
       }
     },
+    "Day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dia"
+          }
+        }
+      }
+    },
     "Day Strain": {
       "extractionState": "manual",
       "localizations": {
@@ -723,6 +1460,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esforço do dia"
+          }
+        }
+      }
+    },
+    "Deadlift": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Levantamento terra"
+          }
+        }
+      }
+    },
+    "Decline Bench Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino declinado"
           }
         }
       }
@@ -749,6 +1508,83 @@
         }
       }
     },
+    "Delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar"
+          }
+        }
+      }
+    },
+    "Delete custom exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar exercício personalizado"
+          }
+        }
+      }
+    },
+    "Delete exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar exercício"
+          }
+        }
+      }
+    },
+    "Delete routine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar rotina"
+          }
+        }
+      }
+    },
+    "Delete session": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar treino"
+          }
+        }
+      }
+    },
+    "Delete this session?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar este treino?"
+          }
+        }
+      }
+    },
+    "Delete “%@”?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar “%@”?"
+          }
+        }
+      }
+    },
     "Demo data": {
       "extractionState": "manual",
       "localizations": {
@@ -756,6 +1592,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dados de demonstração"
+          }
+        }
+      }
+    },
+    "Discard exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar exercício"
+          }
+        }
+      }
+    },
+    "Discard this workout?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar este treino?"
+          }
+        }
+      }
+    },
+    "Discard workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar treino"
+          }
+        }
+      }
+    },
+    "Discard “%@”?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar “%@”?"
           }
         }
       }
@@ -771,6 +1651,94 @@
         }
       }
     },
+    "Double tap to collapse": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque duas vezes para recolher"
+          }
+        }
+      }
+    },
+    "Double tap to expand": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque duas vezes para expandir"
+          }
+        }
+      }
+    },
+    "Dumbbell Bench Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino reto com halteres"
+          }
+        }
+      }
+    },
+    "Dumbbell Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca alternada"
+          }
+        }
+      }
+    },
+    "Dumbbell Fly": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crucifixo com halteres"
+          }
+        }
+      }
+    },
+    "Dumbbell Shoulder Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenvolvimento com halteres"
+          }
+        }
+      }
+    },
+    "Duplicate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicar"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duração"
+          }
+        }
+      }
+    },
     "Early estimate · %@ days logged": {
       "extractionState": "manual",
       "localizations": {
@@ -782,6 +1750,17 @@
         }
       }
     },
+    "Edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
+        }
+      }
+    },
     "Elliptical": {
       "extractionState": "manual",
       "localizations": {
@@ -789,6 +1768,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Elíptico"
+          }
+        }
+      }
+    },
+    "Elliptical Trainer": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elíptico"
+          }
+        }
+      }
+    },
+    "Ended": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fim"
+          }
+        }
+      }
+    },
+    "Ends the rest now.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encerra o descanso agora."
           }
         }
       }
@@ -837,6 +1849,28 @@
         }
       }
     },
+    "Exercise name": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome do exercício"
+          }
+        }
+      }
+    },
+    "Exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exercícios"
+          }
+        }
+      }
+    },
     "Explore with demo data": {
       "extractionState": "manual",
       "localizations": {
@@ -844,6 +1878,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Explorar com dados de demonstração"
+          }
+        }
+      }
+    },
+    "Face Pull": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face pull"
+          }
+        }
+      }
+    },
+    "Fat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gordura"
           }
         }
       }
@@ -870,6 +1926,50 @@
         }
       }
     },
+    "Filled": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preenchido"
+          }
+        }
+      }
+    },
+    "Finish early": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluir antes"
+          }
+        }
+      }
+    },
+    "Finish the workout in Pulsr": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finalize o treino no Pulsr"
+          }
+        }
+      }
+    },
+    "Finish workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluir treino"
+          }
+        }
+      }
+    },
     "Football": {
       "extractionState": "manual",
       "localizations": {
@@ -881,6 +1981,39 @@
         }
       }
     },
+    "Free workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino livre"
+          }
+        }
+      }
+    },
+    "Front Raise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elevação frontal"
+          }
+        }
+      }
+    },
+    "Front Squat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agachamento frontal"
+          }
+        }
+      }
+    },
     "Functional": {
       "extractionState": "manual",
       "localizations": {
@@ -888,6 +2021,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "Funcional"
+          }
+        }
+      }
+    },
+    "Glute Bridge": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponte de glúteos"
+          }
+        }
+      }
+    },
+    "Glutes": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glúteos"
+          }
+        }
+      }
+    },
+    "Go": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai"
+          }
+        }
+      }
+    },
+    "Go!": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai!"
           }
         }
       }
@@ -965,6 +2142,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "PREJUDICA"
+          }
+        }
+      }
+    },
+    "Hack Squat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agachamento hack"
+          }
+        }
+      }
+    },
+    "Hammer Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca martelo"
+          }
+        }
+      }
+    },
+    "Hanging Leg Raise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elevação de pernas na barra"
           }
         }
       }
@@ -1101,6 +2311,50 @@
         }
       }
     },
+    "Hip Abduction Machine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cadeira abdutora"
+          }
+        }
+      }
+    },
+    "Hip Adduction Machine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cadeira adutora"
+          }
+        }
+      }
+    },
+    "Hip Thrust": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elevação pélvica"
+          }
+        }
+      }
+    },
+    "History": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histórico"
+          }
+        }
+      }
+    },
     "Hours slept vs. needed · 14 days": {
       "extractionState": "manual",
       "localizations": {
@@ -1152,6 +2406,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Como posso melhorar minha VFC?"
+          }
+        }
+      }
+    },
+    "How did it feel?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como foi?"
           }
         }
       }
@@ -1233,6 +2498,72 @@
         }
       }
     },
+    "In progress": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em andamento"
+          }
+        }
+      }
+    },
+    "Incline Bench Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino inclinado"
+          }
+        }
+      }
+    },
+    "Incline Dumbbell Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino inclinado com halteres"
+          }
+        }
+      }
+    },
+    "Incline bench press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino inclinado"
+          }
+        }
+      }
+    },
+    "It has been %@ days since your last weigh-in.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Já se passaram %@ dias desde a sua última pesagem."
+          }
+        }
+      }
+    },
+    "It is removed from %@. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ela é removida de %@. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
     "Journal": {
       "extractionState": "manual",
       "localizations": {
@@ -1251,6 +2582,61 @@
           "stringUnit": {
             "state": "translated",
             "value": "Insights do diário"
+          }
+        }
+      }
+    },
+    "Journal at 22:00": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diário às 22:00"
+          }
+        }
+      }
+    },
+    "Journal done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diário preenchido"
+          }
+        }
+      }
+    },
+    "Journal pending": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diário pendente"
+          }
+        }
+      }
+    },
+    "Jump Rope": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pular corda"
+          }
+        }
+      }
+    },
+    "Keep editing": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar editando"
           }
         }
       }
@@ -1277,6 +2663,39 @@
         }
       }
     },
+    "Last: %@ %@ · %@ days ago": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última: %@ %@ · há %@ dias"
+          }
+        }
+      }
+    },
+    "Last: finish workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Último: finalizar treino"
+          }
+        }
+      }
+    },
+    "Lat Pulldown": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puxada frontal"
+          }
+        }
+      }
+    },
     "Late meal": {
       "extractionState": "manual",
       "localizations": {
@@ -1284,6 +2703,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Refeição tarde"
+          }
+        }
+      }
+    },
+    "Lateral Raise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elevação lateral"
           }
         }
       }
@@ -1310,6 +2740,50 @@
         }
       }
     },
+    "Leave the load empty for bodyweight exercises. When you log this routine, the sets start from what you did last time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deixe a carga vazia em exercícios com o peso do corpo. Ao registrar esta rotina, as séries começam com o que você fez da última vez."
+          }
+        }
+      }
+    },
+    "Leg Extension": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cadeira extensora"
+          }
+        }
+      }
+    },
+    "Leg Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leg press"
+          }
+        }
+      }
+    },
+    "Legs": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pernas"
+          }
+        }
+      }
+    },
     "Light": {
       "extractionState": "manual",
       "localizations": {
@@ -1317,6 +2791,72 @@
           "stringUnit": {
             "state": "translated",
             "value": "Leve"
+          }
+        }
+      }
+    },
+    "Live Activities are turned off for Pulsr. Turn them on in Settings → Pulsr → Live Activities.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As Atividades ao Vivo estão desativadas para o Pulsr. Ative-as em Ajustes → Pulsr → Atividades ao Vivo."
+          }
+        }
+      }
+    },
+    "Live Activity during workouts": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atividade ao Vivo durante o treino"
+          }
+        }
+      }
+    },
+    "Load": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga"
+          }
+        }
+      }
+    },
+    "Log a workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrar treino"
+          }
+        }
+      }
+    },
+    "Log what you did yesterday to keep your insights accurate.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registre o que você fez ontem para manter suas análises precisas."
+          }
+        }
+      }
+    },
+    "Log workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrar treino"
           }
         }
       }
@@ -1332,6 +2872,17 @@
         }
       }
     },
+    "Lying Leg Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesa flexora"
+          }
+        }
+      }
+    },
     "MEDIUM": {
       "extractionState": "manual",
       "localizations": {
@@ -1339,6 +2890,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "MÉDIO"
+          }
+        }
+      }
+    },
+    "Machine Chest Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supino na máquina"
           }
         }
       }
@@ -1376,6 +2938,28 @@
         }
       }
     },
+    "Mark set %@ done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcar série %@ como feita"
+          }
+        }
+      }
+    },
+    "Marks the current set done and starts the rest.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marca a série atual como concluída e inicia o descanso."
+          }
+        }
+      }
+    },
     "Martial Arts": {
       "extractionState": "manual",
       "localizations": {
@@ -1405,6 +2989,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "FC máx.: %@ bpm"
+          }
+        }
+      }
+    },
+    "Max heart rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência cardíaca máxima"
           }
         }
       }
@@ -1497,6 +3092,28 @@
         }
       }
     },
+    "More": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais"
+          }
+        }
+      }
+    },
+    "Morning": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manhã"
+          }
+        }
+      }
+    },
     "Morning sunlight": {
       "extractionState": "manual",
       "localizations": {
@@ -1515,6 +3132,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "A maior parte do seu dia foi na zona de estresse baixo."
+          }
+        }
+      }
+    },
+    "Muscle group": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo muscular"
           }
         }
       }
@@ -1574,6 +3202,61 @@
         }
       }
     },
+    "New routine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova rotina"
+          }
+        }
+      }
+    },
+    "Next": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo"
+          }
+        }
+      }
+    },
+    "Next exercise: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo exercício: %@."
+          }
+        }
+      }
+    },
+    "Next workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo treino"
+          }
+        }
+      }
+    },
+    "Next: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo: %@"
+          }
+        }
+      }
+    },
     "No": {
       "extractionState": "manual",
       "localizations": {
@@ -1581,6 +3264,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não"
+          }
+        }
+      }
+    },
+    "No Apple Watch workout recorded that day yet. Track your gym sessions with the Workout app on your watch and Pulsr links them here once they reach Apple Health.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum treino do Apple Watch registrado nesse dia ainda. Registre seus treinos de academia com o app Treino do relógio e o Pulsr os vincula aqui assim que chegarem ao app Saúde."
           }
         }
       }
@@ -1614,6 +3308,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ainda sem frequência cardíaca diurna. O estresse é estimado pela frequência cardíaca em relação à sua linha de base de repouso."
+          }
+        }
+      }
+    },
+    "No exercises yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum exercício ainda"
+          }
+        }
+      }
+    },
+    "No routine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem rotina"
+          }
+        }
+      }
+    },
+    "No sleep data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem dados de sono"
           }
         }
       }
@@ -1662,6 +3389,72 @@
         }
       }
     },
+    "No workout matched this session automatically. Choose the one your watch recorded.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum treino correspondeu a esta sessão automaticamente. Escolha o que o seu relógio registrou."
+          }
+        }
+      }
+    },
+    "Not done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não feito"
+          }
+        }
+      }
+    },
+    "Not in the list? Add it once and it stays available for your other routines.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não está na lista? Adicione uma vez e ele fica disponível para suas outras rotinas."
+          }
+        }
+      }
+    },
+    "Not linked. Choose the workout your watch recorded for this session.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não vinculado. Escolha o treino que o seu relógio registrou para esta sessão."
+          }
+        }
+      }
+    },
+    "Note": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anotação"
+          }
+        }
+      }
+    },
+    "Notifications are turned off for Pulsr. Turn them on in Settings → Notifications → Pulsr to receive reminders.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As notificações do Pulsr estão desativadas. Ative-as em Ajustes → Notificações → Pulsr para receber os lembretes."
+          }
+        }
+      }
+    },
     "OFFLINE MODE": {
       "extractionState": "manual",
       "localizations": {
@@ -1706,6 +3499,61 @@
         }
       }
     },
+    "Off": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desligado"
+          }
+        }
+      }
+    },
+    "One-Arm Dumbbell Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remada unilateral com halter"
+          }
+        }
+      }
+    },
+    "Open Pulsr once to load your day. The widget then follows your recovery, workouts, bedtime and weigh-ins.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra o Pulsr uma vez para carregar o seu dia. Depois o widget acompanha a recuperação, os treinos, o horário de dormir e as pesagens."
+          }
+        }
+      }
+    },
+    "Open Pulsr to load your day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra o Pulsr para carregar o dia"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        }
+      }
+    },
     "Open source. No subscription. Your health data never leaves your iPhone.": {
       "extractionState": "manual",
       "localizations": {
@@ -1739,6 +3587,28 @@
         }
       }
     },
+    "Overhead Press": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenvolvimento com barra"
+          }
+        }
+      }
+    },
+    "Overhead Triceps Extension": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps francês"
+          }
+        }
+      }
+    },
     "PULSR": {
       "extractionState": "manual",
       "localizations": {
@@ -1757,6 +3627,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "PULSR COACH"
+          }
+        }
+      }
+    },
+    "Pec Deck": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voador (peck deck)"
+          }
+        }
+      }
+    },
+    "Pending": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendente"
+          }
+        }
+      }
+    },
+    "Per muscle group": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por grupo muscular"
           }
         }
       }
@@ -1794,6 +3697,17 @@
         }
       }
     },
+    "Plank": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prancha"
+          }
+        }
+      }
+    },
     "Poor": {
       "extractionState": "manual",
       "localizations": {
@@ -1801,6 +3715,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ruim"
+          }
+        }
+      }
+    },
+    "Preacher Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosca Scott"
           }
         }
       }
@@ -1849,6 +3774,17 @@
         }
       }
     },
+    "Pull-up": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra fixa"
+          }
+        }
+      }
+    },
     "Pulsr is not a medical device and does not diagnose anything.": {
       "extractionState": "manual",
       "localizations": {
@@ -1878,6 +3814,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Pulsr ainda está aprendendo sua linha de base, então as pontuações devem se estabilizar ao longo da primeira semana."
+          }
+        }
+      }
+    },
+    "Push-up": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flexão de braço"
           }
         }
       }
@@ -1922,6 +3869,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "REM"
+          }
+        }
+      }
+    },
+    "REPS": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REPS"
           }
         }
       }
@@ -1992,6 +3950,17 @@
         }
       }
     },
+    "Rear Delt Fly": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crucifixo invertido"
+          }
+        }
+      }
+    },
     "Recovery": {
       "extractionState": "manual",
       "localizations": {
@@ -2021,6 +3990,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Análise de impacto na recuperação"
+          }
+        }
+      }
+    },
+    "Recovery and strain during the day, your workout while you train, bedtime in the evening and your weight on weigh-in mornings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação e esforço durante o dia, o treino enquanto você treina, o horário de dormir à noite e o seu peso nas manhãs de pesagem."
           }
         }
       }
@@ -2080,6 +4060,39 @@
         }
       }
     },
+    "Reminders": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lembretes"
+          }
+        }
+      }
+    },
+    "Reminders are scheduled on this iPhone and only appear while there is something left to do. The weigh-in reminders need a weight in Apple Health or an imported CSV.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os lembretes são agendados neste iPhone e só aparecem enquanto ainda houver algo a fazer. Os lembretes de pesagem precisam de um peso no app Saúde ou de um CSV importado."
+          }
+        }
+      }
+    },
+    "Remove %@ exercises from this routine?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover %@ exercícios desta rotina?"
+          }
+        }
+      }
+    },
     "Remove all imported weigh-ins?": {
       "extractionState": "manual",
       "localizations": {
@@ -2091,6 +4104,28 @@
         }
       }
     },
+    "Remove exercise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover exercício"
+          }
+        }
+      }
+    },
+    "Remove exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover exercícios"
+          }
+        }
+      }
+    },
     "Remove imported data": {
       "extractionState": "manual",
       "localizations": {
@@ -2098,6 +4133,116 @@
           "stringUnit": {
             "state": "translated",
             "value": "Remover dados importados"
+          }
+        }
+      }
+    },
+    "Remove link": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desvincular"
+          }
+        }
+      }
+    },
+    "Remove set": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover série"
+          }
+        }
+      }
+    },
+    "Remove set %@?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover a série %@?"
+          }
+        }
+      }
+    },
+    "Remove the link to this workout?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover o vínculo com este treino?"
+          }
+        }
+      }
+    },
+    "Remove this set?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover esta série?"
+          }
+        }
+      }
+    },
+    "Remove “%@” from this routine?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover “%@” desta rotina?"
+          }
+        }
+      }
+    },
+    "Remove “%@”?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover “%@”?"
+          }
+        }
+      }
+    },
+    "Rename": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renomear"
+          }
+        }
+      }
+    },
+    "Rename routine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renomear rotina"
+          }
+        }
+      }
+    },
+    "Reps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetições"
           }
         }
       }
@@ -2120,6 +4265,94 @@
           "stringUnit": {
             "state": "translated",
             "value": "Frequência respiratória"
+          }
+        }
+      }
+    },
+    "Rest": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descanso"
+          }
+        }
+      }
+    },
+    "Rest %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descanso %@"
+          }
+        }
+      }
+    },
+    "Rest between exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descanso entre exercícios"
+          }
+        }
+      }
+    },
+    "Rest between sets": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descanso entre séries"
+          }
+        }
+      }
+    },
+    "Rest finished": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descanso concluído"
+          }
+        }
+      }
+    },
+    "Rest is over": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fim do descanso"
+          }
+        }
+      }
+    },
+    "Rest timer": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer de descanso"
+          }
+        }
+      }
+    },
+    "Rest timer alerts": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas do cronômetro de descanso"
           }
         }
       }
@@ -2168,6 +4401,72 @@
         }
       }
     },
+    "Romanian Deadlift": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Levantamento terra romeno"
+          }
+        }
+      }
+    },
+    "Routine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotina"
+          }
+        }
+      }
+    },
+    "Routine deleted": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotina apagada"
+          }
+        }
+      }
+    },
+    "Routine name": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da rotina"
+          }
+        }
+      }
+    },
+    "Routines": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotinas"
+          }
+        }
+      }
+    },
+    "Routines and workouts that already use it keep it. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotinas e treinos que já o usam continuam com ele. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
     "Rowing": {
       "extractionState": "manual",
       "localizations": {
@@ -2179,6 +4478,17 @@
         }
       }
     },
+    "Rowing Machine": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remo ergômetro"
+          }
+        }
+      }
+    },
     "Running": {
       "extractionState": "manual",
       "localizations": {
@@ -2186,6 +4496,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Corrida"
+          }
+        }
+      }
+    },
+    "Russian Twist": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giro russo"
+          }
+        }
+      }
+    },
+    "SET": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SÉRIE"
           }
         }
       }
@@ -2219,6 +4551,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sauna"
+          }
+        }
+      }
+    },
+    "Save": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar"
           }
         }
       }
@@ -2267,6 +4610,50 @@
         }
       }
     },
+    "Search exercises": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar exercícios"
+          }
+        }
+      }
+    },
+    "Seated Cable Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remada baixa"
+          }
+        }
+      }
+    },
+    "Seated Calf Raise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panturrilha sentado"
+          }
+        }
+      }
+    },
+    "Seated Leg Curl": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cadeira flexora"
+          }
+        }
+      }
+    },
     "See which habits help or hurt your recovery": {
       "extractionState": "manual",
       "localizations": {
@@ -2274,6 +4661,105 @@
           "stringUnit": {
             "state": "translated",
             "value": "Veja quais hábitos ajudam ou prejudicam sua recuperação"
+          }
+        }
+      }
+    },
+    "Session": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessão"
+          }
+        }
+      }
+    },
+    "Session deleted": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino apagado"
+          }
+        }
+      }
+    },
+    "Sessions you already logged with it stay in your history.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os treinos que você já registrou com ela continuam no histórico."
+          }
+        }
+      }
+    },
+    "Sessions you finish appear here, next to the workout your Apple Watch recorded that day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os treinos que você concluir aparecem aqui, ao lado do treino que o seu Apple Watch registrou naquele dia."
+          }
+        }
+      }
+    },
+    "Set %@ done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série %@ feita"
+          }
+        }
+      }
+    },
+    "Set %@ of %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série %@ de %@"
+          }
+        }
+      }
+    },
+    "Set done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série feita"
+          }
+        }
+      }
+    },
+    "Sets": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Séries"
+          }
+        }
+      }
+    },
+    "Sets done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Séries feitas"
           }
         }
       }
@@ -2311,6 +4797,28 @@
         }
       }
     },
+    "Shoulders": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ombros"
+          }
+        }
+      }
+    },
+    "Shrug": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encolhimento"
+          }
+        }
+      }
+    },
     "Skin Temperature": {
       "extractionState": "manual",
       "localizations": {
@@ -2318,6 +4826,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Temperatura da pele"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pular"
+          }
+        }
+      }
+    },
+    "Skip rest": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pular descanso"
+          }
+        }
+      }
+    },
+    "Skull Crusher": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps testa"
           }
         }
       }
@@ -2340,6 +4881,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sono "
+          }
+        }
+      }
+    },
+    "Sleep %@ h": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dormir para %@ h"
           }
         }
       }
@@ -2454,6 +5006,17 @@
         }
       }
     },
+    "Stair Climber": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulador de escada"
+          }
+        }
+      }
+    },
     "Stairs": {
       "extractionState": "manual",
       "localizations": {
@@ -2465,6 +5028,83 @@
         }
       }
     },
+    "Standing Calf Raise": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panturrilha em pé"
+          }
+        }
+      }
+    },
+    "Start %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar %@"
+          }
+        }
+      }
+    },
+    "Start rest": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar descanso"
+          }
+        }
+      }
+    },
+    "Start workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar treino"
+          }
+        }
+      }
+    },
+    "Started": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Início"
+          }
+        }
+      }
+    },
+    "Starts after the last set of an exercise, before the next one. The rest between sets is set for each exercise. 0 turns it off.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começa depois da última série de um exercício, antes do próximo. O descanso entre séries é definido em cada exercício. 0 desliga."
+          }
+        }
+      }
+    },
+    "Stationary Bike": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bicicleta ergométrica"
+          }
+        }
+      }
+    },
     "Steps": {
       "extractionState": "manual",
       "localizations": {
@@ -2472,6 +5112,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Passos"
+          }
+        }
+      }
+    },
+    "Straight-Arm Pulldown": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulldown com braços estendidos"
           }
         }
       }
@@ -2538,6 +5189,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esforço entre 14 e 17,9 é intenso — seu sistema cardiovascular trabalhou bastante."
+          }
+        }
+      }
+    },
+    "Strain now": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço agora"
           }
         }
       }
@@ -2652,6 +5314,17 @@
         }
       }
     },
+    "Sumo Deadlift": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Levantamento terra sumô"
+          }
+        }
+      }
+    },
     "Swimming": {
       "extractionState": "manual",
       "localizations": {
@@ -2663,6 +5336,17 @@
         }
       }
     },
+    "T-Bar Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remada cavalinho"
+          }
+        }
+      }
+    },
     "TODAY": {
       "extractionState": "manual",
       "localizations": {
@@ -2670,6 +5354,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "HOJE"
+          }
+        }
+      }
+    },
+    "TOTAL VOLUME": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VOLUME TOTAL"
+          }
+        }
+      }
+    },
+    "Take a moment to log how today went.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserve um momento para registrar como foi o seu dia."
           }
         }
       }
@@ -2696,6 +5402,28 @@
         }
       }
     },
+    "The Live Activity shows the current set and the rest countdown on the Lock Screen and in the Dynamic Island while a workout started today is in progress.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Atividade ao Vivo mostra a série atual e a contagem do descanso na Tela Bloqueada e na Dynamic Island enquanto um treino iniciado hoje está em andamento."
+          }
+        }
+      }
+    },
+    "The exercise and its %@ sets are removed from this workout. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O exercício e as suas %@ séries são removidos deste treino. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
     "The on-device model couldn't answer just now, so this is general guidance.": {
       "extractionState": "manual",
       "localizations": {
@@ -2703,6 +5431,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "O modelo no aparelho não conseguiu responder agora, então esta é uma orientação geral."
+          }
+        }
+      }
+    },
+    "This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
+    "This exercise has not been added yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este exercício ainda não foi adicionado."
+          }
+        }
+      }
+    },
+    "This workout has no exercises.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este treino não tem exercícios."
           }
         }
       }
@@ -2718,6 +5479,28 @@
         }
       }
     },
+    "Time for your journal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora do diário"
+          }
+        }
+      }
+    },
+    "Time for your next set.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora da próxima série."
+          }
+        }
+      }
+    },
     "Time in zones": {
       "extractionState": "manual",
       "localizations": {
@@ -2725,6 +5508,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tempo nas zonas"
+          }
+        }
+      }
+    },
+    "Time to weigh in": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora de se pesar"
           }
         }
       }
@@ -2751,6 +5545,17 @@
         }
       }
     },
+    "Tonight": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta noite"
+          }
+        }
+      }
+    },
     "Tonight's Sleep": {
       "extractionState": "manual",
       "localizations": {
@@ -2773,6 +5578,50 @@
         }
       }
     },
+    "Total reps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de repetições"
+          }
+        }
+      }
+    },
+    "Touch and hold an exercise to drag it into place, or tap Edit. Swipe left to remove.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque e segure um exercício para arrastá-lo até o lugar, ou toque em Editar. Deslize para a esquerda para remover."
+          }
+        }
+      }
+    },
+    "Training": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treinos"
+          }
+        }
+      }
+    },
+    "Treadmill": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esteira"
+          }
+        }
+      }
+    },
     "Trends": {
       "extractionState": "manual",
       "localizations": {
@@ -2784,6 +5633,61 @@
         }
       }
     },
+    "Triceps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps"
+          }
+        }
+      }
+    },
+    "Triceps Dip": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mergulho (tríceps)"
+          }
+        }
+      }
+    },
+    "Triceps Kickback": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps coice"
+          }
+        }
+      }
+    },
+    "Triceps Pushdown": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps na polia"
+          }
+        }
+      }
+    },
+    "Triceps pushdown": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tríceps corda"
+          }
+        }
+      }
+    },
     "Turn on Apple Health in your scale's app, step on the scale, then pull to refresh on Today. You can also import the scale app's CSV export in Settings. If nothing appears, allow the body measurements for Pulsr in Settings → Health → Data Access & Devices.": {
       "extractionState": "manual",
       "localizations": {
@@ -2791,6 +5695,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ative o app Saúde no app da sua balança, suba na balança e depois puxe para atualizar na tela Hoje. Você também pode importar o CSV exportado pelo app da balança em Ajustes. Se nada aparecer, permita as medidas corporais para o Pulsr em Ajustes → Saúde → Acesso a Dados e Dispositivos."
+          }
+        }
+      }
+    },
+    "Upright Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remada alta"
           }
         }
       }
@@ -2894,6 +5809,17 @@
         }
       }
     },
+    "Walking Lunge": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanço (passada)"
+          }
+        }
+      }
+    },
     "Wear your Apple Watch through the day and to bed, then pull to refresh.": {
       "extractionState": "manual",
       "localizations": {
@@ -2923,6 +5849,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Durma com o relógio para obter sua primeira recuperação."
+          }
+        }
+      }
+    },
+    "Weigh-in after 3 and 7 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesagem após 3 e 7 dias"
           }
         }
       }
@@ -2971,6 +5908,17 @@
         }
       }
     },
+    "When off, the rest timer still counts down but nothing alerts you at the end: no notification, haptic or sound, on iPhone or Apple Watch. This applies right away on both.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desativados, o cronômetro de descanso continua contando, mas nada avisa no fim: sem notificação, vibração ou som, no iPhone e no Apple Watch. A mudança vale na hora nos dois."
+          }
+        }
+      }
+    },
     "Why was my sleep score low?": {
       "extractionState": "manual",
       "localizations": {
@@ -3004,6 +5952,50 @@
         }
       }
     },
+    "Workout complete": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino concluído"
+          }
+        }
+      }
+    },
+    "Workout done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino feito"
+          }
+        }
+      }
+    },
+    "Workout in progress": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino em andamento"
+          }
+        }
+      }
+    },
+    "Workout · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino · %@"
+          }
+        }
+      }
+    },
     "YEARS": {
       "extractionState": "manual",
       "localizations": {
@@ -3022,6 +6014,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sim"
+          }
+        }
+      }
+    },
+    "Yesterday's journal at 11:00": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diário de ontem às 11:00"
+          }
+        }
+      }
+    },
+    "Yesterday's journal is empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O diário de ontem está vazio"
+          }
+        }
+      }
+    },
+    "Yesterday, %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontem, %@"
           }
         }
       }
@@ -3147,6 +6172,28 @@
         }
       }
     },
+    "Your day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu dia"
+          }
+        }
+      }
+    },
+    "Your gym routines and what you lifted": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suas rotinas de academia e o que você levantou"
+          }
+        }
+      }
+    },
     "Your longest high-stress period started at %@ and lasted %@ minutes.": {
       "extractionState": "manual",
       "localizations": {
@@ -3191,6 +6238,72 @@
         }
       }
     },
+    "above target": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "acima da meta"
+          }
+        }
+      }
+    },
+    "at %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "às %@"
+          }
+        }
+      }
+    },
+    "below target": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "abaixo da meta"
+          }
+        }
+      }
+    },
+    "collapsed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "recolhido"
+          }
+        }
+      }
+    },
+    "duration": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "duração"
+          }
+        }
+      }
+    },
+    "expanded": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "expandido"
+          }
+        }
+      }
+    },
     "learning": {
       "extractionState": "manual",
       "localizations": {
@@ -3202,6 +6315,28 @@
         }
       }
     },
+    "min": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min"
+          }
+        }
+      }
+    },
+    "no data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sem dados"
+          }
+        }
+      }
+    },
     "of %@ needed": {
       "extractionState": "manual",
       "localizations": {
@@ -3209,6 +6344,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "de %@ necessárias"
+          }
+        }
+      }
+    },
+    "of 100": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de 100"
+          }
+        }
+      }
+    },
+    "on target": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "meta ok"
           }
         }
       }
@@ -3231,6 +6388,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "ruim"
+          }
+        }
+      }
+    },
+    "set": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "série"
+          }
+        }
+      }
+    },
+    "sets": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "séries"
           }
         }
       }
@@ -3279,6 +6458,17 @@
         }
       }
     },
+    "volume": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "volume"
+          }
+        }
+      }
+    },
     "your RHR is elevated": {
       "extractionState": "manual",
       "localizations": {
@@ -3308,6 +6498,61 @@
           "stringUnit": {
             "state": "translated",
             "value": "sua FC de repouso está no normal"
+          }
+        }
+      }
+    },
+    "· since %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· desde %@"
+          }
+        }
+      }
+    },
+    "“%@” and its %@ exercises will be deleted from your iPhone and Apple Watch. Sessions you already logged with it stay in your history. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” e os seus %@ exercícios serão apagados do iPhone e do Apple Watch. As sessões já registradas com ela continuam no histórico. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
+    "“%@” and the %@ sets you logged will be deleted. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” e as %@ séries registradas serão apagadas. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
+    "“%@” from %@ and its %@ sets will be deleted. This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” de %@ e as suas %@ séries serão apagados. Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
+    "“%@” stays in Apple Health; only the link from this session is removed. Automatic linking will not try again, but you can choose a workout by hand.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” continua no Apple Saúde; só o vínculo desta sessão é removido. O vínculo automático não tentará de novo, mas você pode escolher um treino manualmente."
           }
         }
       }
