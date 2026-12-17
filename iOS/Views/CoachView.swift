@@ -189,7 +189,7 @@ struct CoachView: View {
         let q = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !q.isEmpty else { return }
         draft = ""
-        let context = Insights.coachContext(days: store.days, bodyAge: store.bodyAge, profile: store.profile)
+        let context = Insights.coachContext(days: store.days, bodyAge: store.bodyAge, profile: store.profile, body: store.body)
         Task { await coach.ask(q, context: context) }
     }
 

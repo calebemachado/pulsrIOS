@@ -89,7 +89,16 @@ Starts at your age and adds years for each factor (each clamped):
 | Daily steps | −0.25 per 1 000 above 7 000 |
 | Zone 2–3 minutes / week (days with heart rate only) | −0.4 per hour above 150 min |
 
+| Body fat vs. age/sex norm (30-day average, only with scale data) | +0.25 per percentage point above norm, from −1.5 to +4 |
+| BMI (30-day average, only when the scale records no body fat) | −0.5 between 18.5 and 25; +0.3 per point outside, up to +3 |
+
+The body fat norm is 15 % at age 30 for men, rising 0.1 point per year (kept between 14 and 20 %), and 10 points higher for women. Being leaner than the norm earns less than being above it costs.
+
 Total is capped at ±12 years. This is a motivational estimate, not a clinical biomarker.
+
+## Body
+
+Weight, body fat, BMI and lean mass are read from Apple Health (`bodyMass`, `bodyFatPercentage`, `bodyMassIndex`, `leanBodyMass`), where a smart scale's app saves them. The last reading of each day is used. Fat mass is weight × body fat; lean mass is the scale's own value, or weight × (1 − body fat) when it did not record one. A change is the latest reading minus the oldest reading within the 30 days before it. Body fat (or BMI, when there is no body fat) also feeds Body Age; nothing else uses these values.
 
 ## Journal impact
 

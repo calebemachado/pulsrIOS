@@ -18,6 +18,7 @@ struct TodayView: View {
                     activities(day)
                     if store.isToday { tonight(day) }
                     weekChart
+                    BodyTeaser(measurements: store.body)
                     bodyAgeTeaser
                 } else if store.isLoading {
                     ProgressView().padding(.top, 120)

@@ -37,7 +37,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
-        NSHealthShareUsageDescription: Pulsr reads heart rate, HRV, sleep, respiratory rate, workouts and steps recorded by your Apple Watch to calculate your Recovery, Strain and Sleep scores. Everything stays on your device.
+        NSHealthShareUsageDescription: Pulsr reads heart rate, HRV, sleep, respiratory rate, workouts and steps recorded by your Apple Watch to calculate your Recovery, Strain and Sleep scores, plus weight and body composition from a smart scale. Everything stays on your device.
         NSHealthUpdateUsageDescription: Pulsr does not write any data to Apple Health.
     entitlements:
       path: iOS/Resources/Pulsr.entitlements

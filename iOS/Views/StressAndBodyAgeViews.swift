@@ -138,7 +138,7 @@ struct BodyAgeView: View {
                     }
                 }
                 InsightCallout(text: bodyAgeText(age))
-                Text("Body Age is an estimate built from published population norms for VO₂ max, resting heart rate, HRV, sleep and activity. It is a motivational trend, not a medical measurement.")
+                Text("Body Age is an estimate built from published population norms for VO₂ max, resting heart rate, HRV, sleep, activity and, when a smart scale is connected, body fat. It is a motivational trend, not a medical measurement.")
                     .font(.caption).foregroundStyle(.tertiary)
                     .padding(.horizontal, 6)
             } else {

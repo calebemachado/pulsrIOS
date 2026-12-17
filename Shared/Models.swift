@@ -181,6 +181,88 @@ struct BodyAgeResult: Hashable {
     var difference: Double { bodyAge - chronological }
 }
 
+// MARK: - Body composition (smart scale, read from Apple Health)
+
+struct BodySample: Hashable {
+    var date: Date
+    var value: Double
+}
+
+/// One day's readings from a scale. Weigh-ins are sparse, so these live beside the daily scores
+/// rather than inside them. Any value can be missing: a plain scale records weight only.
+struct BodyMeasurement: Hashable, Identifiable {
+    var id: Date { date }
+    var date: Date            // start of the calendar day
+    var weight: Double?       // kg
+    var bodyFat: Double?      // 0...1
+    var bmi: Double?
+    var leanMass: Double?     // kg, as recorded by the scale
+
+    var fatMass: Double? {
+        guard let weight, let bodyFat else { return nil }
+        return weight * bodyFat
+    }
+
+    /// The scale's own lean mass, or weight minus fat when it did not record one.
+    var leanMassOrEstimate: Double? {
+        if let leanMass { return leanMass }
+        guard let weight, let bodyFat else { return nil }
+        return weight * (1 - bodyFat)
+    }
+
+    /// Collapses raw samples into one measurement per day; the last reading of a day wins.
+    static func daily(weights: [BodySample], bodyFats: [BodySample], bmis: [BodySample], leanMasses: [BodySample],
+                      calendar: Calendar = .current) -> [BodyMeasurement] {
+        var byDay: [Date: BodyMeasurement] = [:]
+        func merge(_ samples: [BodySample], into key: WritableKeyPath<BodyMeasurement, Double?>) {
+            for s in samples.sorted(by: { $0.date < $1.date }) {
+                let day = calendar.startOfDay(for: s.date)
+                byDay[day, default: BodyMeasurement(date: day)][keyPath: key] = s.value
+            }
+        }
+        merge(weights, into: \.weight)
+        merge(bodyFats, into: \.bodyFat)
+        merge(bmis, into: \.bmi)
+        merge(leanMasses, into: \.leanMass)
+        return byDay.values.sorted { $0.date < $1.date }
+    }
+}
+
+struct BodyChange: Hashable {
+    var delta: Double
+    var since: Date
+}
+
+extension Array where Element == BodyMeasurement {
+    /// Most recent reading of one metric. Expects the array sorted oldest → newest.
+    func latest(_ key: KeyPath<BodyMeasurement, Double?>) -> BodySample? {
+        for m in reversed() { if let v = m[keyPath: key] { return BodySample(date: m.date, value: v) } }
+        return nil
+    }
+
+    func series(_ key: KeyPath<BodyMeasurement, Double?>) -> [BodySample] {
+        compactMap { m in m[keyPath: key].map { BodySample(date: m.date, value: $0) } }
+    }
+
+    /// Latest reading minus the oldest one within the `days` before it. Nil with a single reading.
+    func change(_ key: KeyPath<BodyMeasurement, Double?>, over days: Int) -> BodyChange? {
+        let values = series(key)
+        guard let last = values.last else { return nil }
+        let cutoff = last.date.addingTimeInterval(-Double(days) * 86400)
+        guard let first = values.first(where: { $0.date >= cutoff }), first.date < last.date else { return nil }
+        return BodyChange(delta: last.value - first.value, since: first.date)
+    }
+}
+
+/// Weight is stored in kilograms and shown in the unit the user's region uses.
+enum BodyUnits {
+    static var usesPounds: Bool { Locale.current.measurementSystem != .metric }
+    static var weightUnit: String { usesPounds ? "lb" : "kg" }
+    static func display(kg: Double) -> Double { usesPounds ? kg * 2.2046226218 : kg }
+    static func weight(_ kg: Double) -> String { String(format: "%.1f", display(kg: kg)) }
+    static func signedWeight(_ kg: Double) -> String { String(format: "%+.1f %@", display(kg: kg), weightUnit) }
+}
+
 // MARK: - Profile
 
 enum Sex: String, Codable, CaseIterable, Identifiable {

@@ -224,7 +224,18 @@ enum ScoreEngine {
 
     // MARK: Body age
 
-    static func bodyAge(days: [DayScores], profile: UserProfile) -> BodyAgeResult? {
+    /// Healthy mid-range body fat for age and sex, as a fraction (after Gallagher et al. 2000).
+    static func bodyFatNorm(age: Double, sex: Sex) -> Double {
+        let male = (0.15 + 0.001 * (age - 30)).clamped(0.14, 0.20)
+        switch sex {
+        case .male: return male
+        case .female: return male + 0.10
+        case .other: return male + 0.05
+        }
+    }
+
+    /// `body` is optional scale data (oldest first); without it the result is the same as before.
+    static func bodyAge(days: [DayScores], profile: UserProfile, body: [BodyMeasurement] = []) -> BodyAgeResult? {
         let recent = days.suffix(30)
         guard recent.count >= 7 else { return nil }
         let age = Double(profile.age)
@@ -263,6 +274,23 @@ enum ScoreEngine {
         if tracked.count >= 3 {
             let zone2 = tracked.map { $0.zoneMinutes[2...3].reduce(0, +) }.reduce(0, +) / Double(tracked.count) * 7
             factors.append(.init(name: "Zone 2–3 per week", value: "\(Int(zone2)) min", years: (-(zone2 - 150) / 60 * 0.4).clamped(-2, 2)))
+        }
+
+        // Body composition from a smart scale. Bioimpedance is noisy, so a month of readings is averaged.
+        // Body fat is the better signal; BMI is only used when the scale records no body fat.
+        if let latest = body.last?.date {
+            let month = body.filter { $0.date >= latest.addingTimeInterval(-30 * 86400) }
+            let fats = month.compactMap(\.bodyFat), bmis = month.compactMap(\.bmi)
+            if !fats.isEmpty {
+                let fat = fats.reduce(0, +) / Double(fats.count)
+                let norm = bodyFatNorm(age: age, sex: profile.sex)
+                // Leaner than the norm helps only a little; well above it costs more.
+                factors.append(.init(name: "Body Fat", value: String(format: "%.1f %%", fat * 100), years: ((fat - norm) * 100 * 0.25).clamped(-1.5, 4)))
+            } else if !bmis.isEmpty {
+                let bmi = bmis.reduce(0, +) / Double(bmis.count)
+                let years = bmi > 25 ? (bmi - 25) * 0.3 : bmi < 18.5 ? (18.5 - bmi) * 0.3 : -0.5
+                factors.append(.init(name: "BMI", value: String(format: "%.1f", bmi), years: years.clamped(-0.5, 3)))
+            }
         }
 
         let delta = factors.map(\.years).reduce(0, +).clamped(-12, 12)
