@@ -52,7 +52,7 @@ Pulsr is not on the App Store — you build it yourself with Xcode. It takes abo
 
 1. Clone the repo
    ```bash
-   git clone https://github.com/0xCodez/pulsr.git && cd pulsr
+   git clone https://github.com/calebemachado/pulsrIOS.git && cd pulsrIOS
    ```
 2. Set your signing identity
    ```bash
