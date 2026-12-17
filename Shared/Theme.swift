@@ -5,11 +5,12 @@ enum Theme {
     static let sleep = [Color.adaptive(0x6B5CE6, 0xA9A0FF), Color.adaptive(0x8B6CF0, 0xB49BFF)]
     static let strain = [Color.adaptive(0x0A8FD1, 0x2FD4FF), Color.adaptive(0x2F5BE0, 0x4F7BFF)]
     static let stress = [Color.adaptive(0x1E9BD7, 0x5AC8FA), Color.adaptive(0x0DB877, 0x30E0A1), Color.adaptive(0xD98200, 0xFFB340)]
-    static let green = Color.adaptive(0x0DB877, 0x2EF2A0)
+    static let green = Palette.mint
     static let yellow = Color.adaptive(0xC98F00, 0xFFD84D)
     static let red = Color.adaptive(0xE0364F, 0xFF5A6E)
     static let helps = Color.adaptive(0x0DB877, 0x2EF2A0)
     static let hurts = Color.adaptive(0xD9731A, 0xFFA845)
+    static let training = Color.adaptive(0xE2572B, 0xFF8A5B)
     static let screen = Color.adaptive(0xF2F4F7, 0x020306)
     static let track = Color.adaptive(0x0B0F14, 0xFFFFFF).opacity(0.09)
     // Sleep stages run light to dark by depth.
@@ -36,24 +37,6 @@ enum Theme {
 
     static func stressColor(_ level: Double) -> Color {
         level < 1 ? stress[0] : level < 2 ? stress[1] : stress[2]
-    }
-}
-
-extension Color {
-    static func adaptive(_ light: UInt32, _ dark: UInt32) -> Color {
-        #if os(iOS)
-        return Color(UIColor { $0.userInterfaceStyle == .dark ? UIColor(Color(hex: dark)) : UIColor(Color(hex: light)) })
-        #else
-        return Color(hex: dark)
-        #endif
-    }
-
-    init(hex: UInt32, opacity: Double = 1) {
-        self.init(.sRGB,
-                  red: Double((hex >> 16) & 0xFF) / 255,
-                  green: Double((hex >> 8) & 0xFF) / 255,
-                  blue: Double(hex & 0xFF) / 255,
-                  opacity: opacity)
     }
 }
 
@@ -102,7 +85,7 @@ extension TimeInterval {
 }
 
 extension Double {
-    var oneDecimal: String { String(format: "%.1f", self) }
+    var oneDecimal: String { String(format: "%.1f", locale: .current, self) }
     var percent: String { "\(Int(rounded()))" }
 }
 

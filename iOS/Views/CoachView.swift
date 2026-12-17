@@ -60,7 +60,7 @@ final class Coach {
                     session = attempt == 0 ? LanguageModelSession(instructions: Self.instructions + "\n\nUser data: " + context) : nil
                 }
             }
-            messages.append(Message(fromUser: false, text: "The on-device model couldn't answer just now, so this is general guidance. "
+            messages.append(Message(fromUser: false, text: L("The on-device model couldn't answer just now, so this is general guidance.") + " "
                                     + RuleCoach.answer(question, context: context)))
             return
         }
@@ -81,22 +81,22 @@ enum RuleCoach {
     static func answer(_ q: String, context: String) -> String {
         let s = q.lowercased()
         func has(_ words: [String]) -> Bool { words.contains { s.contains($0) } }
-        if has(["sleep", "сон", "спать", "bed"]) {
-            return "Aim to be in bed early enough to hit tonight's sleep need — the Today screen shows a recommended bedtime. Keep bed and wake times within 30 minutes of each other, keep the room cool and dark, and stop caffeine 8+ hours before bed."
+        if has(["sleep", "bed", "sono", "dorm", "cama", "сон", "спать"]) {
+            return L("Aim to be in bed early enough to hit tonight's sleep need — the Today screen shows a recommended bedtime. Keep bed and wake times within 30 minutes of each other, keep the room cool and dark, and stop caffeine 8+ hours before bed.")
         }
-        if has(["hrv", "variability", "вариабельн"]) {
-            return "HRV rises with good sleep, low alcohol, steady aerobic training and managed stress. Compare it only to your own 30-day baseline — absolute values vary a lot between people. A few days below baseline usually means accumulated fatigue or illness coming on."
+        if has(["hrv", "variability", "vfc", "variabilidade", "вариабельн"]) {
+            return L("HRV rises with good sleep, low alcohol, steady aerobic training and managed stress. Compare it only to your own 30-day baseline — absolute values vary a lot between people. A few days below baseline usually means accumulated fatigue or illness coming on.")
         }
-        if has(["train", "workout", "strain", "run", "трен", "нагруз", "бег"]) {
-            return "Match training to recovery: green days are for intervals or heavy sessions, yellow days for moderate zone 2 work, red days for walking, mobility or rest. Your strain target on the Today screen does this for you."
+        if has(["train", "workout", "strain", "run", "trein", "esforço", "corr", "exerc", "трен", "нагруз", "бег"]) {
+            return L("Match training to recovery: green days are for intervals or heavy sessions, yellow days for moderate zone 2 work, red days for walking, mobility or rest. Your strain target on the Today screen does this for you.")
         }
         if has(["vo2", "cardio", "кардио"]) {
-            return "VO₂ max improves fastest with 1–2 interval sessions per week (for example 4 × 4 minutes hard with 3 minutes easy) plus 2–3 hours of easy zone 2 cardio. Expect changes over 6–12 weeks."
+            return L("VO₂ max improves fastest with 1–2 interval sessions per week (for example 4 × 4 minutes hard with 3 minutes easy) plus 2–3 hours of easy zone 2 cardio. Expect changes over 6–12 weeks.")
         }
-        if has(["stress", "стресс"]) {
-            return "Stress here is estimated from heart rate above your resting baseline when you're not exercising. Short breathing breaks (6 breaths per minute for 5 minutes), walks and daylight help bring it down."
+        if has(["stress", "estresse", "стресс"]) {
+            return L("Stress here is estimated from heart rate above your resting baseline when you're not exercising. Short breathing breaks (6 breaths per minute for 5 minutes), walks and daylight help bring it down.")
         }
-        return "Here's where you stand: \(context.prefix(260))… Ask me about sleep, HRV, training or stress. (On iPhones with Apple Intelligence, answers are generated on-device and are more personal.)"
+        return L("Here's where you stand: %@… Ask me about sleep, HRV, training or stress. (On iPhones with Apple Intelligence, answers are generated on-device and are more personal.)", String(context.prefix(260)))
     }
 }
 
@@ -106,7 +106,7 @@ struct CoachView: View {
     @State private var draft = ""
     @FocusState private var focused: Bool
 
-    private let suggestions = ["How can I improve my HRV?", "Should I train hard today?", "Why was my sleep score low?", "How do I lower my body age?"]
+    private let suggestions = [L("How can I improve my HRV?"), L("Should I train hard today?"), L("Why was my sleep score low?"), L("How do I lower my body age?")]
 
     var body: some View {
         ScrollViewReader { proxy in
@@ -117,7 +117,7 @@ struct CoachView: View {
                             .frame(width: 96, height: 96)
                             .padding(.vertical, 26)
                         Text("PULSR COACH").font(.subheadline.weight(.semibold)).tracking(3)
-                        Text(coach.isOnDevice ? "ON-DEVICE · APPLE INTELLIGENCE" : "OFFLINE MODE")
+                        Text(coach.isOnDevice ? L("ON-DEVICE · APPLE INTELLIGENCE") : L("OFFLINE MODE"))
                             .font(.caption2.weight(.bold)).tracking(1)
                             .padding(.horizontal, 8).padding(.vertical, 3)
                             .glassEffect(.regular, in: .capsule)
@@ -125,7 +125,7 @@ struct CoachView: View {
                     .frame(maxWidth: .infinity)
                     .padding(.top, 8)
 
-                    bubble(fromUser: false, text: "How can I help? I can see your recovery, sleep, strain and trends.")
+                    bubble(fromUser: false, text: L("How can I help? I can see your recovery, sleep, strain and trends."))
 
                     ForEach(coach.messages) { m in
                         bubble(fromUser: m.fromUser, text: m.text).id(m.id)

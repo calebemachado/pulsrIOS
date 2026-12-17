@@ -21,8 +21,11 @@ targets:
     sources:
       - path: Shared
       - path: iOS
+      - path: LiveActivity
+      - path: HomeWidget
     dependencies:
       - target: PulsrWatch
+      - target: PulsrWidgets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).pulsr
@@ -37,6 +40,17 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Scale CSV export
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.comma-separated-values-text]
+        LSSupportsOpeningDocumentsInPlace: false
+        NSSupportsLiveActivities: true
+        # The App Group shared with the widget extension; read at runtime by WidgetSnapshotStore.
+        PulsrAppGroup: group.$(BUNDLE_ID_PREFIX).pulsr
+        CFBundleURLTypes:
+          - CFBundleURLName: $(PRODUCT_BUNDLE_IDENTIFIER)
+            CFBundleURLSchemes: [pulsr]
         NSHealthShareUsageDescription: Pulsr reads heart rate, HRV, sleep, respiratory rate, workouts and steps recorded by your Apple Watch to calculate your Recovery, Strain and Sleep scores, plus weight and body composition from a smart scale. Everything stays on your device.
         NSHealthUpdateUsageDescription: Pulsr does not write any data to Apple Health.
     entitlements:
@@ -44,6 +58,38 @@ targets:
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
+        com.apple.developer.healthkit.background-delivery: true
+        com.apple.security.application-groups: [group.$(BUNDLE_ID_PREFIX).pulsr]
+  PulsrWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widgets
+      - path: LiveActivity
+      # The Home Screen widget's snapshot, rule and views (no HealthKit, no app models).
+      - path: HomeWidget
+      # Only what the widgets need from Shared (no HealthKit or WatchConnectivity).
+      - path: Shared/Localization.swift
+      - path: Shared/Palette.swift
+      - path: Shared/Localizable.xcstrings
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).pulsr.widgets
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) WIDGET_EXTENSION
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Pulsr
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        PulsrAppGroup: group.$(BUNDLE_ID_PREFIX).pulsr
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widgets/PulsrWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.$(BUNDLE_ID_PREFIX).pulsr]
   PulsrWatch:
     type: application
     platform: watchOS

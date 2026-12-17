@@ -56,7 +56,7 @@ struct StressView: View {
                         HStack {
                             ForEach(0..<3) { i in
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(["LOW", "MEDIUM", "HIGH"][i]).font(.caption2.weight(.bold)).tracking(1).foregroundStyle(Theme.stress[i])
+                                    Text(L(["LOW", "MEDIUM", "HIGH"][i])).font(.caption2.weight(.bold)).tracking(1).foregroundStyle(Theme.stress[i])
                                     Text("\(Int(shares[i] * 100))%").font(.system(.callout, design: .rounded).weight(.semibold))
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -88,11 +88,11 @@ struct StressGauge: View {
                 .rotationEffect(.degrees(-135 + 270 * value / 3))
             VStack(spacing: 2) {
                 BigNumber(text: value.oneDecimal, size: 56)
-                Text(StressLevel(value).rawValue.uppercased())
+                Text(StressLevel(value).rawValue.loc.uppercased())
                     .font(.headline).tracking(1.5)
                     .foregroundStyle(Theme.stressColor(value))
                 if let updated {
-                    Text("Last updated \(updated.shortTime)").font(.caption).foregroundStyle(.secondary)
+                    Text(L("Last updated %@", updated.shortTime)).font(.caption).foregroundStyle(.secondary)
                 }
             }
         }
@@ -117,7 +117,7 @@ struct BodyAgeView: View {
                     VStack(spacing: 6) {
                         BigNumber(text: age.bodyAge.oneDecimal, size: 60)
                         Text("BODY AGE").font(.headline).tracking(2).foregroundStyle(Color.primary.opacity(0.8))
-                        Text(age.difference <= 0 ? "\(abs(age.difference).oneDecimal) years younger" : "\(age.difference.oneDecimal) years older")
+                        Text(age.difference <= 0 ? L("%@ years younger", abs(age.difference).oneDecimal) : L("%@ years older", age.difference.oneDecimal))
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(age.difference <= 0 ? Theme.green : Theme.hurts)
                     }
@@ -150,11 +150,11 @@ struct BodyAgeView: View {
 
     private func bodyAgeText(_ age: BodyAgeResult) -> String {
         guard let worst = age.factors.last, worst.years > 0.3 else {
-            return "Every factor is working in your favor. Keep your current habits to hold this Body Age."
+            return L("Every factor is working in your favor. Keep your current habits to hold this Body Age.")
         }
         let best = age.factors.first
-        var text = "\(worst.name) is adding \(worst.years.oneDecimal) years — the biggest lever you have right now."
-        if let best, best.years < 0 { text += " \(best.name) is your strongest asset (\(best.years.oneDecimal) years)." }
+        var text = L("%@ is adding %@ years — the biggest lever you have right now.", worst.name.loc, worst.years.oneDecimal)
+        if let best, best.years < 0 { text += " " + L("%@ is your strongest asset (%@ years).", best.name.loc, best.years.oneDecimal) }
         return text
     }
 }
@@ -164,7 +164,7 @@ struct FactorRow: View {
     var body: some View {
         HStack(spacing: 10) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(factor.name).font(.subheadline.weight(.semibold))
+                Text(factor.name.loc).font(.subheadline.weight(.semibold))
                 Text(factor.value).font(.caption).foregroundStyle(.secondary)
             }
             Spacer()
@@ -181,7 +181,7 @@ struct FactorRow: View {
                 }
             }
             .frame(width: 110, height: 8)
-            Text(String(format: "%+.1f", factor.years))
+            Text(String(format: "%+.1f", locale: .current, factor.years))
                 .font(.system(.callout, design: .rounded).weight(.semibold).monospacedDigit())
                 .foregroundStyle(factor.years <= 0 ? Theme.helps : Theme.hurts)
                 .frame(width: 46, alignment: .trailing)

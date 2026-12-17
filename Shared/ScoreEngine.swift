@@ -243,7 +243,7 @@ enum ScoreEngine {
 
         if let vo2 = recent.compactMap(\.raw.vo2Max).last {
             let norm = (profile.sex == .female ? 43.0 : 50.0) - 0.32 * max(age - 20, 0)
-            factors.append(.init(name: "VO₂ Max", value: String(format: "%.1f", vo2), years: (-(vo2 - norm) * 0.45).clamped(-6, 6)))
+            factors.append(.init(name: "VO₂ Max", value: vo2.oneDecimal, years: (-(vo2 - norm) * 0.45).clamped(-6, 6)))
         }
         let rhrs = recent.compactMap(\.raw.restingHR)
         if !rhrs.isEmpty {
@@ -259,7 +259,7 @@ enum ScoreEngine {
         let sleeps = recent.compactMap { $0.raw.sleep?.asleep }.map { $0 / 3600 }
         if !sleeps.isEmpty {
             let avg = sleeps.reduce(0, +) / Double(sleeps.count)
-            factors.append(.init(name: "Sleep Duration", value: String(format: "%.1f h", avg), years: avg < 7 ? (7 - avg) * 1.2 : -0.5))
+            factors.append(.init(name: "Sleep Duration", value: "\(avg.oneDecimal) h", years: avg < 7 ? (7 - avg) * 1.2 : -0.5))
         }
         let consistency = recent.compactMap(\.sleepConsistency)
         if !consistency.isEmpty {
@@ -285,11 +285,11 @@ enum ScoreEngine {
                 let fat = fats.reduce(0, +) / Double(fats.count)
                 let norm = bodyFatNorm(age: age, sex: profile.sex)
                 // Leaner than the norm helps only a little; well above it costs more.
-                factors.append(.init(name: "Body Fat", value: String(format: "%.1f %%", fat * 100), years: ((fat - norm) * 100 * 0.25).clamped(-1.5, 4)))
+                factors.append(.init(name: "Body Fat", value: "\((fat * 100).oneDecimal) %", years: ((fat - norm) * 100 * 0.25).clamped(-1.5, 4)))
             } else if !bmis.isEmpty {
                 let bmi = bmis.reduce(0, +) / Double(bmis.count)
                 let years = bmi > 25 ? (bmi - 25) * 0.3 : bmi < 18.5 ? (18.5 - bmi) * 0.3 : -0.5
-                factors.append(.init(name: "BMI", value: String(format: "%.1f", bmi), years: years.clamped(-0.5, 3)))
+                factors.append(.init(name: "BMI", value: bmi.oneDecimal, years: years.clamped(-0.5, 3)))
             }
         }
 

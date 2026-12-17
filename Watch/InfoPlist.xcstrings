@@ -1,0 +1,40 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSHealthShareUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsr reads heart rate, HRV and sleep from this watch to show your Recovery, Strain and Sleep scores."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr lê frequência cardíaca, VFC e sono deste relógio para mostrar suas pontuações de Recuperação, Esforço e Sono."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsr does not write any data to Apple Health."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr não grava nenhum dado no app Saúde."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

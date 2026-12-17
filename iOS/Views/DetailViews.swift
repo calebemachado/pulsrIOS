@@ -66,15 +66,15 @@ struct RecoveryDetailView: View {
     }
 
     private func recoveryExplanation(_ d: DayScores) -> String {
-        guard d.recovery != nil else { return "Recovery needs heart rate variability measured while you sleep. Wear your watch to bed tonight." }
+        guard d.recovery != nil else { return L("Recovery needs heart rate variability measured while you sleep. Wear your watch to bed tonight.") }
         var parts: [String] = []
         if let change = Insights.hrvChange(d) {
-            parts.append(abs(change) < 0.05 ? "Your HRV is typical" : change > 0 ? "Your HRV is elevated" : "Your HRV is suppressed")
+            parts.append(abs(change) < 0.05 ? L("Your HRV is typical") : change > 0 ? L("Your HRV is elevated") : L("Your HRV is suppressed"))
         }
         if let rhr = d.raw.restingHR, let b = d.rhrBaseline {
-            parts.append(abs(b.z(rhr)) < 1 ? "your RHR is typical" : rhr < b.mean ? "your RHR is lower than usual" : "your RHR is elevated")
+            parts.append(abs(b.z(rhr)) < 1 ? L("your RHR is typical") : rhr < b.mean ? L("your RHR is lower than usual") : L("your RHR is elevated"))
         }
-        if let p = d.sleepPerformance { parts.append(p >= 85 ? "sleep was optimal" : p >= 70 ? "sleep was sufficient" : "sleep fell short") }
+        if let p = d.sleepPerformance { parts.append(p >= 85 ? L("sleep was optimal") : p >= 70 ? L("sleep was sufficient") : L("sleep fell short")) }
         return parts.joined(separator: ", ").prefix(1).uppercased() + parts.joined(separator: ", ").dropFirst() + "."
     }
 }
@@ -123,7 +123,7 @@ struct SleepDetailView: View {
                                     VStack(spacing: 2) {
                                         Text((stage == .core ? sleep.duration(of: .core) + sleep.duration(of: .asleep) : sleep.duration(of: stage)).hoursMinutes)
                                             .font(.system(.callout, design: .rounded).weight(.semibold))
-                                        Text(stage.title.uppercased()).font(.caption2.weight(.semibold)).tracking(1).foregroundStyle(stageColor(stage))
+                                        Text(stage.title.loc.uppercased()).font(.caption2.weight(.semibold)).tracking(1).foregroundStyle(stageColor(stage))
                                     }
                                     .frame(maxWidth: .infinity)
                                 }
@@ -158,7 +158,7 @@ struct SleepDetailView: View {
     }
 
     private func legend(_ color: Color, _ text: String) -> some View {
-        HStack(spacing: 5) { Capsule().fill(color).frame(width: 14, height: 4); Text(text).foregroundStyle(.secondary) }
+        HStack(spacing: 5) { Capsule().fill(color).frame(width: 14, height: 4); Text(text.loc).foregroundStyle(.secondary) }
     }
 }
 
@@ -176,7 +176,7 @@ struct Hypnogram: View {
     var body: some View {
         Chart(sleep.segments) { seg in
             RectangleMark(xStart: .value("Start", seg.start), xEnd: .value("End", seg.end),
-                          y: .value("Stage", seg.stage == .asleep ? SleepStage.core.title : seg.stage.title), height: .ratio(0.7))
+                          y: .value("Stage", (seg.stage == .asleep ? SleepStage.core.title : seg.stage.title).loc), height: .ratio(0.7))
                 .foregroundStyle(stageColor(seg.stage).gradient)
                 .cornerRadius(3)
         }
@@ -196,7 +196,7 @@ struct StrainDetailView: View {
                 let target = ScoreEngine.strainTarget(recovery: d.recovery)
                 HeroRing(progress: d.strain / 21, colors: Theme.strain, value: d.strain.oneDecimal, unit: nil, caption: "Day Strain",
                          marker: target.lowerBound / 21, orb: .strain, speed: 1.3)
-                Text("Target \(Int(target.lowerBound))–\(Int(target.upperBound)) based on your recovery")
+                Text(L("Target %@–%@ based on your recovery", "\(Int(target.lowerBound))", "\(Int(target.upperBound))"))
                     .font(.caption).foregroundStyle(.secondary)
                 GlassCard {
                     VStack(spacing: 0) {

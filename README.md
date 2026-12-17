@@ -34,10 +34,12 @@ The recovery orb is a Metal shader: ribbons of light inside a glowing volume tha
 | **Stress Monitor** | 0–3 stress estimate through the day from heart rate relative to your resting baseline. |
 | **Health Monitor** | HRV, RHR, respiratory rate, blood oxygen and wrist temperature vs. your personal normal range. |
 | **Healthspan / Body Age** | An estimate from VO₂ max, RHR, HRV, sleep and activity, with what moves it up or down. |
-| **Body** | Weight, body fat, lean mass and BMI from a smart scale, read from Apple Health, with 30 / 90 / 180-day trends. |
+| **Body** | Weight, body fat, lean mass and BMI from a smart scale, read from Apple Health, with 30 / 90 / 180-day trends. Import the scale app's CSV export to add muscle mass, body water, bone mass and more. |
+| **Training** | Build gym routines (e.g. a Chest day) with exercises you reorder by dragging, log sets, reps, load and rest for any day, and see each session next to the workout your Apple Watch recorded with the Workout app (duration, calories, heart rate, strain). On the watch: follow a routine set by set and get a rest alarm between sets. |
 | **Journal & Recovery Impact** | Log daily behaviors (alcohol, late caffeine, reading in bed, sauna…) and see how each one changes your next-day recovery. |
+| **Reminders** | Optional local notifications: log your journal at 22:00 (and yesterday's at 11:00) and weigh in after 3 and 7 days without a weigh-in. Each can be turned off in Settings. |
 | **Coach** | Ask questions about your data. Runs on Apple's **on-device** model (Apple Intelligence) — no API key, nothing sent to a server. Offline fallback on other devices. |
-| **Apple Watch app** | Recovery, Strain and Sleep at a glance on your wrist. |
+| **Apple Watch app** | Recovery, Strain and Sleep at a glance on your wrist, plus your gym routines and a rest timer. |
 | **Trends** | 7 / 30-day Strain & Recovery, HRV, RHR and sleep charts. |
 | **Demo mode** | Realistic synthetic data so you can try everything in the Simulator or without a watch. |
 
@@ -72,12 +74,14 @@ The watch app installs automatically alongside the iPhone app (or from the Watch
 
 ```
 Shared/        Models, ScoreEngine (all formulas), HealthKit + demo data sources, theme, orb
-iOS/           SwiftUI app — Today, details, Trends, Journal, Coach, Settings; Shaders/Orb.metal
+iOS/           SwiftUI app — Today, details, Trends, Training, Journal, Coach, Settings; Shaders/Orb.metal
 Watch/         watchOS app
-Tests/         Unit tests for ScoreEngine (⌘U in Xcode)
+Tests/         Unit tests for ScoreEngine and the gym log (⌘U in Xcode)
 docs/          ALGORITHMS.md — every formula explained; design/ prototypes; screenshots/
 project.yml    XcodeGen spec (the .xcodeproj is generated from it and committed)
 ```
+
+The app follows the device language: English and Brazilian Portuguese (`Shared/Localizable.xcstrings`; English text is the key, wrapped with `L("…")` or `.loc` where SwiftUI does not localize automatically).
 
 Run with the `-demo` launch argument to see demo data in the Simulator.
 
@@ -90,6 +94,10 @@ If you add or move files, regenerate the project with [XcodeGen](https://github.
 - Your profile (name, age, sex, sleep goal, max heart rate) is sent from the iPhone to your own paired Apple Watch so both show the same scores. It goes device to device, not through a server.
 - The Coach uses Apple's on-device Foundation Models framework.
 - Journal answers are stored in a local file on your iPhone.
+- Gym routines and logged sessions are stored in a local file on your iPhone. Routines go from the iPhone to your own paired Apple Watch, and sets you log on the watch come back to the iPhone, device to device. Linking a session to an Apple Watch workout only reads what is already in Apple Health; Pulsr does not start workouts or write anything.
+- The watch app asks to send notifications the first time you use the rest timer; they are local alarms scheduled on the watch for the end of each rest, nothing is sent anywhere.
+- Reminders (journal at 22:00 and 11:00, weigh-in after 3 and 7 days) are local notifications scheduled on the iPhone itself; nothing is sent anywhere. Pulsr asks Apple Health for background delivery of new weights only so Health can wake the app when a weight is saved, to avoid a wrong weigh-in reminder; it still only reads.
+- A scale CSV you import is parsed on the device and kept in a local file; you can remove it in Settings.
 
 ## Roadmap
 
