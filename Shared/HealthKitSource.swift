@@ -72,6 +72,8 @@ final class HealthKitSource: HealthDataSource {
         let stepsByDay = try await steps, energyByDay = try await energy
         let workoutList = try await workouts, hrAll = try await heartRate
 
+        let hrByDay = Dictionary(grouping: hrAll) { cal.startOfDay(for: $0.date) }
+
         var days: [RawDay] = []
         for offset in 0..<count {
             let day = cal.date(byAdding: .day, value: offset, to: first)!
@@ -90,7 +92,7 @@ final class HealthKitSource: HealthDataSource {
             raw.steps = stepsByDay[day] ?? 0
             raw.activeEnergy = energyByDay[day] ?? 0
             raw.workouts = workoutList.filter { $0.start >= day && $0.start < next }
-            raw.heartRate = hrAll.filter { $0.date >= day && $0.date < next }
+            raw.heartRate = hrByDay[day] ?? []
             days.append(raw)
         }
         return days
@@ -152,7 +154,8 @@ final class HealthKitSource: HealthDataSource {
     // MARK: Sleep grouping
 
     /// Groups sleep samples into nights keyed by the day you woke up. When several apps or devices
-    /// recorded the same night, the source with the most staged data wins.
+    /// recorded the same night, the source with the most staged data wins. Only the main sleep
+    /// period of each source is kept, so a nap later in the day is not merged into the night.
     private func groupSleep(_ samples: [HKCategorySample]) -> [Date: SleepSession] {
         var byNight: [Date: [String: [SleepSegment]]] = [:]
         for s in samples {
@@ -171,12 +174,12 @@ final class HealthKitSource: HealthDataSource {
             byNight[night, default: [:]][source, default: []].append(SleepSegment(stage: stage, start: s.startDate, end: s.endDate))
         }
         return byNight.compactMapValues { sources in
-            let best = sources.values.max { a, b in
+            let best = sources.values.map { SleepSession.mainBlock($0) }.max { a, b in
                 let sa = SleepSession(segments: a), sb = SleepSession(segments: b)
                 return (sa.hasStages ? 1 : 0, sa.asleep) < (sb.hasStages ? 1 : 0, sb.asleep)
             }
             guard let best, !best.isEmpty else { return nil }
-            let session = SleepSession(segments: best.sorted { $0.start < $1.start })
+            let session = SleepSession(segments: best)
             return session.asleep > 2 * 3600 ? session : nil   // ignore naps
         }
     }

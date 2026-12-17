@@ -70,11 +70,26 @@ targets:
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
+  PulsrTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: Pulsr
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).pulsr.tests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   Pulsr:
     build:
       targets:
         Pulsr: all
         PulsrWatch: all
+    test:
+      config: Debug
+      targets:
+        - PulsrTests
     run:
       config: Debug
