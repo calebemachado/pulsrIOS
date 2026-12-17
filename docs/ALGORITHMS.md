@@ -14,7 +14,7 @@ All formulas live in [`Shared/ScoreEngine.swift`](../Shared/ScoreEngine.swift). 
 | Wrist temperature, SpO₂ | `appleSleepingWristTemperature`, `oxygenSaturation` | Health monitor |
 | VO₂ max, steps, active energy, workouts | various | Body age, strain detail |
 
-A night belongs to the day you woke up (sleep samples starting between 15:00 the previous day and 15:00). If several sources recorded the same night, the one with the most staged sleep wins. Nights under 2 h are treated as naps and ignored.
+A night belongs to the day you woke up (sleep samples starting between 15:00 the previous day and 15:00). If several sources recorded the same night, the one with the most staged sleep wins. Only the main sleep period counts: if more than 90 minutes pass with nothing recorded, the samples are split into separate blocks and the one with the most sleep is kept, so a daytime nap is not merged into the night. Nights under 2 h are treated as naps and ignored.
 
 ## Baselines
 
@@ -52,6 +52,8 @@ strain = 21 · (1 − e^(−TRIMP / 125))
 
 HRmax = 208 − 0.7 · age (Tanaka 2001) unless set manually. Zones are 50/60/70/80/90 % of HRmax.
 
+Minute heart rate is loaded for the last 30 days on iPhone (2 on Apple Watch). Older days have no strain; they are left out of averages and of the Body Age zone factor rather than counted as zero.
+
 Strain target by recovery: green 14–18, yellow 10–14, red 4–10.
 
 ## Sleep
@@ -85,10 +87,10 @@ Starts at your age and adds years for each factor (each clamped):
 | Sleep duration | +1.2 per hour under 7 h, −0.5 otherwise |
 | Sleep consistency | +4 × (0.8 − consistency) |
 | Daily steps | −0.25 per 1 000 above 7 000 |
-| Zone 2–3 minutes / week | −0.4 per hour above 150 min |
+| Zone 2–3 minutes / week (days with heart rate only) | −0.4 per hour above 150 min |
 
 Total is capped at ±12 years. This is a motivational estimate, not a clinical biomarker.
 
 ## Journal impact
 
-For each behavior: mean next-day recovery after "yes" days vs. "no" days, as a percentage change. Needs at least 3 of each.
+For each behavior: mean next-day recovery after "yes" days vs. "no" days, as a percentage change. Needs at least 5 of each; below 20 answered days in total it is labelled an early estimate. This is a plain difference of means, not a significance test.

@@ -59,7 +59,12 @@ final class JournalStore {
         var samples: Int
     }
 
-    /// Compares next-day recovery after "yes" vs "no" days. Needs at least 3 of each.
+    /// Fewest "yes" and "no" days a behavior needs before an impact is shown.
+    static let minimumSamples = 5
+    /// Below this many answered days in total, the impact is labelled as an early estimate.
+    static let confidentSamples = 20
+
+    /// Compares next-day recovery after "yes" vs "no" days. Needs at least `minimumSamples` of each.
     func impacts(days: [DayScores], demo: Bool) -> [Impact] {
         let source = demo ? Self.demoEntries(days: days) : entries
         let recoveryByKey = Dictionary(days.compactMap { d in d.recovery.map { (Self.key(d.date), $0) } }, uniquingKeysWith: { a, _ in a })
@@ -72,7 +77,7 @@ final class JournalStore {
                       let recovery = recoveryByKey[Self.key(next)] else { continue }
                 if answer { yes.append(recovery) } else { no.append(recovery) }
             }
-            guard yes.count >= 3, no.count >= 3 else { return nil }
+            guard yes.count >= Self.minimumSamples, no.count >= Self.minimumSamples else { return nil }
             let my = yes.reduce(0, +) / Double(yes.count), mn = no.reduce(0, +) / Double(no.count)
             return Impact(behavior: b, percent: (my - mn) / max(mn, 1) * 100, samples: yes.count + no.count)
         }
@@ -210,7 +215,7 @@ struct JournalInsightsView: View {
 
             if impacts.isEmpty {
                 GlassCard {
-                    Text("Answer the journal for a few weeks — each behavior needs at least 3 “yes” and 3 “no” days to show its impact.")
+                    Text("Answer the journal for a few weeks — each behavior needs at least \(JournalStore.minimumSamples) “yes” and \(JournalStore.minimumSamples) “no” days to show its impact.")
                         .foregroundStyle(.secondary)
                 }
             }
@@ -246,6 +251,10 @@ struct ImpactRow: View {
                 }
             }
             .frame(height: 8)
+            Text(impact.samples < JournalStore.confidentSamples
+                 ? "Early estimate · \(impact.samples) days logged"
+                 : "\(impact.samples) days logged")
+                .font(.caption2).foregroundStyle(.secondary)
         }
         .padding(16)
         .glassEffect(.regular, in: .rect(cornerRadius: 20))

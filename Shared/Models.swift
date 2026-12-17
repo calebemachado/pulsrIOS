@@ -47,6 +47,25 @@ struct SleepSession: Hashable {
         segments.filter { $0.stage == stage }.map(\.duration).reduce(0, +)
     }
 
+    /// The main sleep period of a night: segments are split wherever more than `maxGap` passes with
+    /// nothing recorded, and the block with the most sleep wins. Keeps a daytime nap from being
+    /// merged into the previous night (which would stretch time in bed across the whole morning).
+    static func mainBlock(_ segments: [SleepSegment], maxGap: TimeInterval = 90 * 60) -> [SleepSegment] {
+        let sorted = segments.sorted { $0.start < $1.start }
+        var blocks: [[SleepSegment]] = []
+        var blockEnd = Date.distantPast
+        for s in sorted {
+            if blocks.isEmpty || s.start.timeIntervalSince(blockEnd) > maxGap {
+                blocks.append([s])
+                blockEnd = s.end
+            } else {
+                blocks[blocks.count - 1].append(s)
+                blockEnd = max(blockEnd, s.end)
+            }
+        }
+        return blocks.max { SleepSession(segments: $0).asleep < SleepSession(segments: $1).asleep } ?? []
+    }
+
     /// Deep + REM share of total sleep.
     var restorativeShare: Double? {
         guard hasStages, asleep > 0 else { return nil }
@@ -139,6 +158,9 @@ struct DayScores: Hashable, Identifiable {
     var zoneMinutes: [Double] = Array(repeating: 0, count: 6)   // index 0 = below zone 1
     var strengthMinutes: Double = 0
     var workoutStrain: [UUID: Double] = [:]
+    /// Strain and zones need minute heart rate, which is only loaded for recent days.
+    /// Without it `strain` is 0 because it is unknown, not because the day was restful.
+    var hasHeartRate: Bool { !raw.heartRate.isEmpty }
 
     // Stress
     var stress: [StressPoint] = []
@@ -186,6 +208,9 @@ struct UserProfile: Codable, Hashable {
     }
 
     private static let key = "pulsr.profile"
+
+    /// False until a profile has been saved on this device (edited, read from Health, or synced).
+    static var hasSaved: Bool { UserDefaults.standard.data(forKey: key) != nil }
 
     static func load() -> UserProfile {
         guard let data = UserDefaults.standard.data(forKey: key),

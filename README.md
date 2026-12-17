@@ -73,6 +73,7 @@ The watch app installs automatically alongside the iPhone app (or from the Watch
 Shared/        Models, ScoreEngine (all formulas), HealthKit + demo data sources, theme, orb
 iOS/           SwiftUI app — Today, details, Trends, Journal, Coach, Settings; Shaders/Orb.metal
 Watch/         watchOS app
+Tests/         Unit tests for ScoreEngine (⌘U in Xcode)
 docs/          ALGORITHMS.md — every formula explained; design/ prototypes; screenshots/
 project.yml    XcodeGen spec (the .xcodeproj is generated from it and committed)
 ```
@@ -85,6 +86,7 @@ If you add or move files, regenerate the project with [XcodeGen](https://github.
 
 - Read-only HealthKit access; Pulsr never writes to Apple Health.
 - No accounts, analytics, trackers or network calls.
+- Your profile (name, age, sex, sleep goal, max heart rate) is sent from the iPhone to your own paired Apple Watch so both show the same scores. It goes device to device, not through a server.
 - The Coach uses Apple's on-device Foundation Models framework.
 - Journal answers are stored in a local file on your iPhone.
 

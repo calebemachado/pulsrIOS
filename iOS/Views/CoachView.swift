@@ -48,14 +48,21 @@ final class Coach {
                 session = LanguageModelSession(instructions: Self.instructions + "\n\nUser data: " + context)
                 lastContext = context
             }
-            do {
-                if let response = try await session?.respond(to: question) {
-                    messages.append(Message(fromUser: false, text: response.content))
-                    return
+            // A long conversation can fill the on-device model's context window. Retry once with a
+            // fresh session before giving up, and say so when the answer is not from the model.
+            for attempt in 0..<2 {
+                do {
+                    if let response = try await session?.respond(to: question) {
+                        messages.append(Message(fromUser: false, text: response.content))
+                        return
+                    }
+                } catch {
+                    session = attempt == 0 ? LanguageModelSession(instructions: Self.instructions + "\n\nUser data: " + context) : nil
                 }
-            } catch {
-                session = nil
             }
+            messages.append(Message(fromUser: false, text: "The on-device model couldn't answer just now, so this is general guidance. "
+                                    + RuleCoach.answer(question, context: context)))
+            return
         }
         #endif
         messages.append(Message(fromUser: false, text: RuleCoach.answer(question, context: context)))

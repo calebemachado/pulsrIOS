@@ -13,7 +13,14 @@ final class MetricsStore {
     var selectedIndex = 0
 
     var profile: UserProfile {
-        didSet { profile.save(); rescore() }
+        didSet {
+            guard profile != oldValue else { return }
+            profile.save()
+            rescore()
+            #if os(iOS)
+            ProfileSync.shared.send(profile)
+            #endif
+        }
     }
 
     var source: Source {
@@ -31,7 +38,8 @@ final class MetricsStore {
     private let historyDays: Int
     private let detailedDays: Int
 
-    init(historyDays: Int = 60, detailedDays: Int = 14) {
+    /// `detailedDays` covers the longest window that needs strain (30-day Trends, Body Age).
+    init(historyDays: Int = 60, detailedDays: Int = 30) {
         self.historyDays = historyDays
         self.detailedDays = detailedDays
         profile = UserProfile.load()
@@ -40,6 +48,16 @@ final class MetricsStore {
         // `-demo` launch argument: screenshots and the Simulator, which has no Health data.
         if ProcessInfo.processInfo.arguments.contains("-demo") { source = .demo }
         hasOnboarded = UserDefaults.standard.bool(forKey: "pulsr.onboarded")
+
+        // The phone owns the profile (sleep goal, max heart rate…) and pushes it to the watch,
+        // so both devices score with the same settings.
+        #if os(watchOS)
+        ProfileSync.shared.onReceive = { [weak self] profile in self?.profile = profile }
+        #endif
+        ProfileSync.shared.activate()
+        #if os(iOS)
+        ProfileSync.shared.send(profile)
+        #endif
     }
 
     private var dataSource: HealthDataSource {
@@ -60,9 +78,16 @@ final class MetricsStore {
     func connect() async {
         do {
             try await dataSource.requestAuthorization()
-            let hints = dataSource.profileHints()
-            if let age = hints.age { profile.age = age }
-            if let sex = hints.sex { profile.sex = sex }
+            // Health only seeds the profile. Once one exists (edited in Settings, or synced from
+            // the phone) it is not overwritten, so reconnecting never undoes the user's choices.
+            if !UserProfile.hasSaved {
+                let hints = dataSource.profileHints()
+                var seeded = profile
+                if let age = hints.age { seeded.age = age }
+                if let sex = hints.sex { seeded.sex = sex }
+                profile = seeded
+                profile.save()
+            }
         } catch {
             errorMessage = error.localizedDescription
         }
@@ -73,10 +98,12 @@ final class MetricsStore {
         isLoading = true
         defer { isLoading = false }
         do {
+            // Keep the day the user is looking at across refreshes; only follow "today" if they were on it.
+            let previous = days.isEmpty || isToday ? nil : selected?.date
             rawDays = try await dataSource.loadDays(count: historyDays, detailedDays: detailedDays)
             errorMessage = nil
             rescore()
-            selectedIndex = max(days.count - 1, 0)
+            selectedIndex = previous.flatMap { date in days.firstIndex { $0.date == date } } ?? max(days.count - 1, 0)
         } catch {
             errorMessage = error.localizedDescription
         }

@@ -258,8 +258,12 @@ enum ScoreEngine {
         let steps = recent.map(\.raw.steps)
         let avgSteps = steps.reduce(0, +) / Double(steps.count)
         factors.append(.init(name: "Daily Steps", value: avgSteps.formatted(.number.precision(.fractionLength(0))), years: (-(avgSteps - 7000) / 1000 * 0.25).clamped(-1.5, 2)))
-        let zone2 = recent.map { $0.zoneMinutes[2...3].reduce(0, +) }.reduce(0, +) / Double(recent.count) * 7
-        factors.append(.init(name: "Zone 2–3 per week", value: "\(Int(zone2)) min", years: (-(zone2 - 150) / 60 * 0.4).clamped(-2, 2)))
+        // Only days that actually have heart rate count; the rest are unknown, not zero.
+        let tracked = recent.filter(\.hasHeartRate)
+        if tracked.count >= 3 {
+            let zone2 = tracked.map { $0.zoneMinutes[2...3].reduce(0, +) }.reduce(0, +) / Double(tracked.count) * 7
+            factors.append(.init(name: "Zone 2–3 per week", value: "\(Int(zone2)) min", years: (-(zone2 - 150) / 60 * 0.4).clamped(-2, 2)))
+        }
 
         let delta = factors.map(\.years).reduce(0, +).clamped(-12, 12)
         return BodyAgeResult(chronological: age, bodyAge: age + delta, factors: factors.sorted { $0.years < $1.years })
