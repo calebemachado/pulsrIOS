@@ -66,7 +66,7 @@ private struct SummaryPage: View {
                 Text(value).font(.system(size: 13, weight: .bold, design: .rounded)).minimumScaleFactor(0.7)
             }
             .frame(width: 50, height: 50)
-            Text(title).font(.system(size: 8, weight: .semibold)).tracking(1).foregroundStyle(.secondary)
+            Text(title.loc).font(.system(size: 8, weight: .semibold)).tracking(1).foregroundStyle(.secondary)
         }
     }
 }
@@ -119,7 +119,7 @@ private struct SleepPage: View {
         VStack(alignment: .leading, spacing: 8) {
             if let day, let sleep = day.raw.sleep {
                 Text(sleep.asleep.hoursMinutes).font(.system(size: 34, weight: .bold, design: .rounded))
-                Text("of \(day.sleepNeed.hoursMinutes) needed").font(.footnote).foregroundStyle(.secondary)
+                Text(L("of %@ needed", day.sleepNeed.hoursMinutes)).font(.footnote).foregroundStyle(.secondary)
                 row("Performance", day.sleepPerformance.map { "\($0.percent)%" })
                 row("Deep + REM", sleep.restorativeShare.map { "\(Int($0 * 100))%" })
             } else {
@@ -133,7 +133,7 @@ private struct SleepPage: View {
 
 private func row(_ title: String, _ value: String?) -> some View {
     HStack {
-        Text(title).font(.footnote).foregroundStyle(.secondary)
+        Text(title.loc).font(.footnote).foregroundStyle(.secondary)
         Spacer()
         Text(value ?? "–").font(.system(.body, design: .rounded).weight(.semibold))
     }

@@ -15,24 +15,32 @@
 		260B5CF52416DA1CF667B9E6 /* BodyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5BCB2E05B9429ED2E2883D /* BodyView.swift */; };
 		267167CA623CFCE204FACE74 /* ProfileSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */; };
 		28ECA18477CF9876560049E3 /* ScoreEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DA67D1F88F6B227085D67C /* ScoreEngineTests.swift */; };
+		2A2CAB360910EF226860BD0C /* ScaleCSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */; };
+		2A551D45A56F2DAE2388DEDD /* ScaleCSV.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */; };
 		2FA2CFC6E8961D9EC115DB7F /* ProfileSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */; };
 		3925149408481006B379EC10 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0338D6E02163BA411643B5 /* JournalView.swift */; };
 		40384C854CCDF81EA1D1A136 /* PulsrWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = EB2C724B0E889BFCD59E56E1 /* PulsrWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		46029FA734BB010E9FC5C210 /* HaloOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C612607AED358BA04C90CE /* HaloOrb.swift */; };
 		4F76F6CD23B1F2680A019FCE /* MetricsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A98A386BB46328CE80A5C343 /* MetricsStore.swift */; };
 		50C71883022E91BCF4C48A2A /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29BF4C72A80BF1E4BB2157E6 /* Components.swift */; };
+		50F2AE3DCFF2552FB908572C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */; };
 		51EACB2E6E2C8FE5CCA428AF /* PulsrApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15915CCC97FAA2E039701ADE /* PulsrApp.swift */; };
 		541B568689164783DF7E47DC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4700BD87A91928C4BF2B2CEB /* Theme.swift */; };
 		567ED6A19F59B6DBFF4866D7 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FECFE6D85D8B7AB7576B31BB /* Models.swift */; };
 		5B9F03DD73CE419FE7B903F1 /* HealthKitSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA7E55E304445EB5230359D /* HealthKitSource.swift */; };
+		5BF6FAEFA546B17D488DBCA8 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D870AB283A4E79346BB6DC4 /* Localization.swift */; };
 		5E4D9DA94988476ABAAE6059 /* DetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F5B15D28878D11C3F41839 /* DetailViews.swift */; };
+		64804ACB1DB0EB2D6F9840E5 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */; };
 		6DDD7696D104CEA76F952260 /* DemoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208DB54989F2A53542682694 /* DemoSource.swift */; };
+		776F625DA9B8729B073DFC3F /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */; };
 		7B0E58F00C85DAEAF224B8F5 /* DemoSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208DB54989F2A53542682694 /* DemoSource.swift */; };
 		7B7E0029A642429F10D6276B /* ScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */; };
+		8457463C9CEEFCA1BE15B904 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D870AB283A4E79346BB6DC4 /* Localization.swift */; };
 		8497B7A61EAF95F99481BA5D /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49089BEB42391EDA3F288D42 /* TodayView.swift */; };
 		8EE319E0AAFDAE49A54ABDA9 /* HaloOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C612607AED358BA04C90CE /* HaloOrb.swift */; };
 		944B892B55F2D20D5BEC6F15 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9993480CBB0283542FD7E9 /* OnboardingView.swift */; };
 		A39690B3AEE0487675A2B4B0 /* Insights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF541C71B18425D3D82E04A /* Insights.swift */; };
+		A760CD28AA4F611755497646 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 31065F965D288B262043E762 /* InfoPlist.xcstrings */; };
 		A79A8B95D44BA43F86A3F7EB /* MetricsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A98A386BB46328CE80A5C343 /* MetricsStore.swift */; };
 		A807E8DE7994361BC7D9AE3F /* HealthKitSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA7E55E304445EB5230359D /* HealthKitSource.swift */; };
 		A826FC2B7A8D6A847001D37F /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8ACC48FCDD47F5FA1A38D8 /* TrendsView.swift */; };
@@ -84,7 +92,10 @@
 		1E5BCB2E05B9429ED2E2883D /* BodyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyView.swift; sourceTree = "<group>"; };
 		208DB54989F2A53542682694 /* DemoSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoSource.swift; sourceTree = "<group>"; };
 		21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEngine.swift; sourceTree = "<group>"; };
+		299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		29BF4C72A80BF1E4BB2157E6 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		2D870AB283A4E79346BB6DC4 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		31065F965D288B262043E762 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		3226BAEF936169F483A47534 /* PulsrTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PulsrTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4700BD87A91928C4BF2B2CEB /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		49089BEB42391EDA3F288D42 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
@@ -92,7 +103,9 @@
 		50BCEBC1477E3FFF25136146 /* CoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachView.swift; sourceTree = "<group>"; };
 		5FA7E55E304445EB5230359D /* HealthKitSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSource.swift; sourceTree = "<group>"; };
 		61F90C0A3BF83A9CBDB72A37 /* PulsrWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PulsrWatch.entitlements; sourceTree = "<group>"; };
+		6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		6F6936143473B00E29F9FDC9 /* Orb.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Orb.metal; sourceTree = "<group>"; };
+		7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleCSV.swift; sourceTree = "<group>"; };
 		7EF541C71B18425D3D82E04A /* Insights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Insights.swift; sourceTree = "<group>"; };
 		7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSync.swift; sourceTree = "<group>"; };
 		961D76E3941776B8625A7A28 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -117,6 +130,7 @@
 			children = (
 				961D76E3941776B8625A7A28 /* Assets.xcassets */,
 				EB4F8254CB662FE4A851AA0B /* Info.plist */,
+				31065F965D288B262043E762 /* InfoPlist.xcstrings */,
 				E21922BC0DBB01DF4C850B2F /* Pulsr.entitlements */,
 			);
 			path = Resources;
@@ -157,6 +171,7 @@
 			children = (
 				D1911B3838185E5D08DA5386 /* Assets.xcassets */,
 				ABE053FBAD0C3D6A3907F365 /* Info.plist */,
+				6223701A763F0E8BB09982BE /* InfoPlist.xcstrings */,
 				61F90C0A3BF83A9CBDB72A37 /* PulsrWatch.entitlements */,
 				DC325946F69CF79A78C5042C /* PulsrWatchApp.swift */,
 			);
@@ -170,9 +185,12 @@
 				E5C612607AED358BA04C90CE /* HaloOrb.swift */,
 				5FA7E55E304445EB5230359D /* HealthKitSource.swift */,
 				7EF541C71B18425D3D82E04A /* Insights.swift */,
+				299ACC43CD53E284BEDFEFF6 /* Localizable.xcstrings */,
+				2D870AB283A4E79346BB6DC4 /* Localization.swift */,
 				A98A386BB46328CE80A5C343 /* MetricsStore.swift */,
 				FECFE6D85D8B7AB7576B31BB /* Models.swift */,
 				7F3B6625C24351A39C0E7B32 /* ProfileSync.swift */,
+				7995E99E4E162CFEAA80C121 /* ScaleCSV.swift */,
 				21363E0B3FF9BE85ADA3C69A /* ScoreEngine.swift */,
 				4700BD87A91928C4BF2B2CEB /* Theme.swift */,
 			);
@@ -311,6 +329,7 @@
 			knownRegions = (
 				Base,
 				en,
+				"pt-BR",
 			);
 			mainGroup = 0A739D1E78EA051ED46E5B6A;
 			minimizedProjectReferenceProxies = 1;
@@ -332,6 +351,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				1E1E60A603DEFFAE6F501338 /* Assets.xcassets in Resources */,
+				A760CD28AA4F611755497646 /* InfoPlist.xcstrings in Resources */,
+				64804ACB1DB0EB2D6F9840E5 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -340,6 +361,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				01C052FFFD704EB44AC8728B /* Assets.xcassets in Resources */,
+				776F625DA9B8729B073DFC3F /* InfoPlist.xcstrings in Resources */,
+				50F2AE3DCFF2552FB908572C /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -354,10 +377,12 @@
 				8EE319E0AAFDAE49A54ABDA9 /* HaloOrb.swift in Sources */,
 				5B9F03DD73CE419FE7B903F1 /* HealthKitSource.swift in Sources */,
 				A39690B3AEE0487675A2B4B0 /* Insights.swift in Sources */,
+				5BF6FAEFA546B17D488DBCA8 /* Localization.swift in Sources */,
 				A79A8B95D44BA43F86A3F7EB /* MetricsStore.swift in Sources */,
 				DF9F4E5CAD7E461050601174 /* Models.swift in Sources */,
 				267167CA623CFCE204FACE74 /* ProfileSync.swift in Sources */,
 				21451346808F8BDFBA2DE29C /* PulsrWatchApp.swift in Sources */,
+				2A551D45A56F2DAE2388DEDD /* ScaleCSV.swift in Sources */,
 				C6BE53F20C494CD62AB3B346 /* ScoreEngine.swift in Sources */,
 				1D9692AE9530EB9BCA19543D /* Theme.swift in Sources */,
 			);
@@ -376,12 +401,14 @@
 				A807E8DE7994361BC7D9AE3F /* HealthKitSource.swift in Sources */,
 				F151EF89CA6EB8B848038847 /* Insights.swift in Sources */,
 				3925149408481006B379EC10 /* JournalView.swift in Sources */,
+				8457463C9CEEFCA1BE15B904 /* Localization.swift in Sources */,
 				4F76F6CD23B1F2680A019FCE /* MetricsStore.swift in Sources */,
 				567ED6A19F59B6DBFF4866D7 /* Models.swift in Sources */,
 				944B892B55F2D20D5BEC6F15 /* OnboardingView.swift in Sources */,
 				C620F86A276497FB0B267C48 /* Orb.metal in Sources */,
 				2FA2CFC6E8961D9EC115DB7F /* ProfileSync.swift in Sources */,
 				51EACB2E6E2C8FE5CCA428AF /* PulsrApp.swift in Sources */,
+				2A2CAB360910EF226860BD0C /* ScaleCSV.swift in Sources */,
 				7B7E0029A642429F10D6276B /* ScoreEngine.swift in Sources */,
 				24F19C74B7DE8DB14833A2A7 /* SettingsView.swift in Sources */,
 				F725C5533C1952A88AF39690 /* StressAndBodyAgeViews.swift in Sources */,

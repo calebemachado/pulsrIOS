@@ -14,6 +14,7 @@ struct BodyView: View {
             if let weight = all.latest(\.weight) {
                 hero(weight, change: all.change(\.weight, over: 30))
                 composition(all)
+                scaleReport(all)
 
                 Picker("Range", selection: $range) {
                     Text("30 days").tag(30)
@@ -23,21 +24,23 @@ struct BodyView: View {
                 .pickerStyle(.segmented)
 
                 let recent = window(all)
-                chart("Weight · \(BodyUnits.weightUnit)", recent.series(\.weight).map { TrendPoint(date: $0.date, value: BodyUnits.display(kg: $0.value)) },
+                chart(L("Weight · %@", BodyUnits.weightUnit), recent.series(\.weight).map { TrendPoint(date: $0.date, value: BodyUnits.display(kg: $0.value)) },
                       color: bodyAccent, unit: BodyUnits.weightUnit)
                 chart("Body fat · %", recent.series(\.bodyFat).map { TrendPoint(date: $0.date, value: $0.value * 100) },
                       color: Theme.hurts, unit: "%")
-                chart("Lean mass · \(BodyUnits.weightUnit)", recent.series(\.leanMassOrEstimate).map { TrendPoint(date: $0.date, value: BodyUnits.display(kg: $0.value)) },
+                chart(L("Muscle mass · %@", BodyUnits.weightUnit), recent.series(\.muscleMass).map { TrendPoint(date: $0.date, value: BodyUnits.display(kg: $0.value)) },
+                      color: Theme.sleep[0], unit: BodyUnits.weightUnit)
+                chart(L("Lean mass · %@", BodyUnits.weightUnit), recent.series(\.leanMassOrEstimate).map { TrendPoint(date: $0.date, value: BodyUnits.display(kg: $0.value)) },
                       color: Theme.green, unit: BodyUnits.weightUnit)
 
-                Text("Read from Apple Health, where your scale's app saves each weigh-in. Body fat from a home scale is an estimate from bioimpedance: it shifts with hydration and time of day, so follow the trend rather than a single reading.")
+                Text("Read from Apple Health, where your scale's app saves each weigh-in, and from any CSV you imported in Settings. Body fat from a home scale is an estimate from bioimpedance: it shifts with hydration and time of day, so follow the trend rather than a single reading.")
                     .font(.caption).foregroundStyle(.tertiary)
                     .padding(.horizontal, 6)
             } else {
                 GlassCard {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("No weigh-ins yet").font(.title3.weight(.semibold))
-                        Text("Turn on Apple Health in your scale's app, step on the scale, then pull to refresh on Today. If nothing appears, allow the body measurements for Pulsr in Settings → Health → Data Access & Devices.")
+                        Text("Turn on Apple Health in your scale's app, step on the scale, then pull to refresh on Today. You can also import the scale app's CSV export in Settings. If nothing appears, allow the body measurements for Pulsr in Settings → Health → Data Access & Devices.")
                             .foregroundStyle(.secondary)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -59,7 +62,7 @@ struct BodyView: View {
             Text("WEIGHT").font(.headline).tracking(2).foregroundStyle(Color.primary.opacity(0.8))
             Text(BodyFormat.measured(weight.date)).font(.caption).foregroundStyle(.secondary)
             if let change {
-                Text("\(BodyUnits.signedWeight(change.delta)) since \(change.since.formatted(.dateTime.month(.abbreviated).day()))")
+                Text(L("%@ since %@", BodyUnits.signedWeight(change.delta), change.since.formatted(.dateTime.month(.abbreviated).day())))
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(.secondary)
             }
@@ -77,7 +80,7 @@ struct BodyView: View {
                     Eyebrow(text: "Composition").frame(maxWidth: .infinity, alignment: .leading).padding(.bottom, 4)
                     if let fat {
                         row("drop.halffull", "Body fat", "\((fat.value * 100).oneDecimal) %",
-                            change: all.change(\.bodyFat, over: 30).map { String(format: "%+.1f pts", $0.delta * 100) })
+                            change: all.change(\.bodyFat, over: 30).map { L("%@ pts", String(format: "%+.1f", locale: .current, $0.delta * 100)) })
                     }
                     if let fatMass {
                         row("scalemass", "Fat mass", "\(BodyUnits.weight(fatMass.value)) \(BodyUnits.weightUnit)",
@@ -95,12 +98,42 @@ struct BodyView: View {
         }
     }
 
+    /// The values only a CSV import provides. Hidden until one has been imported.
+    @ViewBuilder private func scaleReport(_ all: [BodyMeasurement]) -> some View {
+        if let report = all.last(where: \.isImported) {
+            GlassCard {
+                VStack(spacing: 0) {
+                    HStack {
+                        Eyebrow(text: "Scale report")
+                        Spacer()
+                        Text(BodyFormat.measured(report.date).uppercased()).font(.caption2.weight(.bold)).tracking(1).foregroundStyle(.secondary)
+                    }
+                    .padding(.bottom, 4)
+                    if let v = report.muscleMass {
+                        row("figure.arms.open", "Muscle mass", "\(BodyUnits.weight(v)) \(BodyUnits.weightUnit)",
+                            change: all.change(\.muscleMass, over: 30).map { BodyUnits.signedWeight($0.delta) })
+                    }
+                    if let v = report.water {
+                        row("drop", "Body water", "\((v * 100).oneDecimal) %",
+                            change: all.change(\.water, over: 30).map { L("%@ pts", String(format: "%+.1f", locale: .current, $0.delta * 100)) })
+                    }
+                    if let v = report.boneMass { row("figure.stand", "Bone mass", "\(BodyUnits.weight(v)) \(BodyUnits.weightUnit)", change: nil) }
+                    if let v = report.protein { row("fork.knife", "Protein", "\((v * 100).oneDecimal) %", change: nil) }
+                    if let v = report.visceralFat { row("circle.dotted.circle", "Visceral fat", v.oneDecimal, change: nil) }
+                    if let v = report.bmr { row("flame", "Basal metabolism", "\(Int(v.rounded())) kcal", change: nil) }
+                    if let v = report.metabolicAge { row("hourglass", "Metabolic age", "\(Int(v.rounded()))", change: nil) }
+                    if let v = report.score { row("star", "Scale score", v.oneDecimal, change: nil) }
+                }
+            }
+        }
+    }
+
     private func row(_ symbol: String, _ title: String, _ value: String, change: String?) -> some View {
         HStack(spacing: 12) {
             Image(systemName: symbol).frame(width: 26).foregroundStyle(.secondary)
             VStack(alignment: .leading, spacing: 2) {
-                Text(title.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
-                if let change { Text("\(change) in 30 days").font(.caption).foregroundStyle(.secondary) }
+                Text(title.loc.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
+                if let change { Text(L("%@ in 30 days", change)).font(.caption).foregroundStyle(.secondary) }
             }
             Spacer()
             Text(value).font(.system(.title3, design: .rounded).weight(.semibold)).monospacedDigit()
@@ -148,7 +181,7 @@ struct BodyTeaser: View {
 
     private func subtitle(_ weight: BodySample) -> String {
         var parts: [String] = []
-        if let fat = measurements.latest(\.bodyFat) { parts.append("\((fat.value * 100).oneDecimal) % body fat") }
+        if let fat = measurements.latest(\.bodyFat) { parts.append(L("%@%% body fat", (fat.value * 100).oneDecimal)) }
         parts.append(BodyFormat.measured(weight.date))
         return parts.joined(separator: " · ")
     }
@@ -157,8 +190,8 @@ struct BodyTeaser: View {
 enum BodyFormat {
     static func measured(_ date: Date) -> String {
         let cal = Calendar.current
-        if cal.isDateInToday(date) { return "Measured today" }
-        if cal.isDateInYesterday(date) { return "Measured yesterday" }
-        return "Measured \(date.formatted(.dateTime.month(.abbreviated).day()))"
+        if cal.isDateInToday(date) { return L("Measured today") }
+        if cal.isDateInYesterday(date) { return L("Measured yesterday") }
+        return L("Measured %@", date.formatted(.dateTime.month(.abbreviated).day()))
     }
 }

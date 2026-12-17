@@ -1,26 +1,30 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 struct SettingsView: View {
     @Environment(MetricsStore.self) private var store
     @Environment(\.dismiss) private var dismiss
     @State private var draft = UserProfile()
     @State private var customMaxHR = false
+    @State private var showImporter = false
+    @State private var confirmRemove = false
+    @State private var importMessage: String?
 
     var body: some View {
         NavigationStack {
             Form {
                 Section("Profile") {
                     TextField("Name", text: $draft.name)
-                    Stepper("Age: \(draft.age)", value: $draft.age, in: 14...99)
+                    Stepper(L("Age: %@", "\(draft.age)"), value: $draft.age, in: 14...99)
                     Picker("Sex", selection: $draft.sex) {
-                        ForEach(Sex.allCases) { Text($0.title).tag($0) }
+                        ForEach(Sex.allCases) { Text($0.title.loc).tag($0) }
                     }
                 }
                 Section {
-                    Stepper("Sleep goal: \(TimeInterval(draft.sleepGoalHours * 3600).hoursMinutes)", value: $draft.sleepGoalHours, in: 6...10, step: 0.25)
+                    Stepper(L("Sleep goal: %@", TimeInterval(draft.sleepGoalHours * 3600).hoursMinutes), value: $draft.sleepGoalHours, in: 6...10, step: 0.25)
                     Toggle("Custom max heart rate", isOn: $customMaxHR)
                     if customMaxHR {
-                        Stepper("Max HR: \(draft.maxHeartRateOverride ?? 190) bpm",
+                        Stepper(L("Max HR: %@ bpm", "\(draft.maxHeartRateOverride ?? 190)"),
                                 value: Binding(get: { draft.maxHeartRateOverride ?? 190 }, set: { draft.maxHeartRateOverride = $0 }),
                                 in: 140...220)
                     } else {
@@ -41,6 +45,18 @@ struct SettingsView: View {
                     Text("Data")
                 } footer: {
                     Text("To change individual permissions open Settings → Health → Data Access & Devices → Pulsr.")
+                }
+                Section {
+                    Button("Import scale CSV…") { showImporter = true }
+                    if !store.scaleRecords.isEmpty {
+                        LabeledContent("Imported weigh-ins", value: "\(store.scaleRecords.count)")
+                        Button("Remove imported data", role: .destructive) { confirmRemove = true }
+                    }
+                    if let importMessage { Text(importMessage).font(.footnote).foregroundStyle(.secondary) }
+                } header: {
+                    Text("Smart scale")
+                } footer: {
+                    Text("Apple Health only receives weight, BMI and body fat from the scale. To add muscle mass, body water, bone mass and the rest, export the CSV from the scale's page in the Tuya Smart app and import it here, or share it straight to Pulsr. Imported data stays on this iPhone.")
                 }
                 Section("About") {
                     Link(destination: URL(string: "https://github.com/calebemachado/pulsrIOS")!) {
@@ -64,6 +80,20 @@ struct SettingsView: View {
                     }
                 }
             }
+        }
+        .fileImporter(isPresented: $showImporter, allowedContentTypes: [.commaSeparatedText, .plainText]) { result in
+            switch result {
+            case .success(let url): importMessage = store.importScaleCSV(from: url)
+            case .failure(let error): importMessage = error.localizedDescription
+            }
+        }
+        .confirmationDialog("Remove all imported weigh-ins?", isPresented: $confirmRemove, titleVisibility: .visible) {
+            Button("Remove imported data", role: .destructive) {
+                store.removeImportedScaleData()
+                importMessage = L("Imported data removed.")
+            }
+        } message: {
+            Text("Readings from Apple Health are not affected.")
         }
         .onAppear {
             draft = store.profile

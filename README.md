@@ -34,7 +34,7 @@ The recovery orb is a Metal shader: ribbons of light inside a glowing volume tha
 | **Stress Monitor** | 0–3 stress estimate through the day from heart rate relative to your resting baseline. |
 | **Health Monitor** | HRV, RHR, respiratory rate, blood oxygen and wrist temperature vs. your personal normal range. |
 | **Healthspan / Body Age** | An estimate from VO₂ max, RHR, HRV, sleep and activity, with what moves it up or down. |
-| **Body** | Weight, body fat, lean mass and BMI from a smart scale, read from Apple Health, with 30 / 90 / 180-day trends. |
+| **Body** | Weight, body fat, lean mass and BMI from a smart scale, read from Apple Health, with 30 / 90 / 180-day trends. Import the scale app's CSV export to add muscle mass, body water, bone mass and more. |
 | **Journal & Recovery Impact** | Log daily behaviors (alcohol, late caffeine, reading in bed, sauna…) and see how each one changes your next-day recovery. |
 | **Coach** | Ask questions about your data. Runs on Apple's **on-device** model (Apple Intelligence) — no API key, nothing sent to a server. Offline fallback on other devices. |
 | **Apple Watch app** | Recovery, Strain and Sleep at a glance on your wrist. |
@@ -79,6 +79,8 @@ docs/          ALGORITHMS.md — every formula explained; design/ prototypes; sc
 project.yml    XcodeGen spec (the .xcodeproj is generated from it and committed)
 ```
 
+The app follows the device language: English and Brazilian Portuguese (`Shared/Localizable.xcstrings`; English text is the key, wrapped with `L("…")` or `.loc` where SwiftUI does not localize automatically).
+
 Run with the `-demo` launch argument to see demo data in the Simulator.
 
 If you add or move files, regenerate the project with [XcodeGen](https://github.com/yonaskolb/XcodeGen): `brew install xcodegen && xcodegen`.
@@ -90,6 +92,7 @@ If you add or move files, regenerate the project with [XcodeGen](https://github.
 - Your profile (name, age, sex, sleep goal, max heart rate) is sent from the iPhone to your own paired Apple Watch so both show the same scores. It goes device to device, not through a server.
 - The Coach uses Apple's on-device Foundation Models framework.
 - Journal answers are stored in a local file on your iPhone.
+- A scale CSV you import is parsed on the device and kept in a local file; you can remove it in Settings.
 
 ## Roadmap
 

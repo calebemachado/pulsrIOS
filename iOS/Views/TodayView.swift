@@ -54,7 +54,7 @@ struct TodayView: View {
                     Button { withAnimation { store.step(-1) } } label: { Image(systemName: "chevron.left").frame(width: 22, height: 22) }
                         .buttonStyle(.glass).buttonBorderShape(.circle)
                         .disabled(store.selectedIndex == 0)
-                    Text(store.isToday ? "TODAY" : (store.selected?.date.dayLabel ?? ""))
+                    Text(store.isToday ? L("TODAY") : (store.selected?.date.dayLabel ?? ""))
                         .font(.subheadline.weight(.semibold))
                         .tracking(1.5)
                         .frame(minWidth: 110)
@@ -87,7 +87,7 @@ struct TodayView: View {
                         .padding(.top, 22)
                         .padding(.bottom, 26)
                     BigNumber(text: d.recovery.map(\.percent) ?? "–", unit: d.recovery == nil ? nil : "%", size: 76)
-                    Eyebrow(text: d.recovery == nil ? "Recovery · waiting for sleep" : "Recovery · \(Insights.headline(d).title)")
+                    Eyebrow(text: d.recovery == nil ? "Recovery · waiting for sleep" : L("Recovery · %@", Insights.headline(d).title))
                         .padding(.top, 8)
                 }
                 .frame(maxWidth: .infinity)
@@ -144,10 +144,10 @@ struct TodayView: View {
                                 .frame(width: 26, height: 26)
                                 .background((inRange == health.count ? Theme.green : Theme.yellow).opacity(0.25), in: .rect(cornerRadius: 7))
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(inRange == health.count ? "WITHIN RANGE" : "OUT OF RANGE")
+                                Text(inRange == health.count ? L("WITHIN RANGE") : L("OUT OF RANGE"))
                                     .font(.caption.weight(.bold)).tracking(0.8)
                                     .foregroundStyle(inRange == health.count ? Theme.green : Theme.yellow)
-                                Text("\(inRange)/\(health.count) metrics").font(.caption).foregroundStyle(.secondary)
+                                Text(L("%@/%@ metrics", "\(inRange)", "\(health.count)")).font(.caption).foregroundStyle(.secondary)
                             }
                         }
                     }
@@ -163,7 +163,7 @@ struct TodayView: View {
                                 .frame(width: 34, height: 26)
                                 .background(Theme.stressColor(stress ?? 0).opacity(0.25), in: .rect(cornerRadius: 7))
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(stress.map { StressLevel($0).rawValue.uppercased() } ?? "NO DATA")
+                                Text(stress.map { StressLevel($0).rawValue.loc.uppercased() } ?? L("NO DATA"))
                                     .font(.caption.weight(.bold)).tracking(0.8)
                                     .foregroundStyle(Theme.stressColor(stress ?? 0))
                                 Text(d.stress.last?.date.shortTime ?? "—").font(.caption).foregroundStyle(.secondary)
@@ -241,7 +241,7 @@ struct TodayView: View {
                         VStack(alignment: .leading, spacing: 4) {
                             Eyebrow(text: "Body Age")
                             BigNumber(text: age.bodyAge.oneDecimal, size: 28)
-                            Text(age.difference <= 0 ? "\(abs(age.difference).oneDecimal) years younger" : "\(age.difference.oneDecimal) years older")
+                            Text(age.difference <= 0 ? L("%@ years younger", abs(age.difference).oneDecimal) : L("%@ years older", age.difference.oneDecimal))
                                 .font(.caption.weight(.semibold))
                                 .foregroundStyle(age.difference <= 0 ? Theme.green : Theme.hurts)
                         }
@@ -258,7 +258,7 @@ struct TodayView: View {
         GlassCard {
             VStack(alignment: .leading, spacing: 10) {
                 Text("No data yet").font(.title3.weight(.semibold))
-                Text(store.errorMessage ?? "Wear your Apple Watch through the day and to bed, then pull to refresh.")
+                Text(store.errorMessage ?? L("Wear your Apple Watch through the day and to bed, then pull to refresh."))
                     .foregroundStyle(.secondary)
                 Button("Use demo data") { store.source = .demo }.buttonStyle(.glass)
             }
@@ -311,7 +311,7 @@ struct RingTile: View {
             }
             .frame(width: 96, height: 96)
             HStack(spacing: 3) {
-                Text(title.uppercased()).font(.caption.weight(.bold)).tracking(1.3)
+                Text(title.loc.uppercased()).font(.caption.weight(.bold)).tracking(1.3)
                 Image(systemName: "chevron.right").font(.system(size: 8, weight: .bold)).foregroundStyle(.secondary)
             }
         }
@@ -337,7 +337,7 @@ struct ActivityRow: View {
             .font(.callout.weight(.bold))
             .frame(width: 92, height: 40)
             .background(tint.opacity(0.35), in: .rect(cornerRadius: 12))
-            Text(title.uppercased()).font(.subheadline.weight(.semibold)).tracking(1)
+            Text(title.loc.uppercased()).font(.subheadline.weight(.semibold)).tracking(1)
             Spacer()
             Text(detail).font(.caption).foregroundStyle(.secondary)
         }
@@ -365,7 +365,7 @@ enum HealthMonitor {
                 let lo = base.mean - 2 * base.sd, hi = base.mean + 2 * base.sd
                 out.append(Metric(name: name, symbol: symbol, value: format(value), range: "\(format(lo))–\(format(hi))", inRange: (lo...hi).contains(value)))
             } else {
-                out.append(Metric(name: name, symbol: symbol, value: format(value), range: "learning", inRange: true))
+                out.append(Metric(name: name, symbol: symbol, value: format(value), range: L("learning"), inRange: true))
             }
         }
         if let hrv = d.raw.hrv, let b = d.hrvBaseline {
@@ -380,9 +380,9 @@ enum HealthMonitor {
         if let temp = d.raw.wristTemperature {
             if let b = d.tempBaseline {
                 let delta = temp - b.mean
-                out.append(Metric(name: "Skin Temperature", symbol: "thermometer.medium", value: String(format: "%+.1f°", delta), range: "±0.5°", inRange: abs(delta) <= 0.5))
+                out.append(Metric(name: "Skin Temperature", symbol: "thermometer.medium", value: String(format: "%+.1f°", locale: .current, delta), range: "±0.5°", inRange: abs(delta) <= 0.5))
             } else {
-                out.append(Metric(name: "Skin Temperature", symbol: "thermometer.medium", value: String(format: "%.1f°", temp), range: "learning", inRange: true))
+                out.append(Metric(name: "Skin Temperature", symbol: "thermometer.medium", value: String(format: "%.1f°", locale: .current, temp), range: L("learning"), inRange: true))
             }
         }
         return out
@@ -402,8 +402,8 @@ struct HealthMonitorView: View {
                             HStack(spacing: 12) {
                                 Image(systemName: m.symbol).frame(width: 26).foregroundStyle(.secondary)
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text(m.name.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
-                                    Text("Your range \(m.range)").font(.caption).foregroundStyle(.secondary)
+                                    Text(m.name.loc.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
+                                    Text(L("Your range %@", m.range)).font(.caption).foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 Text(m.value).font(.system(.title3, design: .rounded).weight(.semibold))

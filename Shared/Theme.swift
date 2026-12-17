@@ -102,7 +102,7 @@ extension TimeInterval {
 }
 
 extension Double {
-    var oneDecimal: String { String(format: "%.1f", self) }
+    var oneDecimal: String { String(format: "%.1f", locale: .current, self) }
     var percent: String { "\(Int(rounded()))" }
 }
 

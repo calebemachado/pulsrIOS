@@ -198,6 +198,17 @@ struct BodyMeasurement: Hashable, Identifiable {
     var bmi: Double?
     var leanMass: Double?     // kg, as recorded by the scale
 
+    // Only a CSV import from the scale's app fills these; Apple Health has no types for them.
+    var muscleMass: Double?   // kg
+    var water: Double?        // 0...1
+    var boneMass: Double?     // kg
+    var protein: Double?      // 0...1
+    var bmr: Double?          // kcal / day
+    var visceralFat: Double?  // rating
+    var metabolicAge: Double?
+    var score: Double?
+    var isImported = false
+
     var fatMass: Double? {
         guard let weight, let bodyFat else { return nil }
         return weight * bodyFat
@@ -224,6 +235,35 @@ struct BodyMeasurement: Hashable, Identifiable {
         merge(bodyFats, into: \.bodyFat)
         merge(bmis, into: \.bmi)
         merge(leanMasses, into: \.leanMass)
+        return byDay.values.sorted { $0.date < $1.date }
+    }
+}
+
+extension BodyMeasurement {
+    /// Health readings completed by imported weigh-ins. On a day that has both, the import wins:
+    /// it is the scale's own full report, while Health only receives part of it.
+    static func merging(health: [BodyMeasurement], imported: [ScaleRecord], calendar: Calendar = .current) -> [BodyMeasurement] {
+        var byDay = Dictionary(health.map { ($0.date, $0) }, uniquingKeysWith: { _, b in b })
+        // Only the last weigh-in of a day is used, whole: values are never mixed across weigh-ins.
+        var lastOfDay: [Date: ScaleRecord] = [:]
+        for r in imported.sorted(by: { $0.time < $1.time }) { lastOfDay[calendar.startOfDay(for: r.time)] = r }
+        for (day, r) in lastOfDay {
+            var m = byDay[day] ?? BodyMeasurement(date: day)
+            m.weight = r.weight
+            m.bodyFat = r.bodyFat ?? m.bodyFat
+            m.bmi = r.bmi ?? m.bmi
+            m.leanMass = r.leanMass ?? m.leanMass
+            m.muscleMass = r.muscleMass
+            m.water = r.water
+            m.boneMass = r.boneMass
+            m.protein = r.protein
+            m.bmr = r.bmr
+            m.visceralFat = r.visceralFat
+            m.metabolicAge = r.metabolicAge
+            m.score = r.score
+            m.isImported = true
+            byDay[day] = m
+        }
         return byDay.values.sorted { $0.date < $1.date }
     }
 }
@@ -259,8 +299,8 @@ enum BodyUnits {
     static var usesPounds: Bool { Locale.current.measurementSystem != .metric }
     static var weightUnit: String { usesPounds ? "lb" : "kg" }
     static func display(kg: Double) -> Double { usesPounds ? kg * 2.2046226218 : kg }
-    static func weight(_ kg: Double) -> String { String(format: "%.1f", display(kg: kg)) }
-    static func signedWeight(_ kg: Double) -> String { String(format: "%+.1f %@", display(kg: kg), weightUnit) }
+    static func weight(_ kg: Double) -> String { String(format: "%.1f", locale: .current, display(kg: kg)) }
+    static func signedWeight(_ kg: Double) -> String { String(format: "%+.1f %@", locale: .current, display(kg: kg), weightUnit) }
 }
 
 // MARK: - Profile

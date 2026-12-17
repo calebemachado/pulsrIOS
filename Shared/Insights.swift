@@ -11,51 +11,51 @@ enum Insights {
 
     static func headline(_ d: DayScores) -> (title: String, body: String) {
         guard let recovery = d.recovery else {
-            return ("Waiting for tonight", "Wear your Apple Watch to sleep. Recovery appears once there is overnight heart rate variability.")
+            return (L("Waiting for tonight"), L("Wear your Apple Watch to sleep. Recovery appears once there is overnight heart rate variability."))
         }
         let target = ScoreEngine.strainTarget(recovery: recovery)
         let targetText = "\(Int(target.lowerBound))–\(Int(target.upperBound))"
         var hrvText = ""
         if let change = hrvChange(d) {
             let pct = Int(abs(change * 100).rounded())
-            hrvText = change >= 0 ? "Your HRV is \(pct)% above your baseline. " : "Your HRV is \(pct)% below your baseline. "
+            hrvText = (change >= 0 ? L("Your HRV is %@%% above your baseline.", "\(pct)") : L("Your HRV is %@%% below your baseline.", "\(pct)")) + " "
         }
-        let calibrating = d.isCalibrating ? " Pulsr is still learning your baseline, so expect scores to settle over the first week." : ""
+        let calibrating = d.isCalibrating ? " " + L("Pulsr is still learning your baseline, so expect scores to settle over the first week.") : ""
         switch RecoveryZone(recovery) {
         case .green:
-            return ("Primed to perform", hrvText + "Your body can take on significant exertion — aim for a Strain of \(targetText)." + calibrating)
+            return (L("Primed to perform"), hrvText + L("Your body can take on significant exertion — aim for a Strain of %@.", targetText) + calibrating)
         case .yellow:
-            return ("Maintaining", hrvText + "You are functioning normally. A moderate Strain of \(targetText) keeps you progressing without digging a hole." + calibrating)
+            return (L("Maintaining"), hrvText + L("You are functioning normally. A moderate Strain of %@ keeps you progressing without digging a hole.", targetText) + calibrating)
         case .red:
-            return ("Prioritize recovery", hrvText + "Your body is asking for rest. Keep Strain around \(targetText), hydrate, and get to bed early." + calibrating)
+            return (L("Prioritize recovery"), hrvText + L("Your body is asking for rest. Keep Strain around %@, hydrate, and get to bed early.", targetText) + calibrating)
         }
     }
 
     static func sleepSummary(_ d: DayScores) -> String {
-        guard let perf = d.sleepPerformance, let sleep = d.raw.sleep else { return "No sleep recorded for this night. Wear your watch to bed with Sleep Focus on." }
+        guard let perf = d.sleepPerformance, let sleep = d.raw.sleep else { return L("No sleep recorded for this night. Wear your watch to bed with Sleep Focus on.") }
         let weakest = [("Hours vs needed", d.hoursVsNeeded), ("Sleep consistency", d.sleepConsistency), ("Sleep efficiency", d.sleepEfficiency)]
             .compactMap { name, v in v.map { (name, $0) } }
             .min { $0.1 < $1.1 }
-        let quality = perf >= 85 ? "optimal" : perf >= 70 ? "sufficient" : "poor"
-        var text = "You slept \(sleep.asleep.hoursMinutes) of the \(d.sleepNeed.hoursMinutes) you needed — performance is \(quality)."
-        if let weakest, weakest.1 < 0.85 { text += " \(weakest.0) has the most room to improve." }
+        let quality = perf >= 85 ? L("optimal") : perf >= 70 ? L("sufficient") : L("poor")
+        var text = L("You slept %@ of the %@ you needed — performance is %@.", sleep.asleep.hoursMinutes, d.sleepNeed.hoursMinutes, quality)
+        if let weakest, weakest.1 < 0.85 { text += " " + L("%@ has the most room to improve.", weakest.0.loc) }
         return text
     }
 
     static func strainSummary(_ d: DayScores) -> String {
         switch d.strain {
-        case ..<10: "Strain under 10 is light — good for active recovery days."
-        case ..<14: "Strain between 10 and 14 is moderate, building fitness while leaving room to recover."
-        case ..<18: "Strain between 14 and 17.9 is strenuous — your cardiovascular system has been working hard."
-        default: "Strain of 18+ is all out. Make tonight's sleep a priority."
+        case ..<10: L("Strain under 10 is light — good for active recovery days.")
+        case ..<14: L("Strain between 10 and 14 is moderate, building fitness while leaving room to recover.")
+        case ..<18: L("Strain between 14 and 17.9 is strenuous — your cardiovascular system has been working hard.")
+        default: L("Strain of 18+ is all out. Make tonight's sleep a priority.")
         }
     }
 
     static func stressSummary(_ d: DayScores) -> String {
         let awake = d.stress.filter { p in !(d.raw.sleep.map { $0.start <= p.date && p.date <= $0.end } ?? false) }
-        guard !awake.isEmpty else { return "No daytime heart rate yet. Stress is estimated from heart rate relative to your resting baseline." }
+        guard !awake.isEmpty else { return L("No daytime heart rate yet. Stress is estimated from heart rate relative to your resting baseline.") }
         let low = awake.filter { $0.level < 1 }.count, high = awake.filter { $0.level >= 2 }.count
-        var text = low * 2 >= awake.count ? "Most of your day was spent in the low stress zone." : "A good part of your day was in elevated stress."
+        var text = low * 2 >= awake.count ? L("Most of your day was spent in the low stress zone.") : L("A good part of your day was in elevated stress.")
         // longest high streak
         var best = (start: Date?.none, length: 0), run = (start: Date?.none, length: 0)
         for p in awake {
@@ -63,7 +63,7 @@ enum Insights {
             else { run = (nil, 0) }
         }
         if let start = best.start, high > 0 {
-            text += " Your longest high-stress period started at \(start.shortTime) and lasted \(best.length * 15) minutes."
+            text += " " + L("Your longest high-stress period started at %@ and lasted %@ minutes.", start.shortTime, "\(best.length * 15)")
         }
         return text
     }
@@ -89,6 +89,10 @@ enum Insights {
         }
         if let f = body.latest(\.bodyFat) { lines.append("Body fat \((f.value * 100).oneDecimal)%.") }
         if let lean = body.last(where: { $0.leanMassOrEstimate != nil })?.leanMassOrEstimate { lines.append("Lean mass \(lean.oneDecimal) kg.") }
+        if let m = body.latest(\.muscleMass) { lines.append("Muscle mass \(m.value.oneDecimal) kg.") }
+        if let w = body.latest(\.water) { lines.append("Body water \((w.value * 100).oneDecimal)%.") }
+        if let b = body.latest(\.boneMass) { lines.append("Bone mass \(b.value.oneDecimal) kg.") }
+        if let v = body.latest(\.visceralFat) { lines.append("Visceral fat rating \(v.value.oneDecimal).") }
         if let bodyAge { lines.append("Estimated body age \(bodyAge.bodyAge.oneDecimal) vs real age \(Int(bodyAge.chronological)).") }
         return lines.joined(separator: " ")
     }

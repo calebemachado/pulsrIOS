@@ -1,0 +1,3328 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "% IMPACT": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% DE IMPACTO"
+          }
+        }
+      }
+    },
+    "%@ days logged": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ dias registrados"
+          }
+        }
+      }
+    },
+    "%@ has the most room to improve.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ é onde há mais espaço para melhorar."
+          }
+        }
+      }
+    },
+    "%@ in 30 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ em 30 dias"
+          }
+        }
+      }
+    },
+    "%@ is adding %@ years — the biggest lever you have right now.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está somando %@ anos — é onde você mais pode melhorar agora."
+          }
+        }
+      }
+    },
+    "%@ is your strongest asset (%@ years).": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ é o seu ponto mais forte (%@ anos)."
+          }
+        }
+      }
+    },
+    "%@ pts": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ pts"
+          }
+        }
+      }
+    },
+    "%@ since %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ desde %@"
+          }
+        }
+      }
+    },
+    "%@ years older": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ anos mais velho"
+          }
+        }
+      }
+    },
+    "%@ years younger": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ anos mais jovem"
+          }
+        }
+      }
+    },
+    "%@%% body fat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%% de gordura corporal"
+          }
+        }
+      }
+    },
+    "%@/%@ metrics": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@/%@ métricas"
+          }
+        }
+      }
+    },
+    "180 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "180 dias"
+          }
+        }
+      }
+    },
+    "30 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 dias"
+          }
+        }
+      }
+    },
+    "7 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 dias"
+          }
+        }
+      }
+    },
+    "90 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90 dias"
+          }
+        }
+      }
+    },
+    "A good part of your day was in elevated stress.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boa parte do seu dia foi com estresse elevado."
+          }
+        }
+      }
+    },
+    "About": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sobre"
+          }
+        }
+      }
+    },
+    "Active Calories": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calorias ativas"
+          }
+        }
+      }
+    },
+    "Activities": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atividades"
+          }
+        }
+      }
+    },
+    "Age: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade: %@"
+          }
+        }
+      }
+    },
+    "Aim to be in bed early enough to hit tonight's sleep need — the Today screen shows a recommended bedtime. Keep bed and wake times within 30 minutes of each other, keep the room cool and dark, and stop caffeine 8+ hours before bed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procure deitar cedo o bastante para atingir o sono necessário desta noite — a tela Hoje mostra um horário recomendado. Mantenha os horários de dormir e acordar com no máximo 30 minutos de variação, deixe o quarto fresco e escuro e corte a cafeína pelo menos 8 horas antes de dormir."
+          }
+        }
+      }
+    },
+    "Alcohol": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Álcool"
+          }
+        }
+      }
+    },
+    "Answer the journal for a few weeks — each behavior needs at least %@ “yes” and %@ “no” days to show its impact.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Responda ao diário por algumas semanas — cada comportamento precisa de pelo menos %@ dias de “sim” e %@ de “não” para mostrar seu impacto."
+          }
+        }
+      }
+    },
+    "Apple Health only receives weight, BMI and body fat from the scale. To add muscle mass, body water, bone mass and the rest, export the CSV from the scale's page in the Tuya Smart app and import it here, or share it straight to Pulsr. Imported data stays on this iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app Saúde só recebe peso, IMC e gordura corporal da balança. Para incluir massa muscular, água corporal, massa óssea e o restante, exporte o CSV na página da balança no app Tuya Smart e importe aqui, ou compartilhe direto com o Pulsr. Os dados importados ficam neste iPhone."
+          }
+        }
+      }
+    },
+    "Apple Watch (Health)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Watch (Saúde)"
+          }
+        }
+      }
+    },
+    "Ask anything about your data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pergunte qualquer coisa sobre seus dados"
+          }
+        }
+      }
+    },
+    "Ask questions about your data — answered on device.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça perguntas sobre seus dados — respondidas no aparelho."
+          }
+        }
+      }
+    },
+    "Asleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dormindo"
+          }
+        }
+      }
+    },
+    "Avg Recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação média"
+          }
+        }
+      }
+    },
+    "Avg Sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono médio"
+          }
+        }
+      }
+    },
+    "Avg Strain": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço médio"
+          }
+        }
+      }
+    },
+    "Awake": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acordado"
+          }
+        }
+      }
+    },
+    "BMI": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IMC"
+          }
+        }
+      }
+    },
+    "BODY AGE": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IDADE CORPORAL"
+          }
+        }
+      }
+    },
+    "Basal metabolism": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metabolismo basal"
+          }
+        }
+      }
+    },
+    "Basketball": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basquete"
+          }
+        }
+      }
+    },
+    "Blood Oxygen": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oxigênio no sangue"
+          }
+        }
+      }
+    },
+    "Body": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corpo"
+          }
+        }
+      }
+    },
+    "Body Age": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade corporal"
+          }
+        }
+      }
+    },
+    "Body Age is an estimate built from published population norms for VO₂ max, resting heart rate, HRV, sleep, activity and, when a smart scale is connected, body fat. It is a motivational trend, not a medical measurement.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A idade corporal é uma estimativa baseada em referências populacionais publicadas para VO₂ máx, frequência cardíaca de repouso, VFC, sono, atividade e, quando há uma balança inteligente conectada, gordura corporal. É uma tendência motivacional, não uma medida médica."
+          }
+        }
+      }
+    },
+    "Body Age needs at least a week of data.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A idade corporal precisa de pelo menos uma semana de dados."
+          }
+        }
+      }
+    },
+    "Body Fat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gordura corporal"
+          }
+        }
+      }
+    },
+    "Body fat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gordura corporal"
+          }
+        }
+      }
+    },
+    "Body fat · %": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gordura corporal · %"
+          }
+        }
+      }
+    },
+    "Body water": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Água corporal"
+          }
+        }
+      }
+    },
+    "Bone mass": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa óssea"
+          }
+        }
+      }
+    },
+    "Boxing": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boxe"
+          }
+        }
+      }
+    },
+    "CALIBRATING": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CALIBRANDO"
+          }
+        }
+      }
+    },
+    "Caffeine after 2 PM": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cafeína depois das 14h"
+          }
+        }
+      }
+    },
+    "Cardiovascular load on a 0–21 scale with a target for the day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga cardiovascular em uma escala de 0 a 21, com uma meta para o dia."
+          }
+        }
+      }
+    },
+    "Coach": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coach"
+          }
+        }
+      }
+    },
+    "Cold exposure": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exposição ao frio"
+          }
+        }
+      }
+    },
+    "Composition": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composição"
+          }
+        }
+      }
+    },
+    "Connect Apple Health": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar ao app Saúde"
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        }
+      }
+    },
+    "Core": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core"
+          }
+        }
+      }
+    },
+    "Cross Training": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino cruzado"
+          }
+        }
+      }
+    },
+    "Custom max heart rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FC máxima personalizada"
+          }
+        }
+      }
+    },
+    "Cycling": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciclismo"
+          }
+        }
+      }
+    },
+    "Daily Steps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passos diários"
+          }
+        }
+      }
+    },
+    "Daily readiness from overnight HRV, resting heart rate and sleep.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prontidão diária a partir da VFC noturna, da frequência cardíaca de repouso e do sono."
+          }
+        }
+      }
+    },
+    "Dance": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dança"
+          }
+        }
+      }
+    },
+    "Data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados"
+          }
+        }
+      }
+    },
+    "Data source": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonte de dados"
+          }
+        }
+      }
+    },
+    "Day Strain": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço do dia"
+          }
+        }
+      }
+    },
+    "Deep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profundo"
+          }
+        }
+      }
+    },
+    "Deep + REM": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profundo + REM"
+          }
+        }
+      }
+    },
+    "Demo data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados de demonstração"
+          }
+        }
+      }
+    },
+    "Done": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Early estimate · %@ days logged": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimativa inicial · %@ dias registrados"
+          }
+        }
+      }
+    },
+    "Elliptical": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elíptico"
+          }
+        }
+      }
+    },
+    "Entries for %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registros de %@"
+          }
+        }
+      }
+    },
+    "Estimated max HR": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FC máxima estimada"
+          }
+        }
+      }
+    },
+    "Every factor is working in your favor. Keep your current habits to hold this Body Age.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os fatores estão a seu favor. Mantenha seus hábitos atuais para manter esta idade corporal."
+          }
+        }
+      }
+    },
+    "Everything in this file had already been imported (weigh-ins: %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo neste arquivo já havia sido importado (pesagens: %@)."
+          }
+        }
+      }
+    },
+    "Explore with demo data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar com dados de demonstração"
+          }
+        }
+      }
+    },
+    "Fat mass": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa gorda"
+          }
+        }
+      }
+    },
+    "Female": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feminino"
+          }
+        }
+      }
+    },
+    "Football": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Futebol"
+          }
+        }
+      }
+    },
+    "Functional": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funcional"
+          }
+        }
+      }
+    },
+    "HELPS": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AJUDA"
+          }
+        }
+      }
+    },
+    "HIGH": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ALTO"
+          }
+        }
+      }
+    },
+    "HIIT": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HIIT"
+          }
+        }
+      }
+    },
+    "HRV": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VFC"
+          }
+        }
+      }
+    },
+    "HRV rises with good sleep, low alcohol, steady aerobic training and managed stress. Compare it only to your own 30-day baseline — absolute values vary a lot between people. A few days below baseline usually means accumulated fatigue or illness coming on.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A VFC sobe com bom sono, pouco álcool, treino aeróbico regular e estresse controlado. Compare apenas com a sua própria linha de base de 30 dias — os valores absolutos variam muito entre pessoas. Alguns dias abaixo da linha de base costumam indicar fadiga acumulada ou uma doença chegando."
+          }
+        }
+      }
+    },
+    "HRV · 30 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VFC · 30 dias"
+          }
+        }
+      }
+    },
+    "HURTS": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PREJUDICA"
+          }
+        }
+      }
+    },
+    "Health Monitor": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monitor de saúde"
+          }
+        }
+      }
+    },
+    "Healthspan": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longevidade"
+          }
+        }
+      }
+    },
+    "Healthspan & Body Age": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longevidade e idade corporal"
+          }
+        }
+      }
+    },
+    "Heart Rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência cardíaca"
+          }
+        }
+      }
+    },
+    "Heart Rate Variability": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variabilidade cardíaca"
+          }
+        }
+      }
+    },
+    "Heart Rate Zones 1–3": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonas de FC 1–3"
+          }
+        }
+      }
+    },
+    "Heart Rate Zones 4–5": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonas de FC 4–5"
+          }
+        }
+      }
+    },
+    "Heart rate variability": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variabilidade cardíaca"
+          }
+        }
+      }
+    },
+    "Heart-rate based stress through the day.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estresse ao longo do dia, com base na frequência cardíaca."
+          }
+        }
+      }
+    },
+    "Here's where you stand: %@… Ask me about sleep, HRV, training or stress. (On iPhones with Apple Intelligence, answers are generated on-device and are more personal.)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua situação atual: %@… Pergunte sobre sono, VFC, treino ou estresse. (Em iPhones com Apple Intelligence, as respostas são geradas no aparelho e são mais personalizadas.)"
+          }
+        }
+      }
+    },
+    "High": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alto"
+          }
+        }
+      }
+    },
+    "Hiking": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trilha"
+          }
+        }
+      }
+    },
+    "Hours slept vs. needed · 14 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horas dormidas vs. necessárias · 14 dias"
+          }
+        }
+      }
+    },
+    "Hours vs needed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horas vs. necessário"
+          }
+        }
+      }
+    },
+    "Hours vs. Needed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horas vs. necessário"
+          }
+        }
+      }
+    },
+    "How can I help? I can see your recovery, sleep, strain and trends.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como posso ajudar? Eu vejo sua recuperação, sono, esforço e tendências."
+          }
+        }
+      }
+    },
+    "How can I improve my HRV?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como posso melhorar minha VFC?"
+          }
+        }
+      }
+    },
+    "How do I lower my body age?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como reduzo minha idade corporal?"
+          }
+        }
+      }
+    },
+    "How each behavior changed your next-day Recovery over the past 90 days.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como cada comportamento mudou sua recuperação do dia seguinte nos últimos 90 dias."
+          }
+        }
+      }
+    },
+    "How much sleep you need tonight and how well you got it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quanto sono você precisa esta noite e como foi o seu sono."
+          }
+        }
+      }
+    },
+    "Import scale CSV…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar CSV da balança…"
+          }
+        }
+      }
+    },
+    "Imported %@ new weigh-ins (the file had %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novas pesagens importadas: %@ (o arquivo tinha %@)."
+          }
+        }
+      }
+    },
+    "Imported data removed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados importados removidos."
+          }
+        }
+      }
+    },
+    "Imported weigh-ins": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesagens importadas"
+          }
+        }
+      }
+    },
+    "Journal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diário"
+          }
+        }
+      }
+    },
+    "Journal Insights": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insights do diário"
+          }
+        }
+      }
+    },
+    "LOW": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BAIXO"
+          }
+        }
+      }
+    },
+    "Last updated %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizado às %@"
+          }
+        }
+      }
+    },
+    "Late meal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refeição tarde"
+          }
+        }
+      }
+    },
+    "Lean mass": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa magra"
+          }
+        }
+      }
+    },
+    "Lean mass · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa magra · %@"
+          }
+        }
+      }
+    },
+    "Light": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leve"
+          }
+        }
+      }
+    },
+    "Low": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixo"
+          }
+        }
+      }
+    },
+    "MEDIUM": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MÉDIO"
+          }
+        }
+      }
+    },
+    "Magnesium": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magnésio"
+          }
+        }
+      }
+    },
+    "Maintaining": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em manutenção"
+          }
+        }
+      }
+    },
+    "Male": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masculino"
+          }
+        }
+      }
+    },
+    "Martial Arts": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artes marciais"
+          }
+        }
+      }
+    },
+    "Match training to recovery: green days are for intervals or heavy sessions, yellow days for moderate zone 2 work, red days for walking, mobility or rest. Your strain target on the Today screen does this for you.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste o treino à recuperação: dias verdes são para intervalados ou sessões pesadas, dias amarelos para trabalho moderado em zona 2, dias vermelhos para caminhada, mobilidade ou descanso. A meta de esforço na tela Hoje faz isso por você."
+          }
+        }
+      }
+    },
+    "Max HR: %@ bpm": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FC máx.: %@ bpm"
+          }
+        }
+      }
+    },
+    "Max heart rate sets your heart-rate zones. If you know yours from a test or race, enter it for more accurate Strain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A FC máxima define suas zonas de frequência cardíaca. Se você conhece a sua por um teste ou prova, informe-a para um Esforço mais preciso."
+          }
+        }
+      }
+    },
+    "Measured %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido em %@"
+          }
+        }
+      }
+    },
+    "Measured today": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido hoje"
+          }
+        }
+      }
+    },
+    "Measured yesterday": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medido ontem"
+          }
+        }
+      }
+    },
+    "Meditation": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meditação"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Médio"
+          }
+        }
+      }
+    },
+    "Metabolic age": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idade metabólica"
+          }
+        }
+      }
+    },
+    "Mobility": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobilidade"
+          }
+        }
+      }
+    },
+    "Morning sunlight": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sol pela manhã"
+          }
+        }
+      }
+    },
+    "Most of your day was spent in the low stress zone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maior parte do seu dia foi na zona de estresse baixo."
+          }
+        }
+      }
+    },
+    "Muscle mass": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa muscular"
+          }
+        }
+      }
+    },
+    "Muscle mass · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Massa muscular · %@"
+          }
+        }
+      }
+    },
+    "My Day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meu dia"
+          }
+        }
+      }
+    },
+    "NO DATA": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SEM DADOS"
+          }
+        }
+      }
+    },
+    "Name": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        }
+      }
+    },
+    "No": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não"
+          }
+        }
+      }
+    },
+    "No activities recorded.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma atividade registrada."
+          }
+        }
+      }
+    },
+    "No data yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem dados"
+          }
+        }
+      }
+    },
+    "No daytime heart rate yet. Stress is estimated from heart rate relative to your resting baseline.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem frequência cardíaca diurna. O estresse é estimado pela frequência cardíaca em relação à sua linha de base de repouso."
+          }
+        }
+      }
+    },
+    "No sleep recorded for this night. Wear your watch to bed with Sleep Focus on.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum sono registrado nesta noite. Durma com o relógio e com o Foco Sono ativado."
+          }
+        }
+      }
+    },
+    "No sleep recorded last night.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum sono registrado na noite passada."
+          }
+        }
+      }
+    },
+    "No weigh-ins were found in this file. Pulsr expects the CSV exported from the scale's page in the Tuya Smart app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma pesagem foi encontrada neste arquivo. O Pulsr espera o CSV exportado na página da balança no app Tuya Smart."
+          }
+        }
+      }
+    },
+    "No weigh-ins yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem pesagens"
+          }
+        }
+      }
+    },
+    "OFFLINE MODE": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MODO OFFLINE"
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "ON-DEVICE · APPLE INTELLIGENCE": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NO APARELHO · APPLE INTELLIGENCE"
+          }
+        }
+      }
+    },
+    "OUT OF RANGE": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FORA DA FAIXA"
+          }
+        }
+      }
+    },
+    "Open source. No subscription. Your health data never leaves your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código aberto. Sem assinatura. Seus dados de saúde nunca saem do seu iPhone."
+          }
+        }
+      }
+    },
+    "Optimal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ótimo"
+          }
+        }
+      }
+    },
+    "Other": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro"
+          }
+        }
+      }
+    },
+    "PULSR": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PULSR"
+          }
+        }
+      }
+    },
+    "PULSR COACH": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PULSR COACH"
+          }
+        }
+      }
+    },
+    "Performance": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desempenho"
+          }
+        }
+      }
+    },
+    "Phone in bed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celular na cama"
+          }
+        }
+      }
+    },
+    "Pilates": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilates"
+          }
+        }
+      }
+    },
+    "Poor": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruim"
+          }
+        }
+      }
+    },
+    "Primed to perform": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto para render"
+          }
+        }
+      }
+    },
+    "Prioritize recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priorize a recuperação"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil"
+          }
+        }
+      }
+    },
+    "Protein": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proteína"
+          }
+        }
+      }
+    },
+    "Pulsr is not a medical device and does not diagnose anything.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr não é um dispositivo médico e não faz diagnósticos."
+          }
+        }
+      }
+    },
+    "Pulsr is not a medical device. Scores are estimates for wellness purposes only.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr não é um dispositivo médico. As pontuações são estimativas apenas para fins de bem-estar."
+          }
+        }
+      }
+    },
+    "Pulsr is still learning your baseline, so expect scores to settle over the first week.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr ainda está aprendendo sua linha de base, então as pontuações devem se estabilizar ao longo da primeira semana."
+          }
+        }
+      }
+    },
+    "RECOMMENDED BEDTIME": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HORA DE DORMIR RECOMENDADA"
+          }
+        }
+      }
+    },
+    "RECOVERY": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RECUPERAÇÃO"
+          }
+        }
+      }
+    },
+    "RECOVERY · 0–100%": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RECUPERAÇÃO · 0–100%"
+          }
+        }
+      }
+    },
+    "REM": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REM"
+          }
+        }
+      }
+    },
+    "Range": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Período"
+          }
+        }
+      }
+    },
+    "Ranges are your personal 30-day normal (±2 standard deviations). Several metrics out of range at once can be an early sign of illness, overtraining or poor sleep.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As faixas são o seu normal pessoal de 30 dias (±2 desvios padrão). Várias métricas fora da faixa ao mesmo tempo podem ser um sinal precoce de doença, excesso de treino ou sono ruim."
+          }
+        }
+      }
+    },
+    "Re-request Health access": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitar acesso ao Saúde novamente"
+          }
+        }
+      }
+    },
+    "Read from Apple Health, where your scale's app saves each weigh-in, and from any CSV you imported in Settings. Body fat from a home scale is an estimate from bioimpedance: it shifts with hydration and time of day, so follow the trend rather than a single reading.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lido do app Saúde, onde o app da sua balança salva cada pesagem, e de qualquer CSV que você importou em Ajustes. A gordura corporal de uma balança doméstica é uma estimativa por bioimpedância: ela varia com a hidratação e a hora do dia, então acompanhe a tendência, não uma única leitura."
+          }
+        }
+      }
+    },
+    "Read in bed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leitura na cama"
+          }
+        }
+      }
+    },
+    "Readings from Apple Health are not affected.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As leituras do app Saúde não são afetadas."
+          }
+        }
+      }
+    },
+    "Recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação"
+          }
+        }
+      }
+    },
+    "Recovery Impact": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impacto na recuperação"
+          }
+        }
+      }
+    },
+    "Recovery Impact Analysis": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Análise de impacto na recuperação"
+          }
+        }
+      }
+    },
+    "Recovery needs heart rate variability measured while you sleep. Wear your watch to bed tonight.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recuperação precisa da variabilidade cardíaca medida enquanto você dorme. Durma com o relógio esta noite."
+          }
+        }
+      }
+    },
+    "Recovery · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação · %@"
+          }
+        }
+      }
+    },
+    "Recovery · 14 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação · 14 dias"
+          }
+        }
+      }
+    },
+    "Recovery · waiting for sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação · aguardando o sono"
+          }
+        }
+      }
+    },
+    "Refreshed daily": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizado diariamente"
+          }
+        }
+      }
+    },
+    "Remove all imported weigh-ins?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover todas as pesagens importadas?"
+          }
+        }
+      }
+    },
+    "Remove imported data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover dados importados"
+          }
+        }
+      }
+    },
+    "Resp. rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freq. resp."
+          }
+        }
+      }
+    },
+    "Respiratory Rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência respiratória"
+          }
+        }
+      }
+    },
+    "Resting HR": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FC de repouso"
+          }
+        }
+      }
+    },
+    "Resting Heart Rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência cardíaca de repouso"
+          }
+        }
+      }
+    },
+    "Resting heart rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequência cardíaca de repouso"
+          }
+        }
+      }
+    },
+    "Restorative Sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono restaurador"
+          }
+        }
+      }
+    },
+    "Rowing": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remo"
+          }
+        }
+      }
+    },
+    "Running": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrida"
+          }
+        }
+      }
+    },
+    "SLEEP NEEDED": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SONO NECESSÁRIO"
+          }
+        }
+      }
+    },
+    "STRAIN · 0–21": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ESFORÇO · 0–21"
+          }
+        }
+      }
+    },
+    "Sauna": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauna"
+          }
+        }
+      }
+    },
+    "Scale import": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importação da balança"
+          }
+        }
+      }
+    },
+    "Scale report": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relatório da balança"
+          }
+        }
+      }
+    },
+    "Scale score": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nota da balança"
+          }
+        }
+      }
+    },
+    "Scoring": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pontuação"
+          }
+        }
+      }
+    },
+    "See which habits help or hurt your recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja quais hábitos ajudam ou prejudicam sua recuperação"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Sex": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sexo"
+          }
+        }
+      }
+    },
+    "Should I train hard today?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devo treinar forte hoje?"
+          }
+        }
+      }
+    },
+    "Skin Temperature": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura da pele"
+          }
+        }
+      }
+    },
+    "Sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono"
+          }
+        }
+      }
+    },
+    "Sleep ": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono "
+          }
+        }
+      }
+    },
+    "Sleep Consistency": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regularidade do sono"
+          }
+        }
+      }
+    },
+    "Sleep Duration": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duração do sono"
+          }
+        }
+      }
+    },
+    "Sleep Efficiency": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eficiência do sono"
+          }
+        }
+      }
+    },
+    "Sleep Performance": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desempenho do sono"
+          }
+        }
+      }
+    },
+    "Sleep Stages": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fases do sono"
+          }
+        }
+      }
+    },
+    "Sleep consistency": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regularidade do sono"
+          }
+        }
+      }
+    },
+    "Sleep efficiency": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eficiência do sono"
+          }
+        }
+      }
+    },
+    "Sleep goal: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meta de sono: %@"
+          }
+        }
+      }
+    },
+    "Smart scale": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balança inteligente"
+          }
+        }
+      }
+    },
+    "Source code on GitHub": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código-fonte no GitHub"
+          }
+        }
+      }
+    },
+    "Stairs": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escadas"
+          }
+        }
+      }
+    },
+    "Steps": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passos"
+          }
+        }
+      }
+    },
+    "Strain": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço"
+          }
+        }
+      }
+    },
+    "Strain ": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço "
+          }
+        }
+      }
+    },
+    "Strain & Recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço e recuperação"
+          }
+        }
+      }
+    },
+    "Strain & Recovery · 7 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço e recuperação · 7 dias"
+          }
+        }
+      }
+    },
+    "Strain between 10 and 14 is moderate, building fitness while leaving room to recover.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço entre 10 e 14 é moderado, desenvolvendo o condicionamento e deixando espaço para recuperar."
+          }
+        }
+      }
+    },
+    "Strain between 14 and 17.9 is strenuous — your cardiovascular system has been working hard.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço entre 14 e 17,9 é intenso — seu sistema cardiovascular trabalhou bastante."
+          }
+        }
+      }
+    },
+    "Strain of 18+ is all out. Make tonight's sleep a priority.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço de 18 ou mais é máximo. Priorize o sono desta noite."
+          }
+        }
+      }
+    },
+    "Strain target": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meta de esforço"
+          }
+        }
+      }
+    },
+    "Strain under 10 is light — good for active recovery days.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esforço abaixo de 10 é leve — bom para dias de recuperação ativa."
+          }
+        }
+      }
+    },
+    "Strength": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Força"
+          }
+        }
+      }
+    },
+    "Strength Activity Time": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo de treino de força"
+          }
+        }
+      }
+    },
+    "Stress": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estresse"
+          }
+        }
+      }
+    },
+    "Stress Monitor": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monitor de estresse"
+          }
+        }
+      }
+    },
+    "Stress here is estimated from heart rate above your resting baseline when you're not exercising. Short breathing breaks (6 breaths per minute for 5 minutes), walks and daylight help bring it down.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O estresse aqui é estimado pela frequência cardíaca acima da sua linha de base de repouso quando você não está se exercitando. Pausas curtas de respiração (6 respirações por minuto durante 5 minutos), caminhadas e luz do dia ajudam a reduzi-lo."
+          }
+        }
+      }
+    },
+    "Stretching / mobility": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alongamento / mobilidade"
+          }
+        }
+      }
+    },
+    "Sufficient": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suficiente"
+          }
+        }
+      }
+    },
+    "Swimming": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Natação"
+          }
+        }
+      }
+    },
+    "TODAY": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HOJE"
+          }
+        }
+      }
+    },
+    "Target %@–%@ based on your recovery": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meta de %@–%@ com base na sua recuperação"
+          }
+        }
+      }
+    },
+    "Tennis": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tênis"
+          }
+        }
+      }
+    },
+    "The on-device model couldn't answer just now, so this is general guidance.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modelo no aparelho não conseguiu responder agora, então esta é uma orientação geral."
+          }
+        }
+      }
+    },
+    "Through the day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ao longo do dia"
+          }
+        }
+      }
+    },
+    "Time in zones": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo nas zonas"
+          }
+        }
+      }
+    },
+    "To change individual permissions open Settings → Health → Data Access & Devices → Pulsr.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para mudar permissões individuais, abra Ajustes → Saúde → Acesso a Dados e Dispositivos → Pulsr."
+          }
+        }
+      }
+    },
+    "Today": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoje"
+          }
+        }
+      }
+    },
+    "Tonight's Sleep": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono desta noite"
+          }
+        }
+      }
+    },
+    "Total day": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total do dia"
+          }
+        }
+      }
+    },
+    "Trends": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendências"
+          }
+        }
+      }
+    },
+    "Turn on Apple Health in your scale's app, step on the scale, then pull to refresh on Today. You can also import the scale app's CSV export in Settings. If nothing appears, allow the body measurements for Pulsr in Settings → Health → Data Access & Devices.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ative o app Saúde no app da sua balança, suba na balança e depois puxe para atualizar na tela Hoje. Você também pode importar o CSV exportado pelo app da balança em Ajustes. Se nada aparecer, permita as medidas corporais para o Pulsr em Ajustes → Saúde → Acesso a Dados e Dispositivos."
+          }
+        }
+      }
+    },
+    "Use demo data": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar dados de demonstração"
+          }
+        }
+      }
+    },
+    "VO₂ Max": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VO₂ máx"
+          }
+        }
+      }
+    },
+    "VO₂ max improves fastest with 1–2 interval sessions per week (for example 4 × 4 minutes hard with 3 minutes easy) plus 2–3 hours of easy zone 2 cardio. Expect changes over 6–12 weeks.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O VO₂ máx melhora mais rápido com 1–2 sessões intervaladas por semana (por exemplo 4 × 4 minutos fortes com 3 minutos leves) mais 2–3 horas de cardio leve em zona 2. Espere mudanças em 6–12 semanas."
+          }
+        }
+      }
+    },
+    "Version": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão"
+          }
+        }
+      }
+    },
+    "Visceral fat": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gordura visceral"
+          }
+        }
+      }
+    },
+    "WEIGHT": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PESO"
+          }
+        }
+      }
+    },
+    "WITHIN RANGE": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DENTRO DA FAIXA"
+          }
+        }
+      }
+    },
+    "Waiting for tonight": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando esta noite"
+          }
+        }
+      }
+    },
+    "Walking": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caminhada"
+          }
+        }
+      }
+    },
+    "Wear your Apple Watch through the day and to bed, then pull to refresh.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use o Apple Watch durante o dia e para dormir, depois puxe para atualizar."
+          }
+        }
+      }
+    },
+    "Wear your Apple Watch to sleep. Recovery appears once there is overnight heart rate variability.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durma com o Apple Watch. A recuperação aparece quando houver variabilidade cardíaca noturna."
+          }
+        }
+      }
+    },
+    "Wear your watch to sleep to get your first Recovery.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durma com o relógio para obter sua primeira recuperação."
+          }
+        }
+      }
+    },
+    "Weight · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peso · %@"
+          }
+        }
+      }
+    },
+    "Well hydrated": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem hidratado"
+          }
+        }
+      }
+    },
+    "What did you do today?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O que você fez hoje?"
+          }
+        }
+      }
+    },
+    "What moves it": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O que influencia"
+          }
+        }
+      }
+    },
+    "Why was my sleep score low?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por que minha nota de sono foi baixa?"
+          }
+        }
+      }
+    },
+    "Worked late": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trabalhou até tarde"
+          }
+        }
+      }
+    },
+    "Workout": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treino"
+          }
+        }
+      }
+    },
+    "YEARS": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ANOS"
+          }
+        }
+      }
+    },
+    "Yes": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sim"
+          }
+        }
+      }
+    },
+    "Yoga": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yoga"
+          }
+        }
+      }
+    },
+    "You are functioning normally. A moderate Strain of %@ keeps you progressing without digging a hole.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você está funcionando normalmente. Um Esforço moderado de %@ mantém seu progresso sem acumular fadiga."
+          }
+        }
+      }
+    },
+    "You slept %@ of the %@ you needed — performance is %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você dormiu %@ das %@ de que precisava — o desempenho é %@."
+          }
+        }
+      }
+    },
+    "Your Apple Watch,\nfully understood.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu Apple Watch,\ntotalmente compreendido."
+          }
+        }
+      }
+    },
+    "Your HRV is %@%% above your baseline.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua VFC está %@%% acima da sua linha de base."
+          }
+        }
+      }
+    },
+    "Your HRV is %@%% below your baseline.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua VFC está %@%% abaixo da sua linha de base."
+          }
+        }
+      }
+    },
+    "Your HRV is elevated": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua VFC está elevada"
+          }
+        }
+      }
+    },
+    "Your HRV is suppressed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua VFC está reduzida"
+          }
+        }
+      }
+    },
+    "Your HRV is typical": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua VFC está no normal"
+          }
+        }
+      }
+    },
+    "Your body can take on significant exertion — aim for a Strain of %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu corpo aguenta um esforço significativo — busque um Esforço de %@."
+          }
+        }
+      }
+    },
+    "Your body is asking for rest. Keep Strain around %@, hydrate, and get to bed early.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu corpo está pedindo descanso. Mantenha o Esforço em torno de %@, hidrate-se e durma cedo."
+          }
+        }
+      }
+    },
+    "Your longest high-stress period started at %@ and lasted %@ minutes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu período mais longo de estresse alto começou às %@ e durou %@ minutos."
+          }
+        }
+      }
+    },
+    "Your range %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua faixa %@"
+          }
+        }
+      }
+    },
+    "Zone 2–3 per week": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona 2–3 por semana"
+          }
+        }
+      }
+    },
+    "Zones 4–5": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonas 4–5"
+          }
+        }
+      }
+    },
+    "learning": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aprendendo"
+          }
+        }
+      }
+    },
+    "of %@ needed": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de %@ necessárias"
+          }
+        }
+      }
+    },
+    "optimal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ótimo"
+          }
+        }
+      }
+    },
+    "poor": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ruim"
+          }
+        }
+      }
+    },
+    "sleep fell short": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o sono foi insuficiente"
+          }
+        }
+      }
+    },
+    "sleep was optimal": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o sono foi ótimo"
+          }
+        }
+      }
+    },
+    "sleep was sufficient": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o sono foi suficiente"
+          }
+        }
+      }
+    },
+    "sufficient": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "suficiente"
+          }
+        }
+      }
+    },
+    "your RHR is elevated": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sua FC de repouso está elevada"
+          }
+        }
+      }
+    },
+    "your RHR is lower than usual": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sua FC de repouso está mais baixa que o habitual"
+          }
+        }
+      }
+    },
+    "your RHR is typical": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sua FC de repouso está no normal"
+          }
+        }
+      }
+    },
+    "▲▼ Today vs. prior 30 days": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "▲▼ Hoje vs. 30 dias anteriores"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

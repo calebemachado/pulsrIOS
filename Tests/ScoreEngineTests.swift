@@ -348,3 +348,105 @@ final class BodyAgeBodyCompositionTests: XCTestCase {
         XCTAssertEqual(factor("Body Fat", body: list)?.years ?? 0, 1, accuracy: 0.0001)
     }
 }
+
+final class ScaleCSVTests: XCTestCase {
+    private let utc = TimeZone(identifier: "UTC")!
+    private var cal: Calendar { var c = Calendar(identifier: .gregorian); c.timeZone = utc; return c }
+
+    /// Same shape as a real export from the Tuya Smart app set to Portuguese.
+    private let sample = """
+    User Info
+    Nickname,Sexo,Data de Nascimento,Height,Peso alvo
+    Someone,Homem,1990-01-01,180cm,80kg
+
+    Measurement Records
+    Time,Peso,IMC,Índice de Gordura Corporal(%),Massa de Gordura,Índice de Gordura Corporal,Massa Muscular,Água(%),Massa Óssea,Teor Proteico(%),TMB(kcal),Índice de Gordura Visceral,Peso sem Gordura,Pontuação,Tipo Físico,Idade Metabólica
+    2026-12-17 15:42:51,91.95kg,28.4,21.7,19.95,4.4,45.9,56.7,3.6,17.9,1925.1,9.0,72.0,81.4,3,36
+    """
+
+    func testParsesARealExport() throws {
+        let records = try ScaleCSV.parse(sample, timeZone: utc)
+        XCTAssertEqual(records.count, 1)
+        let r = records[0]
+        XCTAssertEqual(cal.dateComponents([.year, .month, .day, .hour, .minute, .second], from: r.time),
+                       DateComponents(year: 2026, month: 12, day: 17, hour: 15, minute: 42, second: 51))
+        XCTAssertEqual(r.weight, 91.95, accuracy: 0.0001)
+        XCTAssertEqual(r.bmi ?? 0, 28.4, accuracy: 0.0001)
+        XCTAssertEqual(r.bodyFat ?? 0, 0.217, accuracy: 0.0001)
+        XCTAssertEqual(r.fatMass ?? 0, 19.95, accuracy: 0.0001)
+        XCTAssertEqual(r.muscleMass ?? 0, 45.9, accuracy: 0.0001)
+        XCTAssertEqual(r.water ?? 0, 0.567, accuracy: 0.0001)
+        XCTAssertEqual(r.boneMass ?? 0, 3.6, accuracy: 0.0001)
+        XCTAssertEqual(r.protein ?? 0, 0.179, accuracy: 0.0001)
+        XCTAssertEqual(r.bmr ?? 0, 1925.1, accuracy: 0.0001)
+        XCTAssertEqual(r.visceralFat ?? 0, 9, accuracy: 0.0001)
+        XCTAssertEqual(r.leanMass ?? 0, 72, accuracy: 0.0001)
+        XCTAssertEqual(r.score ?? 0, 81.4, accuracy: 0.0001)
+        XCTAssertEqual(r.bodyType, 3)
+        XCTAssertEqual(r.metabolicAge, 36)
+    }
+
+    func testHeaderLanguageAndLineEndingsDoNotMatter() throws {
+        let english = "\u{FEFF}Measurement Records\r\nTime,Weight,BMI,a,b,c,d,e,f,g,h,i,j,k,l,m\r\n2026-01-02 07:00:00,80kg,24.7,20,16,4,38,55,3,18,1700,8,64,85,2,30\r\n2026-01-01 07:00:00,81kg,25,21,17,4,38,55,3,18,1700,8,64,85,2,30\r\n"
+        let records = try ScaleCSV.parse(english, timeZone: utc)
+        XCTAssertEqual(records.map(\.weight), [81, 80])   // sorted oldest first
+    }
+
+    func testPoundsAreConvertedIncludingTheUnitlessMasses() throws {
+        let line = "2026-01-02 07:00:00,200lb,24.7,20,40,4,90,55,7,18,1700,8,160,85,2,30"
+        let r = try ScaleCSV.parse(line, timeZone: utc)[0]
+        XCTAssertEqual(r.weight, 90.718474, accuracy: 0.0001)
+        XCTAssertEqual(r.fatMass ?? 0, 18.1436948, accuracy: 0.0001)
+        XCTAssertEqual(r.muscleMass ?? 0, 40.8233133, accuracy: 0.0001)
+        XCTAssertEqual(r.bodyFat ?? 0, 0.2, accuracy: 0.0001)   // percentages are not converted
+    }
+
+    func testWeightOnlyRowsKeepTheWeightAndDropTheZeros() throws {
+        let line = "2026-01-02 07:00:00,80kg,24.7,0,0,0,0,0,0,0,0,0,0,0,0,0"
+        let r = try ScaleCSV.parse(line, timeZone: utc)[0]
+        XCTAssertEqual(r.weight, 80)
+        XCTAssertNil(r.bodyFat)
+        XCTAssertNil(r.muscleMass)
+        XCTAssertNil(r.water)
+    }
+
+    func testRejectsFilesWithoutWeighIns() {
+        XCTAssertThrowsError(try ScaleCSV.parse("", timeZone: utc))
+        XCTAssertThrowsError(try ScaleCSV.parse("name,age\nSomeone,33\n", timeZone: utc))
+        XCTAssertThrowsError(try ScaleCSV.parse("2026-01-02 07:00:00,80kg,24.7\n", timeZone: utc))            // too few columns
+        XCTAssertThrowsError(try ScaleCSV.parse("2026-01-02 07:00:00,abc,1,1,1,1,1,1,1,1,1,1,1,1,1,1\n", timeZone: utc))
+    }
+
+    func testQuotedFields() {
+        XCTAssertEqual(ScaleCSV.fields("a,\"b,c\",d"), ["a", "b,c", "d"])
+    }
+
+    func testMergeIsIdempotent() throws {
+        let first = try ScaleCSV.parse(sample, timeZone: utc)
+        let once = ScaleCSV.merge([], with: first)
+        XCTAssertEqual(once.added, 1)
+        let twice = ScaleCSV.merge(once.records, with: first)
+        XCTAssertEqual(twice.added, 0)
+        XCTAssertEqual(twice.records, once.records)
+    }
+
+    func testImportCompletesHealthReadings() throws {
+        let day = Calendar.current.startOfDay(for: Date(timeIntervalSinceReferenceDate: 800_000_000))
+        let other = Calendar.current.date(byAdding: .day, value: -3, to: day)!
+        let health = [BodyMeasurement(date: other, weight: 93, bodyFat: 0.22), BodyMeasurement(date: day, weight: 92, bodyFat: 0.22, bmi: 28)]
+        let imported = [
+            ScaleRecord(time: day.addingTimeInterval(7 * 3600), weight: 91.5, bodyFat: 0.21, muscleMass: 45, water: 0.56),
+            ScaleRecord(time: day.addingTimeInterval(20 * 3600), weight: 92.4, muscleMass: 46),
+        ]
+        let merged = BodyMeasurement.merging(health: health, imported: imported)
+        XCTAssertEqual(merged.count, 2)
+        XCTAssertFalse(merged[0].isImported)
+        XCTAssertNil(merged[0].muscleMass)
+        XCTAssertTrue(merged[1].isImported)
+        XCTAssertEqual(merged[1].weight, 92.4)       // the evening weigh-in is the last of the day
+        XCTAssertEqual(merged[1].muscleMass, 46)
+        XCTAssertNil(merged[1].water)                // not carried over from the morning reading
+        XCTAssertEqual(merged[1].bodyFat, 0.22)      // the import had none, so Health's value stays
+        XCTAssertEqual(merged[1].bmi, 28)
+    }
+}
