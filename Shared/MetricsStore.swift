@@ -8,6 +8,8 @@ final class MetricsStore {
 
     private(set) var days: [DayScores] = []
     private(set) var bodyAge: BodyAgeResult?
+    /// Scale readings (weight, body fat…) from Apple Health, oldest first. iPhone only.
+    private(set) var body: [BodyMeasurement] = []
     private(set) var isLoading = false
     private(set) var errorMessage: String?
     var selectedIndex = 0
@@ -37,6 +39,7 @@ final class MetricsStore {
     private var rawDays: [RawDay] = []
     private let historyDays: Int
     private let detailedDays: Int
+    private let bodyHistoryDays = 180
 
     /// `detailedDays` covers the longest window that needs strain (30-day Trends, Body Age).
     init(historyDays: Int = 60, detailedDays: Int = 30) {
@@ -100,8 +103,16 @@ final class MetricsStore {
         do {
             // Keep the day the user is looking at across refreshes; only follow "today" if they were on it.
             let previous = days.isEmpty || isToday ? nil : selected?.date
+            #if os(iOS)
+            // Health only asks about types it has not asked about before, so this is silent unless
+            // an update added new ones (for example the body measurements).
+            if source == .health, hasOnboarded { try? await dataSource.requestAuthorization() }
+            #endif
             rawDays = try await dataSource.loadDays(count: historyDays, detailedDays: detailedDays)
             errorMessage = nil
+            #if os(iOS)
+            body = (try? await dataSource.loadBody(days: bodyHistoryDays)) ?? []
+            #endif
             rescore()
             selectedIndex = previous.flatMap { date in days.firstIndex { $0.date == date } } ?? max(days.count - 1, 0)
         } catch {
@@ -112,7 +123,7 @@ final class MetricsStore {
     private func rescore() {
         guard !rawDays.isEmpty else { return }
         days = ScoreEngine.score(rawDays, profile: profile)
-        bodyAge = ScoreEngine.bodyAge(days: days, profile: profile)
+        bodyAge = ScoreEngine.bodyAge(days: days, profile: profile, body: body)
         selectedIndex = min(selectedIndex, max(days.count - 1, 0))
     }
 

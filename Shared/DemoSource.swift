@@ -16,6 +16,20 @@ final class DemoSource: HealthDataSource {
         }
     }
 
+    /// A weigh-in roughly every other morning, drifting slowly down.
+    func loadBody(days: Int) async throws -> [BodyMeasurement] {
+        let today = cal.startOfDay(for: .now)
+        return (0..<days).compactMap { i in
+            let day = cal.date(byAdding: .day, value: i - days + 1, to: today)!
+            var rng = SeededRandom(seed: UInt64(day.timeIntervalSinceReferenceDate / 86400) &+ 77)
+            guard rng.uniform() < 0.55 || i == days - 1 else { return nil }
+            let progress = Double(i) / Double(max(days - 1, 1))
+            let weight = 79.4 - 2.1 * progress + rng.normal() * 0.35
+            let fat = (0.205 - 0.018 * progress + rng.normal() * 0.004).clamped(0.08, 0.4)
+            return BodyMeasurement(date: day, weight: weight, bodyFat: fat, bmi: weight / (1.78 * 1.78), leanMass: weight * (1 - fat))
+        }
+    }
+
     private func makeDay(_ day: Date, detailed: Bool, isToday: Bool) -> RawDay {
         var rng = SeededRandom(seed: UInt64(day.timeIntervalSinceReferenceDate / 86400))
         let weekday = cal.component(.weekday, from: day)

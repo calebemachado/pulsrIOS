@@ -34,6 +34,7 @@ The recovery orb is a Metal shader: ribbons of light inside a glowing volume tha
 | **Stress Monitor** | 0–3 stress estimate through the day from heart rate relative to your resting baseline. |
 | **Health Monitor** | HRV, RHR, respiratory rate, blood oxygen and wrist temperature vs. your personal normal range. |
 | **Healthspan / Body Age** | An estimate from VO₂ max, RHR, HRV, sleep and activity, with what moves it up or down. |
+| **Body** | Weight, body fat, lean mass and BMI from a smart scale, read from Apple Health, with 30 / 90 / 180-day trends. |
 | **Journal & Recovery Impact** | Log daily behaviors (alcohol, late caffeine, reading in bed, sauna…) and see how each one changes your next-day recovery. |
 | **Coach** | Ask questions about your data. Runs on Apple's **on-device** model (Apple Intelligence) — no API key, nothing sent to a server. Offline fallback on other devices. |
 | **Apple Watch app** | Recovery, Strain and Sleep at a glance on your wrist. |

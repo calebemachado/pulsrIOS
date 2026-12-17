@@ -69,7 +69,7 @@ enum Insights {
     }
 
     /// Short context passed to the on-device coach model.
-    static func coachContext(days: [DayScores], bodyAge: BodyAgeResult?, profile: UserProfile) -> String {
+    static func coachContext(days: [DayScores], bodyAge: BodyAgeResult?, profile: UserProfile, body: [BodyMeasurement] = []) -> String {
         guard let d = days.last else { return "No data yet." }
         var lines = ["User: \(profile.age) years old, \(profile.sex.rawValue)."]
         if let r = d.recovery { lines.append("Today's recovery: \(Int(r))%.") }
@@ -82,6 +82,13 @@ enum Insights {
         lines.append("Last 7 days strain: " + week.map { $0.strain.oneDecimal }.joined(separator: ", ") + ".")
         for w in d.raw.workouts { lines.append("Workout today: \(w.name), \(Int(w.duration / 60)) min.") }
         if let vo2 = d.raw.vo2Max { lines.append("VO2 max \(vo2.oneDecimal).") }
+        if let w = body.latest(\.weight) {
+            var line = "Weight \(w.value.oneDecimal) kg"
+            if let c = body.change(\.weight, over: 30) { line += String(format: " (%+.1f kg over the last weigh-ins this month)", c.delta) }
+            lines.append(line + ".")
+        }
+        if let f = body.latest(\.bodyFat) { lines.append("Body fat \((f.value * 100).oneDecimal)%.") }
+        if let lean = body.last(where: { $0.leanMassOrEstimate != nil })?.leanMassOrEstimate { lines.append("Lean mass \(lean.oneDecimal) kg.") }
         if let bodyAge { lines.append("Estimated body age \(bodyAge.bodyAge.oneDecimal) vs real age \(Int(bodyAge.chronological)).") }
         return lines.joined(separator: " ")
     }

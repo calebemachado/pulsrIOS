@@ -6,6 +6,8 @@ protocol HealthDataSource {
     /// Returns `count` days ending today, oldest first. Only the last `detailedDays` include minute heart rate.
     func loadDays(count: Int, detailedDays: Int) async throws -> [RawDay]
     func profileHints() -> (age: Int?, sex: Sex?)
+    /// Scale readings from the last `days` days, one per day with data, oldest first.
+    func loadBody(days: Int) async throws -> [BodyMeasurement]
 }
 
 /// Reads everything your Apple Watch writes to Apple Health. Nothing is ever written back.
@@ -21,6 +23,11 @@ final class HealthKitSource: HealthDataSource {
             .oxygenSaturation, .appleSleepingWristTemperature, .vo2Max, .stepCount, .activeEnergyBurned,
         ]
         var set = Set<HKObjectType>(quantities.map { HKQuantityType($0) })
+        #if os(iOS)
+        // Smart-scale readings that other apps write to Health. Shown on the phone only.
+        let body: [HKQuantityTypeIdentifier] = [.bodyMass, .bodyFatPercentage, .bodyMassIndex, .leanBodyMass]
+        set.formUnion(body.map { HKQuantityType($0) })
+        #endif
         set.insert(HKCategoryType(.sleepAnalysis))
         set.insert(HKObjectType.workoutType())
         set.insert(HKCharacteristicType(.dateOfBirth))
@@ -96,6 +103,18 @@ final class HealthKitSource: HealthDataSource {
             days.append(raw)
         }
         return days
+    }
+
+    func loadBody(days: Int) async throws -> [BodyMeasurement] {
+        let end = cal.date(byAdding: .day, value: 1, to: cal.startOfDay(for: .now))!
+        let start = cal.date(byAdding: .day, value: -days, to: end)!
+        async let weight = quantitySamples(.bodyMass, from: start, to: end, unit: .gramUnit(with: .kilo))
+        async let fat = quantitySamples(.bodyFatPercentage, from: start, to: end, unit: .percent())
+        async let bmi = quantitySamples(.bodyMassIndex, from: start, to: end, unit: .count())
+        async let lean = quantitySamples(.leanBodyMass, from: start, to: end, unit: .gramUnit(with: .kilo))
+        func samples(_ values: [Value]) -> [BodySample] { values.map { BodySample(date: $0.date, value: $0.value) } }
+        return BodyMeasurement.daily(weights: samples(try await weight), bodyFats: samples(try await fat),
+                                     bmis: samples(try await bmi), leanMasses: samples(try await lean), calendar: cal)
     }
 
     // MARK: Queries

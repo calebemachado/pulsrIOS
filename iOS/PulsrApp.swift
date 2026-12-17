@@ -22,7 +22,7 @@ struct PulsrApp: App {
 }
 
 enum Route: Hashable {
-    case recovery, sleep, strain, stress, bodyAge, healthMonitor, journalInsights
+    case recovery, sleep, strain, stress, bodyAge, healthMonitor, journalInsights, body
 }
 
 struct RootView: View {
@@ -55,6 +55,7 @@ extension View {
             case .bodyAge: BodyAgeView()
             case .healthMonitor: HealthMonitorView()
             case .journalInsights: JournalInsightsView()
+            case .body: BodyView()
             }
         }
     }

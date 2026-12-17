@@ -243,3 +243,108 @@ final class ScoreEngineTests: XCTestCase {
         XCTAssertEqual(profile.maxHeartRate, 195, accuracy: 0.0001)
     }
 }
+
+final class BodyMeasurementTests: XCTestCase {
+    private let cal = Calendar.current
+    private var day0: Date { cal.startOfDay(for: Date(timeIntervalSinceReferenceDate: 800_000_000)) }
+    private func at(_ day: Int, hour: Double = 7) -> Date { cal.date(byAdding: .day, value: day, to: day0)!.addingTimeInterval(hour * 3600) }
+
+    func testDailyMergesMetricsAndKeepsTheLastReadingOfADay() {
+        let result = BodyMeasurement.daily(
+            weights: [BodySample(date: at(0, hour: 20), value: 80.4), BodySample(date: at(0), value: 80), BodySample(date: at(2), value: 79)],
+            bodyFats: [BodySample(date: at(0), value: 0.2)],
+            bmis: [], leanMasses: [], calendar: cal)
+        XCTAssertEqual(result.count, 2)
+        XCTAssertEqual(result[0].weight, 80.4)   // the evening reading, even though it was listed first
+        XCTAssertEqual(result[0].bodyFat, 0.2)
+        XCTAssertNil(result[1].bodyFat)
+        XCTAssertLessThan(result[0].date, result[1].date)
+    }
+
+    func testDerivedMasses() {
+        var m = BodyMeasurement(date: day0, weight: 80, bodyFat: 0.25)
+        XCTAssertEqual(m.fatMass ?? 0, 20, accuracy: 0.0001)
+        XCTAssertEqual(m.leanMassOrEstimate ?? 0, 60, accuracy: 0.0001)
+        m.leanMass = 58.5
+        XCTAssertEqual(m.leanMassOrEstimate, 58.5)   // the scale's own value wins
+        XCTAssertNil(BodyMeasurement(date: day0, weight: 80).fatMass)
+        XCTAssertNil(BodyMeasurement(date: day0, weight: 80).leanMassOrEstimate)
+    }
+
+    func testLatestSkipsDaysWithoutThatMetric() {
+        let list = [BodyMeasurement(date: at(0, hour: 0), weight: 80, bodyFat: 0.2), BodyMeasurement(date: at(3, hour: 0), weight: 79)]
+        XCTAssertEqual(list.latest(\.weight)?.value, 79)
+        XCTAssertEqual(list.latest(\.bodyFat)?.value, 0.2)
+        XCTAssertNil(list.latest(\.bmi))
+    }
+
+    func testChangeUsesTheOldestReadingInsideTheWindow() {
+        let list = [0: 82.0, 20: 81.0, 40: 80.0, 50: 79.0].sorted { $0.key < $1.key }
+            .map { BodyMeasurement(date: at($0.key, hour: 0), weight: $0.value) }
+        let change = list.change(\.weight, over: 30)
+        XCTAssertEqual(change?.delta ?? 0, -2, accuracy: 0.0001)   // 79 now vs. 81 on day 20
+        XCTAssertEqual(change?.since, at(20, hour: 0))
+        XCTAssertNil([list[0]].change(\.weight, over: 30))
+        XCTAssertNil([BodyMeasurement]().change(\.weight, over: 30))
+    }
+}
+
+final class BodyAgeBodyCompositionTests: XCTestCase {
+    private let cal = Calendar.current
+    private var day0: Date { cal.startOfDay(for: Date(timeIntervalSinceReferenceDate: 800_000_000)) }
+
+    private func scores(_ profile: UserProfile) -> [DayScores] {
+        let raws = (0..<30).map { i -> RawDay in
+            var raw = RawDay(date: cal.date(byAdding: .day, value: i, to: day0)!)
+            raw.hrv = 50; raw.restingHR = 55; raw.steps = 8000
+            return raw
+        }
+        return ScoreEngine.score(raws, profile: profile)
+    }
+
+    private func body(fat: Double?, bmi: Double?, days: [Int] = [20, 25, 29]) -> [BodyMeasurement] {
+        days.map { BodyMeasurement(date: cal.date(byAdding: .day, value: $0, to: day0)!, weight: 80, bodyFat: fat, bmi: bmi) }
+    }
+
+    private func factor(_ name: String, body: [BodyMeasurement], profile: UserProfile = UserProfile()) -> BodyAgeFactor? {
+        ScoreEngine.bodyAge(days: scores(profile), profile: profile, body: body)?.factors.first { $0.name == name }
+    }
+
+    func testNoScaleDataLeavesBodyAgeUnchanged() {
+        let profile = UserProfile(), days = scores(profile)
+        XCTAssertEqual(ScoreEngine.bodyAge(days: days, profile: profile), ScoreEngine.bodyAge(days: days, profile: profile, body: []))
+        XCTAssertNil(factor("Body Fat", body: []))
+        XCTAssertNil(factor("BMI", body: []))
+    }
+
+    func testBodyFatAboveNormAddsYears() {
+        // Default profile: male, 30 → norm 15 %.
+        XCTAssertEqual(factor("Body Fat", body: body(fat: 0.23, bmi: 27))?.years ?? 0, 2, accuracy: 0.0001)
+        XCTAssertEqual(factor("Body Fat", body: body(fat: 0.15, bmi: nil))?.years ?? 1, 0, accuracy: 0.0001)
+        XCTAssertNil(factor("BMI", body: body(fat: 0.23, bmi: 27)))   // BMI is not counted on top of body fat
+    }
+
+    func testBodyFatFactorIsClamped() {
+        XCTAssertEqual(factor("Body Fat", body: body(fat: 0.45, bmi: nil))?.years, 4)
+        XCTAssertEqual(factor("Body Fat", body: body(fat: 0.05, bmi: nil))?.years, -1.5)
+    }
+
+    func testNormDependsOnSexAndAge() {
+        XCTAssertEqual(ScoreEngine.bodyFatNorm(age: 30, sex: .male), 0.15, accuracy: 0.0001)
+        XCTAssertEqual(ScoreEngine.bodyFatNorm(age: 30, sex: .female), 0.25, accuracy: 0.0001)
+        XCTAssertEqual(ScoreEngine.bodyFatNorm(age: 60, sex: .male), 0.18, accuracy: 0.0001)
+        XCTAssertEqual(ScoreEngine.bodyFatNorm(age: 95, sex: .male), 0.20, accuracy: 0.0001)
+    }
+
+    func testBMIIsTheFallbackWithoutBodyFat() {
+        XCTAssertEqual(factor("BMI", body: body(fat: nil, bmi: 30))?.years ?? 0, 1.5, accuracy: 0.0001)
+        XCTAssertEqual(factor("BMI", body: body(fat: nil, bmi: 22))?.years, -0.5)
+        XCTAssertEqual(factor("BMI", body: body(fat: nil, bmi: 17.5))?.years ?? 0, 0.3, accuracy: 0.0001)
+    }
+
+    func testOnlyTheLastThirtyDaysOfReadingsCount() {
+        var list = body(fat: 0.35, bmi: nil, days: [-60])      // an old reading, outside the window
+        list += body(fat: 0.19, bmi: nil, days: [29])
+        XCTAssertEqual(factor("Body Fat", body: list)?.years ?? 0, 1, accuracy: 0.0001)
+    }
+}
