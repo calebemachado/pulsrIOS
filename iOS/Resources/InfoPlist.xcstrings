@@ -1,0 +1,40 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSHealthShareUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsr reads heart rate, HRV, sleep, respiratory rate, workouts and steps recorded by your Apple Watch to calculate your Recovery, Strain and Sleep scores, plus weight and body composition from a smart scale. Everything stays on your device."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr lê frequência cardíaca, VFC, sono, frequência respiratória, treinos e passos registrados pelo seu Apple Watch para calcular suas pontuações de Recuperação, Esforço e Sono, além de peso e composição corporal de uma balança inteligente. Tudo fica no seu aparelho."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsr does not write any data to Apple Health."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Pulsr não grava nenhum dado no app Saúde."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

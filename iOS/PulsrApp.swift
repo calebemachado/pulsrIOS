@@ -27,8 +27,20 @@ enum Route: Hashable {
 
 struct RootView: View {
     @Environment(MetricsStore.self) private var store
+    @State private var importMessage: String?
 
     var body: some View {
+        content
+            // A CSV shared to Pulsr from the scale's app ("Open in Pulsr").
+            .onOpenURL { url in importMessage = store.importScaleCSV(from: url) }
+            .alert("Scale import", isPresented: Binding(get: { importMessage != nil }, set: { if !$0 { importMessage = nil } })) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(importMessage ?? "")
+            }
+    }
+
+    @ViewBuilder private var content: some View {
         if store.hasOnboarded {
             TabView {
                 Tab("Today", systemImage: "circle.circle") { NavigationStack { TodayView().routes() } }

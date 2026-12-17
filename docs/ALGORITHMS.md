@@ -98,7 +98,9 @@ Total is capped at ±12 years. This is a motivational estimate, not a clinical b
 
 ## Body
 
-Weight, body fat, BMI and lean mass are read from Apple Health (`bodyMass`, `bodyFatPercentage`, `bodyMassIndex`, `leanBodyMass`), where a smart scale's app saves them. The last reading of each day is used. Fat mass is weight × body fat; lean mass is the scale's own value, or weight × (1 − body fat) when it did not record one. A change is the latest reading minus the oldest reading within the 30 days before it. Body fat (or BMI, when there is no body fat) also feeds Body Age; nothing else uses these values.
+Weight, body fat, BMI and lean mass are read from Apple Health (`bodyMass`, `bodyFatPercentage`, `bodyMassIndex`, `leanBodyMass`), where a smart scale's app saves them. The last reading of each day is used. Fat mass is weight × body fat; lean mass is the scale's own value, or weight × (1 − body fat) when it did not record one. A change is the latest reading minus the oldest reading within the 30 days before it. A CSV exported from the scale's page in the Tuya Smart app can be imported as a complement (Settings → Smart scale, or by sharing the file to Pulsr). It adds what Health has no type for: muscle mass, body water, bone mass, protein, basal metabolism, visceral fat, metabolic age and the scale's own score. Columns are read by position because the app translates the header names. On a day that has both a Health reading and an imported one, the imported values win; importing the same file twice adds nothing. Imported data is stored in a local file and shown as the scale reported it.
+
+Body fat (or BMI, when there is no body fat) also feeds Body Age; nothing else uses these values.
 
 ## Journal impact
 

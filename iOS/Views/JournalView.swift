@@ -116,7 +116,7 @@ struct JournalView: View {
                 HStack {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Journal").font(.largeTitle.weight(.bold))
-                        Text(store.isToday ? "What did you do today?" : "Entries for \(date.dayLabel)")
+                        Text(store.isToday ? L("What did you do today?") : L("Entries for %@", date.dayLabel))
                             .font(.subheadline).foregroundStyle(.secondary)
                     }
                     Spacer()
@@ -165,7 +165,7 @@ struct BehaviorRow: View {
     var body: some View {
         HStack(spacing: 12) {
             Image(systemName: behavior.symbol).frame(width: 26).foregroundStyle(.secondary)
-            Text(behavior.title).font(.callout.weight(.medium))
+            Text(behavior.title.loc).font(.callout.weight(.medium))
             Spacer()
             choice("No", selected: answer == false, color: .primary) { onChange(answer == false ? nil : false) }
             choice("Yes", selected: answer == true, color: Theme.green) { onChange(answer == true ? nil : true) }
@@ -177,7 +177,7 @@ struct BehaviorRow: View {
 
     private func choice(_ title: String, selected: Bool, color: Color, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            Text(title)
+            Text(title.loc)
                 .font(.caption.weight(.bold))
                 .frame(width: 44, height: 30)
                 .foregroundStyle(selected ? Color(.systemBackground) : Color.primary)
@@ -215,7 +215,7 @@ struct JournalInsightsView: View {
 
             if impacts.isEmpty {
                 GlassCard {
-                    Text("Answer the journal for a few weeks — each behavior needs at least \(JournalStore.minimumSamples) “yes” and \(JournalStore.minimumSamples) “no” days to show its impact.")
+                    Text(L("Answer the journal for a few weeks — each behavior needs at least %@ “yes” and %@ “no” days to show its impact.", "\(JournalStore.minimumSamples)", "\(JournalStore.minimumSamples)"))
                         .foregroundStyle(.secondary)
                 }
             }
@@ -233,7 +233,7 @@ struct ImpactRow: View {
         let color = impact.percent >= 0 ? Theme.helps : Theme.hurts
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text(impact.behavior.title.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
+                Text(impact.behavior.title.loc.uppercased()).font(.footnote.weight(.semibold)).tracking(1)
                 Spacer()
                 Text(String(format: "%+.0f%%", impact.percent))
                     .font(.system(.callout, design: .rounded).weight(.bold))
@@ -252,8 +252,8 @@ struct ImpactRow: View {
             }
             .frame(height: 8)
             Text(impact.samples < JournalStore.confidentSamples
-                 ? "Early estimate · \(impact.samples) days logged"
-                 : "\(impact.samples) days logged")
+                 ? L("Early estimate · %@ days logged", "\(impact.samples)")
+                 : L("%@ days logged", "\(impact.samples)"))
                 .font(.caption2).foregroundStyle(.secondary)
         }
         .padding(16)

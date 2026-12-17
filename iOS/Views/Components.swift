@@ -61,7 +61,7 @@ struct AuroraBackground: View {
 struct Eyebrow: View {
     var text: String
     var body: some View {
-        Text(text.uppercased())
+        Text(text.loc.uppercased())
             .font(.system(size: 10.5, weight: .medium, design: .monospaced))
             .tracking(1.4)
             .foregroundStyle(.secondary)
@@ -92,7 +92,7 @@ struct SectionTitle: View {
     var trailing: AnyView? = nil
     var body: some View {
         HStack {
-            Text(title).font(.title2.weight(.semibold))
+            Text(title.loc).font(.title2.weight(.semibold))
             Spacer()
             trailing
         }
@@ -129,7 +129,7 @@ struct ContributorRow: View {
                 .font(.body)
                 .frame(width: 26)
                 .foregroundStyle(.secondary)
-            Text(title.uppercased())
+            Text(title.loc.uppercased())
                 .font(.footnote.weight(.semibold))
                 .tracking(1)
                 .lineLimit(1)
@@ -176,12 +176,12 @@ struct InsightCallout: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(text).font(.callout).foregroundStyle(.primary)
+            Text(text.loc).font(.callout).foregroundStyle(.primary)
             if let action {
                 Button {
                     onAction?()
                 } label: {
-                    Label(action.uppercased(), systemImage: "arrow.right")
+                    Label(action.loc.uppercased(), systemImage: "arrow.right")
                         .labelStyle(TrailingIconLabelStyle())
                         .font(.caption.weight(.bold))
                         .tracking(1.2)
@@ -224,7 +224,7 @@ struct HeroRing: View {
                 .padding(.top, 26)
                 .padding(.bottom, 18)
             BigNumber(text: value, unit: unit, size: 66)
-            Text(caption.uppercased())
+            Text(caption.loc.uppercased())
                 .font(.system(size: 11, weight: .medium, design: .monospaced))
                 .tracking(1.8)
                 .foregroundStyle(.secondary)
@@ -248,7 +248,7 @@ struct DetailScaffold<Content: View>: View {
         }
         .scrollIndicators(.hidden)
         .background { AuroraBackground(accent: accent) }
-        .navigationTitle(title.uppercased())
+        .navigationTitle(title.loc.uppercased())
         .navigationBarTitleDisplayMode(.inline)
     }
 }

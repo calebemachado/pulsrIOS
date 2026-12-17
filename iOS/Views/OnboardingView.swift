@@ -41,8 +41,8 @@ struct OnboardingView: View {
                                         .frame(width: 30)
                                         .foregroundStyle(Theme.green)
                                     VStack(alignment: .leading, spacing: 3) {
-                                        Text(title).font(.headline)
-                                        Text(text).font(.subheadline).foregroundStyle(.secondary)
+                                        Text(title.loc).font(.headline)
+                                        Text(text.loc).font(.subheadline).foregroundStyle(.secondary)
                                     }
                                     Spacer(minLength: 0)
                                 }
@@ -62,7 +62,7 @@ struct OnboardingView: View {
                                 connecting = false
                             }
                         } label: {
-                            Label(connecting ? "Connecting…" : "Connect Apple Health", systemImage: "heart.fill")
+                            Label(connecting ? L("Connecting…") : L("Connect Apple Health"), systemImage: "heart.fill")
                                 .font(.headline)
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 6)
